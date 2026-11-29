@@ -664725,6 +664725,27 @@
           "date": "2026-10-15T01:10:24.662Z",
           "updatedAt": "2026-10-18T16:14:59.295Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "nvidia/nemotron-3-5-super/vision",
+        "name": "NVIDIA Nemotron 3.5 Super Vision",
+        "url": "https://fal.run/nvidia/nemotron-3-5-super/vision",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-text",
+          "description": "Ask NVIDIA Nemotron 3.5 Super questions about an image: describe scenes, read text and charts, and reason over what it sees.",
+          "status": "active",
+          "tags": [
+            "vision",
+            "multimodal",
+            "reasoning"
+          ],
+          "date": "2026-10-15T01:10:24.662Z",
+          "updatedAt": "2026-10-18T16:14:59.295Z"
+        }
       }
     ]
   },
@@ -688749,6 +688770,53 @@
     ]
   },
   {
+    "key": "hunyuan3dv36textto3d",
+    "name": "Hunyuan 3D v3.6 Text to 3D",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "hunyuan-3d/v3.6/text-to-3d",
+        "name": "Hunyuan 3D v3.6 Text to 3D",
+        "url": "https://fal.run/hunyuan-3d/v3.6/text-to-3d",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Hunyuan 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
+          "status": "active",
+          "tags": [
+            "hunyuan-3d",
+            "text-to-3d",
+            "3d-generation",
+            "geometry",
+            "textures"
+          ],
+          "date": "2026-11-25T19:28:45.406Z",
+          "updatedAt": "2026-11-27T20:15:08.684Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -694896,6 +694964,26 @@
         "name": "Topaz Denoise Video",
         "url": "https://fal.run/topaz/denoise/video",
         "detectedAt": "2026-11-22T11:24:09.550Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Professional video denoising powered by Topaz Labs. Nyx models remove noise at source resolution, with Nyx Fast as a lighter, cheaper pass. Best for low-light and high-ISO footage.",
+          "status": "active",
+          "tags": [
+            "denoise",
+            "video"
+          ],
+          "date": "2026-08-11T20:07:27.747Z",
+          "updatedAt": "2026-09-05T01:07:15.958Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "topaz/denoise/video",
+        "name": "Topaz Denoise Video",
+        "url": "https://fal.run/topaz/denoise/video",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
         "meta": {
           "category": "video-to-video",
           "description": "Professional video denoising powered by Topaz Labs. Nyx models remove noise at source resolution, with Nyx Fast as a lighter, cheaper pass. Best for low-light and high-ISO footage.",
@@ -705472,6 +705560,26 @@
           "date": "2026-08-02T23:26:20.888Z",
           "updatedAt": "2026-09-01T21:35:15.577Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3/text-to-video/lora",
+        "name": "MiniMax H3 Text to Video LoRA",
+        "url": "https://fal.run/minimax/h3/text-to-video/lora",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate video with synchronized audio from a text prompt using MiniMax H3; load a trained LoRA at adjustable strength to lock in style, character, or motion.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-08-02T23:26:20.888Z",
+          "updatedAt": "2026-09-01T21:35:15.577Z"
+        }
       }
     ]
   },
@@ -713096,6 +713204,26 @@
           "date": "2025-08-01T23:38:18.120Z",
           "updatedAt": "2026-04-21T17:47:09.207Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-krea-lora/inpainting",
+        "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
+        "url": "https://fal.run/fal-ai/flux-krea-lora/inpainting",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Super fast endpoint for the FLUX.1 [dev] inpainting model with LoRA support, enabling rapid and high-quality image inpaingting using pre-trained LoRA adaptations for personalization, specific styles, brand identities, and product-specific outputs.",
+          "status": "active",
+          "tags": [
+            "lora",
+            "personalization"
+          ],
+          "date": "2025-08-01T23:38:18.120Z",
+          "updatedAt": "2026-04-21T17:47:09.207Z"
+        }
       }
     ]
   },
@@ -718027,6 +718155,23 @@
           "date": "2026-03-14T01:49:44.949Z",
           "updatedAt": "2026-10-20T22:11:36.602Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-2.3-22b/reference-video-to-video",
+        "name": "LTX-2.3 22B",
+        "url": "https://fal.run/fal-ai/ltx-2.3-22b/reference-video-to-video",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Generate video with audio from reference video, text and images using LTX-2.3",
+          "status": "active",
+          "tags": [],
+          "date": "2026-04-14T21:51:07.870Z",
+          "updatedAt": "2026-10-20T22:10:58.650Z"
+        }
       }
     ]
   },
@@ -719113,6 +719258,23 @@
         "name": "FLUX.1 [dev]",
         "url": "https://fal.run/fal-ai/flux-1/dev/image-to-image",
         "detectedAt": "2026-11-27T12:16:35.010Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "FLUX.1 [dev] is a 12 billion parameter flow transformer that generates high-quality images from text. It is suitable for personal and commercial use.\n",
+          "status": "active",
+          "tags": [],
+          "date": "2025-06-02T18:28:08.120Z",
+          "updatedAt": "2026-04-21T17:45:55.604Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-1/dev/image-to-image",
+        "name": "FLUX.1 [dev]",
+        "url": "https://fal.run/fal-ai/flux-1/dev/image-to-image",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
         "meta": {
           "category": "image-to-image",
           "description": "FLUX.1 [dev] is a 12 billion parameter flow transformer that generates high-quality images from text. It is suitable for personal and commercial use.\n",
@@ -735627,6 +735789,26 @@
           "date": "2025-04-17T17:10:10.829Z",
           "updatedAt": "2026-04-21T17:47:42.180Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/framepack/flf2v",
+        "name": "Framepack",
+        "url": "https://fal.run/fal-ai/framepack/flf2v",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Framepack is an efficient Image-to-video model that autoregressively generates videos.",
+          "status": "active",
+          "tags": [
+            "image to video",
+            "motion"
+          ],
+          "date": "2025-04-22T20:06:23.895Z",
+          "updatedAt": "2026-04-21T17:47:43.436Z"
+        }
       }
     ]
   },
@@ -750352,6 +750534,23 @@
           "date": "2026-06-18T00:07:26.592Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/boogu-image/edit",
+        "name": "Boogu Image",
+        "url": "https://fal.run/fal-ai/boogu-image/edit",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Image To Image Model using Boogu-Image",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-18T00:07:26.592Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
       }
     ]
   },
@@ -751005,6 +751204,26 @@
           "date": "2025-06-16T20:15:04.257Z",
           "updatedAt": "2026-01-26T21:43:26.885Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/object-removal/bbox",
+        "name": "Object Removal",
+        "url": "https://fal.run/fal-ai/object-removal/bbox",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Removes box-selected objects and their visual effects, seamlessly reconstructing the scene with contextually appropriate content.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2025-06-16T20:15:04.257Z",
+          "updatedAt": "2026-01-26T21:43:26.885Z"
+        }
       }
     ]
   },
@@ -751104,6 +751323,25 @@
         "name": "PixVerse V4.5 Effects",
         "url": "https://fal.run/fal-ai/pixverse/v4.5/effects",
         "detectedAt": "2026-11-26T11:44:33.517Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Generate high quality video clips with different effects using PixVerse v4.5",
+          "status": "active",
+          "tags": [
+            "image-to-video"
+          ],
+          "date": "2025-05-15T15:44:19.595Z",
+          "updatedAt": "2026-10-20T22:12:52.189Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v4.5/effects",
+        "name": "PixVerse V4.5 Effects",
+        "url": "https://fal.run/fal-ai/pixverse/v4.5/effects",
+        "detectedAt": "2026-11-29T11:24:40.992Z",
         "meta": {
           "category": "image-to-video",
           "description": "Generate high quality video clips with different effects using PixVerse v4.5",
