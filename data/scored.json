@@ -13610,6 +13610,65 @@
     ]
   },
   {
+    "key": "inclusionailing32air",
+    "name": "inclusionAI/Ling-3.2-air",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "inclusionAI/Ling-3.2-air",
+        "name": "inclusionAI/Ling-3.2-air",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+        "detectedAt": "2026-11-24T04:13:14.502Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 115
+        }
+      },
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "inclusionai/ling-3.2-air",
+        "name": "inclusionAI: Ling 3.2 Air",
+        "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+        "detectedAt": "2026-11-30T18:15:07.114Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000005",
+            "completion": "0.000001",
+            "input_cache_read": "0.00000005"
+          },
+          "context_length": 262144
+        }
+      }
+    ]
+  },
+  {
     "key": "nvidianemotronlabsimage30ba3b",
     "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
     "score": 40,
@@ -372633,43 +372692,19 @@
           "downloads": 22652,
           "likes": 2299
         }
-      }
-    ]
-  },
-  {
-    "key": "inclusionailing32air",
-    "name": "inclusionAI/Ling-3.2-air",
-    "score": 30,
-    "tier": "reserve",
-    "breakdown": [
-      {
-        "points": 15,
-        "label": "listed on a mainstream model directory"
       },
-      {
-        "points": 15,
-        "label": "strong measured adoption or engagement"
-      }
-    ],
-    "manualOverrides": {
-      "beatsPopularModelOnBenchmark": null,
-      "youtubeTutorialAppeared": null,
-      "googleAutocompleteAppeared": null,
-      "singleBloggerRepost": null
-    },
-    "items": [
       {
         "source": "huggingface",
         "sourceLabel": "Hugging Face",
         "category": "model-directory",
-        "id": "inclusionAI/Ling-3.2-air",
-        "name": "inclusionAI/Ling-3.2-air",
-        "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-        "detectedAt": "2026-11-24T04:13:14.502Z",
+        "id": "facebook/sam-3d-body-dinov3",
+        "name": "facebook/sam-3d-body-dinov3",
+        "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+        "detectedAt": "2026-11-30T18:15:07.488Z",
         "meta": {
           "pipeline_tag": null,
-          "downloads": 0,
-          "likes": 115
+          "downloads": 23083,
+          "likes": 2350
         }
       }
     ]

@@ -981,9 +981,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000076909",
+        "prompt": "0.000000767432",
         "completion": "0.0000015851",
-        "input_cache_read": "0.0000002"
+        "input_cache_read": "0.00000021"
       },
       "context_length": 1048576
     }
@@ -2096,6 +2096,19 @@
         "input_cache_read": "0.000000015"
       },
       "context_length": 1048576
+    }
+  },
+  {
+    "id": "inclusionai/ling-3.2-air",
+    "name": "inclusionAI: Ling 3.2 Air",
+    "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 262144
     }
   },
   {
