@@ -6348,6 +6348,20 @@
           "downloads": 981223,
           "likes": 3597
         }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "black-forest-labs/flux-3-image-klein-comfy",
+        "name": "black-forest-labs/flux-3-image-klein-comfy",
+        "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+        "detectedAt": "2026-11-30T20:11:26.071Z",
+        "meta": {
+          "pipeline_tag": "image-to-image",
+          "downloads": 811799,
+          "likes": 4984
+        }
       }
     ]
   },
@@ -710769,6 +710783,82 @@
             "input_cache_read": "0.0000001"
           },
           "context_length": 1000000
+        }
+      }
+    ]
+  },
+  {
+    "key": "microsoftvermeerlesm6bmultiscale",
+    "name": "microsoft/vermeer-L-esm6B-multiscale",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "microsoft/vermeer-L-esm6B-multiscale",
+        "name": "microsoft/vermeer-L-esm6B-multiscale",
+        "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+        "detectedAt": "2026-11-30T20:11:26.071Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 0
+        }
+      }
+    ]
+  },
+  {
+    "key": "microsoftvermeerlca",
+    "name": "microsoft/vermeer-L-CA",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "microsoft/vermeer-L-CA",
+        "name": "microsoft/vermeer-L-CA",
+        "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+        "detectedAt": "2026-11-30T20:11:26.071Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 0
         }
       }
     ]
