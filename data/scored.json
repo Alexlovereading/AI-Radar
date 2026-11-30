@@ -366576,6 +366576,51 @@
     ]
   },
   {
+    "key": "moonshotaikimiprolatest",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~moonshotai/kimi-pro-latest",
+        "name": "MoonshotAI: Kimi Pro Latest",
+        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+        "detectedAt": "2026-11-30T14:27:47.440Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000002403",
+            "completion": "0.0000081523",
+            "input_cache_read": "0.0000002"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,

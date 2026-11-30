@@ -1007,7 +1007,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.000000835",
+        "prompt": "0.000000831638",
         "completion": "0.0000015393",
         "input_cache_read": "0.0000002"
       },
@@ -5657,9 +5657,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000116",
-        "input_cache_read": "0.000000071"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -7205,6 +7205,19 @@
         "prompt": "0.0000001453",
         "completion": "0.0000122894",
         "input_cache_read": "0.00000014"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "~moonshotai/kimi-pro-latest",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000002403",
+        "completion": "0.0000081523",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
     }
