@@ -1007,7 +1007,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.0000008012",
+        "prompt": "0.00000079951",
         "completion": "0.0000015687",
         "input_cache_read": "0.0000002"
       },
@@ -6149,6 +6149,19 @@
     }
   },
   {
+    "id": "stepfun/step-5",
+    "name": "StepFun: Step 5",
+    "url": "https://openrouter.ai/stepfun/step-5",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.0000027",
+        "input_cache_read": "0.0000001"
+      },
+      "context_length": 1000000
+    }
+  },
+  {
     "id": "stepfun/step-5-preview",
     "name": "StepFun: Step 5 Preview",
     "url": "https://openrouter.ai/stepfun/step-5-preview",
@@ -6158,7 +6171,7 @@
         "completion": "0.0000027",
         "input_cache_read": "0.0000001"
       },
-      "context_length": 1000000
+      "context_length": 262144
     }
   },
   {
