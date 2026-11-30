@@ -372784,6 +372784,20 @@
           "downloads": 23083,
           "likes": 2366
         }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "facebook/sam-3d-body-dinov3",
+        "name": "facebook/sam-3d-body-dinov3",
+        "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+        "detectedAt": "2026-11-30T22:12:03.492Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 23083,
+          "likes": 2378
+        }
       }
     ]
   },
@@ -710873,6 +710887,147 @@
           "pipeline_tag": null,
           "downloads": 0,
           "likes": 0
+        }
+      }
+    ]
+  },
+  {
+    "key": "googlegeminihydrogenlatest",
+    "name": "Google: Gemini Hydrogen Latest",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~google/gemini-hydrogen-latest",
+        "name": "Google: Gemini Hydrogen Latest",
+        "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+        "detectedAt": "2026-11-30T22:12:03.002Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000015",
+            "completion": "0.0000075",
+            "image": "0.0000015",
+            "audio": "0.0000015",
+            "input_audio_cache": "0.000000075",
+            "web_search": "0.014",
+            "internal_reasoning": "0.0000075",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0.0000000833333333333333"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "googlegeminicarbonlatest",
+    "name": "Google: Gemini Carbon Latest",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~google/gemini-carbon-latest",
+        "name": "Google: Gemini Carbon Latest",
+        "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+        "detectedAt": "2026-11-30T22:12:03.003Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000002",
+            "completion": "0.00001",
+            "image": "0.000002",
+            "audio": "0.000002",
+            "input_audio_cache": "0.0000001",
+            "web_search": "0.014",
+            "internal_reasoning": "0.00001",
+            "input_cache_read": "0.0000001",
+            "input_cache_write": "0.0000001875"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "googlegeminineonlatest",
+    "name": "Google: Gemini Neon Latest",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~google/gemini-neon-latest",
+        "name": "Google: Gemini Neon Latest",
+        "url": "https://openrouter.ai/~google/gemini-neon-latest",
+        "detectedAt": "2026-11-30T22:12:03.003Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000003",
+            "completion": "0.000015",
+            "image": "0.000003",
+            "audio": "0.000003",
+            "input_audio_cache": "0.00000015",
+            "web_search": "0.014",
+            "internal_reasoning": "0.000015",
+            "input_cache_read": "0.00000015",
+            "input_cache_write": "0.0000000833333333333333"
+          },
+          "context_length": 1048576
         }
       }
     ]
