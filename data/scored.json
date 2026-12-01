@@ -715389,6 +715389,23 @@
           "date": "2025-12-23T19:47:59.068Z",
           "updatedAt": "2026-11-18T21:53:15.960Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/video/background-removal/green-screen-despill",
+        "name": "Video",
+        "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
+          "status": "active",
+          "tags": [],
+          "date": "2026-08-27T10:30:42.384Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
       }
     ]
   },
@@ -724501,6 +724518,28 @@
         "name": "Meshy 6 Lite Retexture",
         "url": "https://fal.run/meshy/v6-lite/retexture",
         "detectedAt": "2026-11-07T11:24:26.602Z",
+        "meta": {
+          "category": "3d-to-3d",
+          "description": "Meshy 6 Lite retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "3d-to-3d",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-10-06T15:40:36.343Z",
+          "updatedAt": "2026-10-06T21:45:34.020Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/v6-lite/retexture",
+        "name": "Meshy 6 Lite Retexture",
+        "url": "https://fal.run/meshy/v6-lite/retexture",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
         "meta": {
           "category": "3d-to-3d",
           "description": "Meshy 6 Lite retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
@@ -735535,6 +735574,141 @@
     ]
   },
   {
+    "key": "seedaudio15",
+    "name": "Seed Audio 1.5",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bytedance/seed-audio-1.5/stem-separation",
+        "name": "Seed Audio 1.5",
+        "url": "https://fal.run/bytedance/seed-audio-1.5/stem-separation",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a text prompt. Each returned track includes an audio file, a type, and a content description.",
+          "status": "active",
+          "tags": [
+            "audio",
+            "stem-separation",
+            "vocals",
+            "sound-effects",
+            "music",
+            "audio-to-audio"
+          ],
+          "date": "2026-11-30T11:05:04.437Z",
+          "updatedAt": "2026-11-30T12:09:07.599Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bytedance/seed-audio-1.5/video-dubbing",
+        "name": "Seed Audio 1.5",
+        "url": "https://fal.run/bytedance/seed-audio-1.5/video-dubbing",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "video-to-audio",
+          "description": "Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text. It supports voice references and controls for emotion, pacing, speech speed, volume, and pitch.",
+          "status": "active",
+          "tags": [
+            "audio",
+            "video-to-audio",
+            "dubbing",
+            "voice-over",
+            "speech",
+            "voice-reference"
+          ],
+          "date": "2026-11-30T10:57:55.506Z",
+          "updatedAt": "2026-11-30T12:08:56.317Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bytedance/seed-audio-1.5/video-translation",
+        "name": "Seed Audio 1.5",
+        "url": "https://fal.run/bytedance/seed-audio-1.5/video-translation",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Seed Audio 1.5 translates Chinese or English speech into 30 target languages and returns a dubbed video and audio track, with subtitle outputs. It supports translation glossaries, supplied target-language subtitles, and dialogue enhancement.",
+          "status": "active",
+          "tags": [
+            "video",
+            "translation",
+            "dubbing",
+            "multilingual",
+            "subtitles",
+            "video-to-video"
+          ],
+          "date": "2026-11-30T11:01:12.107Z",
+          "updatedAt": "2026-11-30T12:09:02.587Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "briaupscaleexact",
+    "name": "Bria Upscale Exact",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/upscale/image/exact",
+        "name": "Bria Upscale Exact",
+        "url": "https://fal.run/bria/upscale/image/exact",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Bria Upscale Exact increases image resolution while preserving original content, facial features, text, and colors. It recovers structure and detail from low-resolution and compressed images.",
+          "status": "active",
+          "tags": [
+            "upscale",
+            "super-resolution",
+            "image enhancement",
+            "detail preservation",
+            "image-to-image"
+          ],
+          "date": "2026-11-30T11:41:41.547Z",
+          "updatedAt": "2026-11-30T16:39:28.741Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -743249,6 +743423,23 @@
           "tags": [],
           "date": "2026-01-15T20:55:54.156Z",
           "updatedAt": "2026-03-17T17:03:11.219Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2/klein/4b/base",
+        "name": "FLUX.2 [klein] 4B Base",
+        "url": "https://fal.run/fal-ai/flux-2/klein/4b/base",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Text-to-image generation with FLUX.2 [klein] 4B Base from Black Forest Labs. Enhanced realism, crisper text generation, and native editing capabilities.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-01-15T18:57:56.846Z",
+          "updatedAt": "2026-03-17T17:02:13.492Z"
         }
       }
     ]
@@ -756707,6 +756898,26 @@
           "date": "2025-05-09T03:12:59.443Z",
           "updatedAt": "2026-04-27T03:35:06.506Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/start-end-to-video",
+        "name": "Vidu Start-End to Video",
+        "url": "https://fal.run/fal-ai/vidu/start-end-to-video",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Vidu Start-End to Video generates smooth transition videos between specified start and end images.",
+          "status": "active",
+          "tags": [
+            "motion",
+            "transition"
+          ],
+          "date": "2025-03-12T00:00:00.000Z",
+          "updatedAt": "2026-04-27T03:35:06.506Z"
+        }
       }
     ]
   },
@@ -757614,6 +757825,27 @@
         "name": "Stable Audio 3 Small SFX Base Text to Audio",
         "url": "https://fal.run/fal-ai/stable-audio-3/small/sfx/base/text-to-audio",
         "detectedAt": "2026-11-16T11:46:52.407Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Stable Audio 3 Small SFX Base is the foundational 459 million parameter checkpoint generating sound effects from text prompts, intended as the unmodified base for fine-tuning.",
+          "status": "active",
+          "tags": [
+            "sfx",
+            "sound-effects",
+            "on-device"
+          ],
+          "date": "2026-05-25T09:32:44.307Z",
+          "updatedAt": "2026-08-20T22:07:03.945Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/stable-audio-3/small/sfx/base/text-to-audio",
+        "name": "Stable Audio 3 Small SFX Base Text to Audio",
+        "url": "https://fal.run/fal-ai/stable-audio-3/small/sfx/base/text-to-audio",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
         "meta": {
           "category": "text-to-audio",
           "description": "Stable Audio 3 Small SFX Base is the foundational 459 million parameter checkpoint generating sound effects from text prompts, intended as the unmodified base for fine-tuning.",
@@ -759256,6 +759488,26 @@
         "name": "Headshot Generator",
         "url": "https://fal.run/fal-ai/image-apps-v2/headshot-photo",
         "detectedAt": "2026-11-26T11:44:33.517Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Generate professional headshot photos with customizable backgrounds.",
+          "status": "active",
+          "tags": [
+            "headshot",
+            "profile-photo"
+          ],
+          "date": "2025-09-18T01:24:48.033Z",
+          "updatedAt": "2026-06-24T13:06:14.156Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/headshot-photo",
+        "name": "Headshot Generator",
+        "url": "https://fal.run/fal-ai/image-apps-v2/headshot-photo",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
         "meta": {
           "category": "image-to-image",
           "description": "Generate professional headshot photos with customizable backgrounds.",
@@ -763277,6 +763529,27 @@
           "date": "2026-05-22T15:24:25.974Z",
           "updatedAt": "2026-07-01T04:59:17.080Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/stable-audio-3/medium/base/audio-to-audio",
+        "name": "Stable Audio 3 Medium Base Audio to Audio",
+        "url": "https://fal.run/fal-ai/stable-audio-3/medium/base/audio-to-audio",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Stable Audio 3 Medium Base audio-to-audio is the foundational 1.4 billion parameter checkpoint that transforms input audio into new stereo variations up to 6 minutes guided by text prompts.",
+          "status": "active",
+          "tags": [
+            "music",
+            "style-transfer",
+            "remix"
+          ],
+          "date": "2026-05-22T15:24:25.974Z",
+          "updatedAt": "2026-07-01T04:59:17.080Z"
+        }
       }
     ]
   },
@@ -766741,6 +767014,26 @@
             "image to video"
           ],
           "date": "2025-03-12T00:00:00.000Z",
+          "updatedAt": "2026-04-27T03:35:06.506Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q1/image-to-video",
+        "name": "Vidu Image to Video",
+        "url": "https://fal.run/fal-ai/vidu/q1/image-to-video",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Vidu Q1 Image to Video generates high-quality 1080p videos with exceptional visual quality and motion diversity from a single image",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-09T03:08:30.159Z",
           "updatedAt": "2026-04-27T03:35:06.506Z"
         }
       }
@@ -773251,6 +773544,23 @@
           "date": "2026-06-18T00:07:26.592Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/boogu-image/edit",
+        "name": "Boogu Image",
+        "url": "https://fal.run/fal-ai/boogu-image/edit",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Image To Image Model using Boogu-Image",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-18T00:07:26.592Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
       }
     ]
   },
@@ -774446,6 +774756,49 @@
           ],
           "date": "2024-04-18T00:00:00.000Z",
           "updatedAt": "2026-11-14T03:23:25.909Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "meshy6preview",
+    "name": "Meshy 6 Preview",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/meshy/v6-preview/text-to-3d",
+        "name": "Meshy 6 Preview",
+        "url": "https://fal.run/fal-ai/meshy/v6-preview/text-to-3d",
+        "detectedAt": "2026-12-01T11:30:48.539Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Meshy 6 Preview generates 3D models from text prompts. It is an earlier preview model from Meshy; Meshy 7.1 is the latest standard model.",
+          "status": "active",
+          "tags": [
+            "text-to-3d"
+          ],
+          "date": "2025-10-06T23:26:16.872Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
         }
       }
     ]
