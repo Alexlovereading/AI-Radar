@@ -13739,6 +13739,48 @@
     ]
   },
   {
+    "key": "ibmgranitegranitedoclingv22b",
+    "name": "ibm-granite/granite-docling-v2-2b",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "ibm-granite/granite-docling-v2-2b",
+        "name": "ibm-granite/granite-docling-v2-2b",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "detectedAt": "2026-12-01T01:38:32.342Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 4,
+          "likes": 120
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
