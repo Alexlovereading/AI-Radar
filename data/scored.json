@@ -13781,6 +13781,48 @@
     ]
   },
   {
+    "key": "mistralaimistralmultimodalembed1b",
+    "name": "mistralai/Mistral-Multimodal-Embed-1B",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "mistralai/Mistral-Multimodal-Embed-1B",
+        "name": "mistralai/Mistral-Multimodal-Embed-1B",
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+        "detectedAt": "2026-12-01T06:25:25.262Z",
+        "meta": {
+          "pipeline_tag": "feature-extraction",
+          "downloads": 28,
+          "likes": 120
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
