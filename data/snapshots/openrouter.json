@@ -981,8 +981,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000087725",
-        "completion": "0.0000015082",
+        "prompt": "0.00000086711",
+        "completion": "0.0000015228",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1080,25 +1080,6 @@
     }
   },
   {
-    "id": "google/gemini-2.5-flash",
-    "name": "Google: Gemini 2.5 Flash",
-    "url": "https://openrouter.ai/google/gemini-2.5-flash",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025",
-        "image": "0.0000003",
-        "audio": "0.000001",
-        "input_audio_cache": "0.0000001",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000025",
-        "input_cache_read": "0.00000003",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "context_length": 1048576
-    }
-  },
-  {
     "id": "google/gemini-2.5-flash-image",
     "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
     "url": "https://openrouter.ai/google/gemini-2.5-flash-image",
@@ -1133,35 +1114,6 @@
         "internal_reasoning": "0.0000004",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.0000000833333333333333"
-      },
-      "context_length": 1048576
-    }
-  },
-  {
-    "id": "google/gemini-2.5-pro",
-    "name": "Google: Gemini 2.5 Pro",
-    "url": "https://openrouter.ai/google/gemini-2.5-pro",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
       },
       "context_length": 1048576
     }
@@ -1644,15 +1596,15 @@
     "url": "https://openrouter.ai/google/gemini-4-argon",
     "meta": {
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
@@ -1663,15 +1615,15 @@
     "url": "https://openrouter.ai/google/gemini-4-argon:batch",
     "meta": {
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
@@ -1682,15 +1634,15 @@
     "url": "https://openrouter.ai/google/gemini-4-carbon",
     "meta": {
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
@@ -1701,15 +1653,15 @@
     "url": "https://openrouter.ai/google/gemini-4-carbon:batch",
     "meta": {
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
@@ -3332,21 +3284,6 @@
         "image_output": "0.00004",
         "web_search": "0.01",
         "input_cache_read": "0.00000125"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-image-mini",
-    "name": "OpenAI: GPT-5 Image Mini",
-    "url": "https://openrouter.ai/openai/gpt-5-image-mini",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000002",
-        "image_output": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
       },
       "context_length": 400000
     }
@@ -5500,9 +5437,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000082",
-        "completion": "0.00000012",
-        "input_cache_read": "0.000000073"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -6003,18 +5940,6 @@
         "completion": "0.00000005"
       },
       "context_length": 8192
-    }
-  },
-  {
-    "id": "sao10k/l3.1-euryale-70b",
-    "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-    "url": "https://openrouter.ai/sao10k/l3.1-euryale-70b",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000085",
-        "completion": "0.00000085"
-      },
-      "context_length": 131072
     }
   },
   {
@@ -6995,7 +6920,7 @@
     "meta": {
       "pricing": {
         "prompt": "0.0000000999",
-        "completion": "0.000005",
+        "completion": "0.0000044",
         "input_cache_read": "0.0000000999"
       },
       "context_length": 1048576
@@ -7020,15 +6945,15 @@
     "url": "https://openrouter.ai/~google/gemini-carbon-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
@@ -7096,15 +7021,15 @@
     "url": "https://openrouter.ai/~google/gemini-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576
     }
