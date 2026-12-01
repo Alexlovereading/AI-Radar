@@ -366872,6 +366872,42 @@
     ]
   },
   {
+    "key": "openaiandawsexpandpartnershipatreinvent",
+    "name": "OpenAI and AWS expand partnership at re:Invent",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/openai-aws-reinvent-2026",
+        "name": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "detectedAt": "2026-12-01T16:47:30.496Z",
+        "meta": {
+          "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+          "categories": [
+            "Company"
+          ],
+          "contentSnippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -373507,6 +373543,44 @@
           "pipeline_tag": "image-text-to-text",
           "downloads": 261,
           "likes": 134
+        }
+      }
+    ]
+  },
+  {
+    "key": "sliderforthewinloopedqwen3827b",
+    "name": "sliderforthewin/Looped-Qwen3.8-27B",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "sliderforthewin/Looped-Qwen3.8-27B",
+        "name": "sliderforthewin/Looped-Qwen3.8-27B",
+        "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+        "detectedAt": "2026-12-01T16:47:23.987Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 113
         }
       }
     ]
