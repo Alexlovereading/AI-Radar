@@ -77,6 +77,20 @@
     }
   },
   {
+    "id": "amazon/ergo-1.0",
+    "name": "Amazon: Ergo 1.0",
+    "url": "https://openrouter.ai/amazon/ergo-1.0",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000003"
+      },
+      "context_length": 1048568
+    }
+  },
+  {
     "id": "amazon/nova-2-lite-v1",
     "name": "Amazon: Nova 2 Lite",
     "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
@@ -981,7 +995,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000085697",
+        "prompt": "0.00000084683",
         "completion": "0.0000015228",
         "input_cache_read": "0.0000002"
       },
