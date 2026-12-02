@@ -6816,6 +6816,19 @@
     }
   },
   {
+    "id": "z-ai/glm-5.4",
+    "name": "Z.ai: GLM 5.4",
+    "url": "https://openrouter.ai/z-ai/glm-5.4",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.000002464",
+        "input_cache_read": "0.0000000744"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "z-ai/glm-5v-turbo",
     "name": "Z.ai: GLM 5V Turbo",
     "url": "https://openrouter.ai/z-ai/glm-5v-turbo",
@@ -7227,9 +7240,9 @@
     "url": "https://openrouter.ai/~z-ai/glm-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000698",
-        "completion": "0.00000132",
-        "input_cache_read": "0.0000000703"
+        "prompt": "0.0000004",
+        "completion": "0.000002464",
+        "input_cache_read": "0.0000000744"
       },
       "context_length": 1048576
     }
