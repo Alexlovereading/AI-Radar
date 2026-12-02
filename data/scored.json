@@ -367297,6 +367297,50 @@
     ]
   },
   {
+    "key": "recursiveflint11free",
+    "name": "Recursive: Flint 1.1 (free)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "pricing metadata indicates free or very low cost"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+        "detectedAt": "2026-12-02T23:13:19.763Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "context_length": 262144
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -712082,6 +712126,46 @@
           "pipeline_tag": "image-text-to-text",
           "downloads": 0,
           "likes": 0
+        }
+      }
+    ]
+  },
+  {
+    "key": "recursiveflintlatest",
+    "name": "Recursive: Flint Latest",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~recursive/flint-latest",
+        "name": "Recursive: Flint Latest",
+        "url": "https://openrouter.ai/~recursive/flint-latest",
+        "detectedAt": "2026-12-02T23:13:19.763Z",
+        "meta": {
+          "pricing": {
+            "prompt": "-1",
+            "completion": "-1"
+          },
+          "context_length": 262144
         }
       }
     ]
