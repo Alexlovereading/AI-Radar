@@ -996,7 +996,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000067107",
+        "prompt": "0.00000065248",
         "completion": "0.0000015663",
         "input_cache_read": "0.00000021"
       },
@@ -1051,6 +1051,19 @@
         "prompt": "0.000000035",
         "completion": "0.000000149",
         "input_cache_read": "0.0000000029"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (tee)",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
       },
       "context_length": 1048576
     }
@@ -5359,9 +5372,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000083",
+        "completion": "0.000000122",
+        "input_cache_read": "0.000000074"
       },
       "context_length": 262144
     }
@@ -5436,9 +5449,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000875",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.000000111",
+        "completion": "0.000000833",
+        "input_cache_read": "0.0000001"
       },
       "context_length": 262144
     }
@@ -6691,6 +6704,19 @@
         "prompt": "0.000000023",
         "completion": "0.000000068",
         "input_cache_read": "0.000000009"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "z-ai/glm-5.3-flash:tee",
+    "name": "Z.ai: GLM 5.3 Flash (tee)",
+    "url": "https://openrouter.ai/z-ai/glm-5.3-flash:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000008",
+        "completion": "0.0000005",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 1048576
     }
