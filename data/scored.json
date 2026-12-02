@@ -373703,6 +373703,20 @@
           "downloads": 261,
           "likes": 134
         }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+        "name": "harness-hub/Inkling-2-Mini-pi-adapted",
+        "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+        "detectedAt": "2026-12-02T12:54:01.319Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 623,
+          "likes": 171
+        }
       }
     ]
   },
@@ -373806,6 +373820,44 @@
           "pipeline_tag": "text-generation",
           "downloads": 41,
           "likes": 121
+        }
+      }
+    ]
+  },
+  {
+    "key": "cavemansocaveling2mini",
+    "name": "caveman-so/caveling-2-mini",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "caveman-so/caveling-2-mini",
+        "name": "caveman-so/caveling-2-mini",
+        "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+        "detectedAt": "2026-12-02T12:54:01.319Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 867,
+          "likes": 155
         }
       }
     ]
