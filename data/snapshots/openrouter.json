@@ -957,9 +957,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
     "meta": {
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000023",
-        "input_cache_read": "0.000000125"
+        "prompt": "0.0000000456",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000035"
       },
       "context_length": 1048576
     }
@@ -996,8 +996,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000071332",
-        "completion": "0.0000015181",
+        "prompt": "0.00000070318",
+        "completion": "0.0000015393",
         "input_cache_read": "0.00000021"
       },
       "context_length": 1048576
@@ -2720,18 +2720,6 @@
         "input_cache_read": "0.00000001"
       },
       "context_length": 32768
-    }
-  },
-  {
-    "id": "moonshotai/kimi-k2-0905",
-    "name": "MoonshotAI: Kimi K2 0905",
-    "url": "https://openrouter.ai/moonshotai/kimi-k2-0905",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000025"
-      },
-      "context_length": 262144
     }
   },
   {
@@ -5371,9 +5359,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000082",
+        "completion": "0.00000012",
+        "input_cache_read": "0.000000074"
       },
       "context_length": 262144
     }
@@ -5448,9 +5436,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000111",
-        "completion": "0.000000833",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.000000117",
+        "completion": "0.000000875",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }
@@ -6878,9 +6866,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000019008",
-        "completion": "0.00000057024",
-        "input_cache_read": "0.000000006048"
+        "prompt": "0.00000017028",
+        "completion": "0.00000051084",
+        "input_cache_read": "0.000000005418"
       },
       "context_length": 1048576
     }
