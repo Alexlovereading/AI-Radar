@@ -996,7 +996,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000082655",
+        "prompt": "0.00000081641",
         "completion": "0.000001544",
         "input_cache_read": "0.0000002"
       },
@@ -2393,9 +2393,9 @@
     "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -6177,19 +6177,6 @@
     }
   },
   {
-    "id": "tngtech/deepseek-r1t2-chimera",
-    "name": "TNG: DeepSeek R1T2 Chimera",
-    "url": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002625",
-        "input_cache_read": "0.00000002"
-      },
-      "context_length": 131072
-    }
-  },
-  {
     "id": "typesafe/jev-router",
     "name": "TypeSafe: Jev Router",
     "url": "https://openrouter.ai/typesafe/jev-router",
@@ -6893,9 +6880,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001485",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.00000014784",
+        "completion": "0.00000044352",
+        "input_cache_read": "0.000000004704"
       },
       "context_length": 1048576
     }
