@@ -738082,6 +738082,42 @@
     ]
   },
   {
+    "key": "howwemeasurealignment",
+    "name": "How we measure alignment",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/how-we-measure-alignment",
+        "name": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "detectedAt": "2026-12-03T18:15:42.950Z",
+        "meta": {
+          "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "categories": [
+            "Safety and Alignment"
+          ],
+          "contentSnippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
