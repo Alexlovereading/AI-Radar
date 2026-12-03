@@ -84,7 +84,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000003",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576
@@ -996,7 +995,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000078599",
+        "prompt": "0.00000077585",
         "completion": "0.0000015581",
         "input_cache_read": "0.0000002"
       },
@@ -2208,7 +2207,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000004"
       },
       "context_length": 1048576
@@ -2290,7 +2288,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
-        "web_search": "0.01",
         "input_cache_read": "0.00000015"
       },
       "context_length": 1048576
@@ -2331,7 +2328,6 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
-        "web_search": "0.01",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -3123,7 +3119,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000004",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1047576
@@ -3228,7 +3223,6 @@
       "pricing": {
         "prompt": "0.000000075",
         "completion": "0.0000003",
-        "web_search": "0.01",
         "input_cache_read": "0.0000000375"
       },
       "context_length": 128000
@@ -3242,7 +3236,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000625"
       },
       "context_length": 128000
@@ -3381,7 +3374,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.00000013"
       },
       "context_length": 400000
@@ -3395,7 +3387,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
       },
       "context_length": 400000
@@ -3409,7 +3400,6 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 400000
@@ -3451,7 +3441,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       },
       "context_length": 128000
@@ -3465,7 +3454,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       },
       "context_length": 400000
@@ -5476,9 +5464,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000114",
-        "completion": "0.000000856",
-        "input_cache_read": "0.000000103"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
@@ -7042,7 +7030,6 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
-        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -7066,7 +7053,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.000000125",
         "overrides": [
@@ -7090,7 +7076,6 @@
       "pricing": {
         "prompt": "0.00000075",
         "completion": "0.0000045",
-        "web_search": "0.01",
         "input_cache_read": "0.000000075"
       },
       "context_length": 400000
@@ -7104,7 +7089,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "overrides": [
@@ -7128,7 +7112,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000005",
         "input_cache_write": "0.00000125",
         "overrides": [
@@ -7176,7 +7159,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
         "input_cache_read": "0.0000005",
         "input_cache_write": "0",
         "overrides": [
