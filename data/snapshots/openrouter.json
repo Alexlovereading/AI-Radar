@@ -997,7 +997,7 @@
     "meta": {
       "pricing": {
         "prompt": "0.00000081641",
-        "completion": "0.000001544",
+        "completion": "0.0000015581",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1009,9 +1009,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001485",
+        "prompt": "0.000000133",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
@@ -2427,6 +2427,19 @@
         "input_cache_read": "0.0000000448"
       },
       "context_length": 524288
+    }
+  },
+  {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "url": "https://openrouter.ai/minimax/minimax-m4",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000008",
+        "completion": "0.0000031",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 1000000
     }
   },
   {
@@ -5387,7 +5400,7 @@
       "pricing": {
         "prompt": "0.000000085",
         "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "input_cache_read": "0.000000076"
       },
       "context_length": 262144
     }
@@ -5463,9 +5476,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000114",
-        "completion": "0.000000856",
-        "input_cache_read": "0.000000103"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
@@ -6880,9 +6893,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000014784",
-        "completion": "0.00000044352",
-        "input_cache_read": "0.000000004704"
+        "prompt": "0.000000133",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
