@@ -16,22 +16,6 @@
     }
   },
   {
-    "id": "beam",
-    "name": "beam",
-    "url": "https://ollama.com/library/beam",
-    "meta": {
-      "description": null,
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "pulls": null,
-      "tags": null,
-      "updatedRelative": null,
-      "updatedAt": null
-    }
-  },
-  {
     "id": "bonsai-2",
     "name": "bonsai-2",
     "url": "https://ollama.com/library/bonsai-2",
@@ -104,6 +88,23 @@
     "meta": {
       "description": null,
       "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "pulls": null,
+      "tags": null,
+      "updatedRelative": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "id": "glm-5.4",
+    "name": "glm-5.4",
+    "url": "https://ollama.com/library/glm-5.4",
+    "meta": {
+      "description": null,
+      "capabilities": [
+        "vision",
         "tools",
         "thinking"
       ],

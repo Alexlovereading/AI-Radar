@@ -712171,6 +712171,51 @@
     ]
   },
   {
+    "key": "glm54",
+    "name": "glm-5.4",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "ollama",
+        "sourceLabel": "Ollama",
+        "category": "model-directory",
+        "id": "glm-5.4",
+        "name": "glm-5.4",
+        "url": "https://ollama.com/library/glm-5.4",
+        "detectedAt": "2026-12-03T00:37:38.913Z",
+        "meta": {
+          "description": null,
+          "capabilities": [
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "pulls": null,
+          "tags": null,
+          "updatedRelative": null,
+          "updatedAt": null
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -737337,6 +737382,40 @@
           "tags": null,
           "updatedRelative": null,
           "updatedAt": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "howleaveanestsciocaughtanoutdatedslidewithhisdot",
+    "name": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/business/customer-stories/leave-a-nest",
+        "name": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "detectedAt": "2026-12-03T00:37:42.886Z",
+        "meta": {
+          "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+          "categories": [],
+          "contentSnippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
         }
       }
     ]
