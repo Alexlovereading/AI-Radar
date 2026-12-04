@@ -95,8 +95,8 @@
     "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
     "meta": {
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025"
+        "prompt": "0.00000033",
+        "completion": "0.00000275"
       },
       "context_length": 1000000
     }
@@ -339,6 +339,54 @@
             "input_cache_write_1h": "0.0000005"
           }
         ]
+      },
+      "context_length": 1000000
+    }
+  },
+  {
+    "id": "anthropic/claude-mythos-5",
+    "name": "Anthropic: Claude Mythos 5",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00001",
+        "completion": "0.00005",
+        "web_search": "0.01",
+        "input_cache_read": "0.000001",
+        "input_cache_write": "0.0000125",
+        "input_cache_write_1h": "0.00002"
+      },
+      "context_length": 1000000
+    }
+  },
+  {
+    "id": "anthropic/claude-mythos-5.1",
+    "name": "Anthropic: Claude Mythos 5.1",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00001",
+        "completion": "0.00005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.0000125",
+        "input_cache_write_1h": "0.00002"
+      },
+      "context_length": 1000000
+    }
+  },
+  {
+    "id": "anthropic/claude-mythos-5.2",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.00001",
+        "input_cache_write_1h": "0.000016"
       },
       "context_length": 1000000
     }
@@ -995,7 +1043,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000072684",
+        "prompt": "0.0000007167",
         "completion": "0.0000015216",
         "input_cache_read": "0.00000021"
       },
@@ -2750,8 +2798,9 @@
     "url": "https://openrouter.ai/moonshotai/kimi-k2.5",
     "meta": {
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.000003"
+        "prompt": "0.0000005",
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000015"
       },
       "context_length": 262144
     }
