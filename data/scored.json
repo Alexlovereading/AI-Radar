@@ -14139,6 +14139,48 @@
     ]
   },
   {
+    "key": "googlemedgemma226ba4bit",
+    "name": "google/medgemma-2-26B-A4B-it",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "google/medgemma-2-26B-A4B-it",
+        "name": "google/medgemma-2-26B-A4B-it",
+        "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+        "detectedAt": "2026-12-04T19:08:41.639Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 1,
+          "likes": 218
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
