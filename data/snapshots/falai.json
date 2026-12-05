@@ -803,22 +803,6 @@
     }
   },
   {
-    "id": "bria/embed-product",
-    "name": "Embed Product",
-    "url": "https://fal.run/bria/embed-product",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Seamlessly embed products into any scene with pixel-perfect control, automatic perspective, and natural lighting. Trained on licensed data - risk-free for advertising and eCommerce production.",
-      "status": "active",
-      "tags": [
-        "product-shot",
-        "advertising"
-      ],
-      "date": "2026-02-25T09:19:44.473Z",
-      "updatedAt": "2026-05-20T14:21:02.185Z"
-    }
-  },
-  {
     "id": "bria/extract-object",
     "name": "Extract Object",
     "url": "https://fal.run/bria/extract-object",
@@ -974,23 +958,6 @@
     }
   },
   {
-    "id": "bria/fibo-edit/erase_by_text",
-    "name": "Fibo Edit [Erase by Text]",
-    "url": "https://fal.run/bria/fibo-edit/erase_by_text",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Remove unwanted objects from images with a text prompt - fast, precise editing that seamlessly blends results. Built for production scale and trained on licensed data for safe commercial use.",
-      "status": "active",
-      "tags": [
-        "bria",
-        "fibo-edit",
-        "prompt-eraser"
-      ],
-      "date": "2026-01-20T11:21:02.673Z",
-      "updatedAt": "2026-05-20T14:21:55.063Z"
-    }
-  },
-  {
     "id": "bria/fibo-edit/relight",
     "name": "Fibo Edit [Relight]",
     "url": "https://fal.run/bria/fibo-edit/relight",
@@ -1041,23 +1008,6 @@
       ],
       "date": "2025-10-29T10:12:55.756Z",
       "updatedAt": "2026-05-20T14:06:11.064Z"
-    }
-  },
-  {
-    "id": "bria/fibo/generate/structured_prompt",
-    "name": "Fibo",
-    "url": "https://fal.run/bria/fibo/generate/structured_prompt",
-    "meta": {
-      "category": "text-to-json",
-      "description": "Structured Prompt Generation endpoint for Fibo, Bria's SOTA Open source model.",
-      "status": "active",
-      "tags": [
-        "bria",
-        "fibo",
-        "structured-prompting"
-      ],
-      "date": "2025-10-29T15:47:29.106Z",
-      "updatedAt": "2026-05-20T14:25:11.633Z"
     }
   },
   {
@@ -3283,6 +3233,22 @@
     }
   },
   {
+    "id": "fal-ai/finegrain-eraser",
+    "name": "Finegrain Eraser",
+    "url": "https://fal.run/fal-ai/finegrain-eraser",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Finegrain Eraser removes objects—along with their shadows, reflections, and lighting artifacts—using only natural language, seamlessly filling the scene with contextually accurate content.",
+      "status": "active",
+      "tags": [
+        "utility",
+        "editing"
+      ],
+      "date": "2025-04-09T19:56:33.112Z",
+      "updatedAt": "2026-10-20T22:01:09.957Z"
+    }
+  },
+  {
     "id": "fal-ai/finegrain-eraser/mask",
     "name": "Finegrain Eraser Mask",
     "url": "https://fal.run/fal-ai/finegrain-eraser/mask",
@@ -3464,6 +3430,19 @@
     }
   },
   {
+    "id": "fal-ai/flux-1/dev/image-to-image",
+    "name": "FLUX.1 [dev]",
+    "url": "https://fal.run/fal-ai/flux-1/dev/image-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX.1 [dev] is a 12 billion parameter flow transformer that generates high-quality images from text. It is suitable for personal and commercial use.\n",
+      "status": "active",
+      "tags": [],
+      "date": "2025-06-02T18:28:08.120Z",
+      "updatedAt": "2026-04-21T17:45:55.604Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-1/krea",
     "name": "FLUX.1 Krea [dev]",
     "url": "https://fal.run/fal-ai/flux-1/krea",
@@ -3474,6 +3453,19 @@
       "tags": [],
       "date": "2025-07-30T13:15:37.175Z",
       "updatedAt": "2026-04-21T17:45:57.074Z"
+    }
+  },
+  {
+    "id": "fal-ai/flux-1/krea/image-to-image",
+    "name": "FLUX.1 Krea [dev]",
+    "url": "https://fal.run/fal-ai/flux-1/krea/image-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX.1 Krea [dev] is a 12 billion parameter flow transformer that generates high-quality images from text with incredible aesthetics. It is suitable for personal and commercial use.\n",
+      "status": "active",
+      "tags": [],
+      "date": "2025-07-30T13:49:39.470Z",
+      "updatedAt": "2026-04-21T17:45:57.650Z"
     }
   },
   {
@@ -3558,22 +3550,6 @@
       ],
       "date": "2025-11-25T19:29:04.658Z",
       "updatedAt": "2026-11-19T00:23:34.330Z"
-    }
-  },
-  {
-    "id": "fal-ai/flux-2-lora-gallery/face-to-full-portrait",
-    "name": "Flux 2 Lora Gallery",
-    "url": "https://fal.run/fal-ai/flux-2-lora-gallery/face-to-full-portrait",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Extends a face into a full body portrait",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-11-25T19:37:05.640Z",
-      "updatedAt": "2026-04-21T17:46:37.953Z"
     }
   },
   {
@@ -3802,6 +3778,19 @@
       "tags": [],
       "date": "2026-01-19T16:30:59.857Z",
       "updatedAt": "2026-11-14T03:23:19.936Z"
+    }
+  },
+  {
+    "id": "fal-ai/flux-2/klein/4b/base/lora",
+    "name": "FLUX.2 [klein] 4B Base LoRA",
+    "url": "https://fal.run/fal-ai/flux-2/klein/4b/base/lora",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Text-to-image generation with LoRA support for FLUX.2 [klein] 4B Base from Black Forest Labs. Custom style adaptation and fine-tuned model variations.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-01-19T16:24:56.142Z",
+      "updatedAt": "2026-11-14T03:23:20.005Z"
     }
   },
   {
@@ -4473,21 +4462,6 @@
     }
   },
   {
-    "id": "fal-ai/flux/dev/redux",
-    "name": "FLUX.1 [dev] Redux",
-    "url": "https://fal.run/fal-ai/flux/dev/redux",
-    "meta": {
-      "category": "image-to-image",
-      "description": "FLUX.1 [dev] Redux is a high-performance endpoint for the FLUX.1 [dev] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
-      "status": "active",
-      "tags": [
-        ""
-      ],
-      "date": "2024-11-21T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:47:33.308Z"
-    }
-  },
-  {
     "id": "fal-ai/flux/krea",
     "name": "FLUX.1 Krea [dev]",
     "url": "https://fal.run/fal-ai/flux/krea",
@@ -4973,23 +4947,6 @@
       ],
       "date": "2025-12-30T12:54:39.431Z",
       "updatedAt": "2026-04-21T17:48:19.875Z"
-    }
-  },
-  {
-    "id": "fal-ai/hunyuan-motion/fast",
-    "name": "Hunyuan Motion [0.46B]",
-    "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
-    "meta": {
-      "category": "text-to-3d",
-      "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
-      "status": "active",
-      "tags": [
-        "text-to-3d",
-        "motion",
-        ""
-      ],
-      "date": "2025-12-30T12:58:39.853Z",
-      "updatedAt": "2026-04-21T17:48:20.404Z"
     }
   },
   {
@@ -5546,6 +5503,21 @@
     }
   },
   {
+    "id": "fal-ai/image-apps-v2/style-transfer",
+    "name": "Style Transfer",
+    "url": "https://fal.run/fal-ai/image-apps-v2/style-transfer",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Apply artistic styles like impressionism, cubism, or surrealism to your images.",
+      "status": "active",
+      "tags": [
+        "style-transfer"
+      ],
+      "date": "2025-09-18T01:44:34.974Z",
+      "updatedAt": "2026-04-21T17:48:57.816Z"
+    }
+  },
+  {
     "id": "fal-ai/image-apps-v2/virtual-try-on",
     "name": "Virtual Try-on",
     "url": "https://fal.run/fal-ai/image-apps-v2/virtual-try-on",
@@ -5592,6 +5564,22 @@
       ],
       "date": "2025-05-29T20:29:10.990Z",
       "updatedAt": "2026-04-21T17:49:06.173Z"
+    }
+  },
+  {
+    "id": "fal-ai/image-editing/hair-change",
+    "name": "Image Editing Hair Change",
+    "url": "https://fal.run/fal-ai/image-editing/hair-change",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Experiment with different hairstyles, from bald to any style you can imagine, while maintaining natural lighting and realistic results.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform"
+      ],
+      "date": "2025-05-29T20:29:16.914Z",
+      "updatedAt": "2026-04-21T17:49:06.698Z"
     }
   },
   {
@@ -5870,6 +5858,23 @@
       ],
       "date": "2026-10-05T12:43:18.405Z",
       "updatedAt": "2026-10-26T09:46:38.389Z"
+    }
+  },
+  {
+    "id": "fal-ai/kandinsky6-pro/text-to-video",
+    "name": "Kandinsky 6.0 Pro",
+    "url": "https://fal.run/fal-ai/kandinsky6-pro/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Kandinsky 6.0 Pro is Kandinsky Lab's flagship text-to-video model, generating high-resolution clips with cinematic motion and precise prompt adherence.",
+      "status": "active",
+      "tags": [
+        "text-to-video",
+        "kandinsky",
+        "lightweight"
+      ],
+      "date": "2026-10-05T12:44:36.136Z",
+      "updatedAt": "2026-10-26T09:45:43.643Z"
     }
   },
   {
@@ -6172,22 +6177,6 @@
         "editing"
       ],
       "date": "2026-08-31T18:17:21.978Z",
-      "updatedAt": "2026-09-01T21:51:13.659Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/o3/4k/video-to-video/reference",
-    "name": "Kling Video 4K Video to Video",
-    "url": "https://fal.run/fal-ai/kling-video/o3/4k/video-to-video/reference",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Kling's Native 4K is a video generation model that directly outputs professional-grade 4K video in one step, eliminating the need for post-production upscaling",
-      "status": "active",
-      "tags": [
-        "utility",
-        "editing"
-      ],
-      "date": "2026-08-31T18:18:32.678Z",
       "updatedAt": "2026-09-01T21:51:13.659Z"
     }
   },
@@ -6762,21 +6751,6 @@
     }
   },
   {
-    "id": "fal-ai/kokoro/hindi",
-    "name": "Kokoro TTS (Hindi)",
-    "url": "https://fal.run/fal-ai/kokoro/hindi",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "A fast and expressive Hindi text-to-speech model with clear pronunciation and accurate intonation.",
-      "status": "active",
-      "tags": [
-        "speech"
-      ],
-      "date": "2025-02-14T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:50:38.488Z"
-    }
-  },
-  {
     "id": "fal-ai/kokoro/italian",
     "name": "Kokoro TTS (Italian)",
     "url": "https://fal.run/fal-ai/kokoro/italian",
@@ -6978,6 +6952,19 @@
     }
   },
   {
+    "id": "fal-ai/longcat-video/distilled/text-to-video/720p",
+    "name": "LongCat Video Distilled",
+    "url": "https://fal.run/fal-ai/longcat-video/distilled/text-to-video/720p",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate long videos in 720p/30fps from text using LongCat Video Distilled",
+      "status": "active",
+      "tags": [],
+      "date": "2025-10-30T14:41:43.380Z",
+      "updatedAt": "2026-01-26T21:42:29.849Z"
+    }
+  },
+  {
     "id": "fal-ai/longcat-video/image-to-video/720p",
     "name": "LongCat Video",
     "url": "https://fal.run/fal-ai/longcat-video/image-to-video/720p",
@@ -7088,19 +7075,6 @@
       "tags": [],
       "date": "2026-03-14T01:53:40.952Z",
       "updatedAt": "2026-10-20T22:10:52.904Z"
-    }
-  },
-  {
-    "id": "fal-ai/ltx-2.3-22b/text-to-video",
-    "name": "LTX-2.3 22B",
-    "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate video with audio from text using LTX-2.3",
-      "status": "active",
-      "tags": [],
-      "date": "2026-03-14T01:49:44.949Z",
-      "updatedAt": "2026-10-20T22:11:36.602Z"
     }
   },
   {
@@ -7402,19 +7376,6 @@
       "tags": [],
       "date": "2024-11-21T00:00:00.000Z",
       "updatedAt": "2026-10-19T14:57:02.858Z"
-    }
-  },
-  {
-    "id": "fal-ai/ltx23-trainer-v2/i2v",
-    "name": "LTX 2.3 Trainer (V2) - Image-to-Video",
-    "url": "https://fal.run/fal-ai/ltx23-trainer-v2/i2v",
-    "meta": {
-      "category": "training",
-      "description": "Fine-tune LTX 2.3 to animate a starting image — supply a still plus a prompt at inference and the model generates a video that begins from that frame.",
-      "status": "active",
-      "tags": [],
-      "date": "2026-06-17T02:45:22.918Z",
-      "updatedAt": "2026-12-04T03:23:29.213Z"
     }
   },
   {
@@ -8110,21 +8071,6 @@
     }
   },
   {
-    "id": "fal-ai/moondream-next/detection",
-    "name": "MoonDreamNext Detection",
-    "url": "https://fal.run/fal-ai/moondream-next/detection",
-    "meta": {
-      "category": "image-to-image",
-      "description": "MoonDreamNext Detection is a multimodal vision-language model for gaze detection, bbox detection, point detection, and more.",
-      "status": "active",
-      "tags": [
-        "multimodal"
-      ],
-      "date": "2025-01-09T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:52:21.197Z"
-    }
-  },
-  {
     "id": "fal-ai/moondream2",
     "name": "Moondream2",
     "url": "https://fal.run/fal-ai/moondream2",
@@ -8679,22 +8625,6 @@
     }
   },
   {
-    "id": "fal-ai/pixverse/sound-effects",
-    "name": "PixVerse Sound Effects",
-    "url": "https://fal.run/fal-ai/pixverse/sound-effects",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Add immersive sound effects and background music to your videos using PixVerse sound effects  generation",
-      "status": "active",
-      "tags": [
-        "audio",
-        "utility"
-      ],
-      "date": "2025-07-07T20:56:55.765Z",
-      "updatedAt": "2026-06-17T18:20:01.178Z"
-    }
-  },
-  {
     "id": "fal-ai/pixverse/swap",
     "name": "PixVerse Swap",
     "url": "https://fal.run/fal-ai/pixverse/swap",
@@ -8705,6 +8635,21 @@
       "tags": [],
       "date": "2025-11-10T14:14:52.148Z",
       "updatedAt": "2026-10-20T22:12:18.857Z"
+    }
+  },
+  {
+    "id": "fal-ai/pixverse/v4.5/effects",
+    "name": "PixVerse V4.5 Effects",
+    "url": "https://fal.run/fal-ai/pixverse/v4.5/effects",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Generate high quality video clips with different effects using PixVerse v4.5",
+      "status": "active",
+      "tags": [
+        "image-to-video"
+      ],
+      "date": "2025-05-15T15:44:19.595Z",
+      "updatedAt": "2026-10-20T22:12:52.189Z"
     }
   },
   {
@@ -9180,6 +9125,22 @@
     }
   },
   {
+    "id": "fal-ai/qwen-image-edit-plus-lora-gallery/integrate-product",
+    "name": "Qwen Image Edit Plus Lora Gallery",
+    "url": "https://fal.run/fal-ai/qwen-image-edit-plus-lora-gallery/integrate-product",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Blend products into backgrounds with automatic perspective and lighting correction",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform"
+      ],
+      "date": "2025-11-11T20:16:11.899Z",
+      "updatedAt": "2026-04-21T17:53:33.712Z"
+    }
+  },
+  {
     "id": "fal-ai/qwen-image-edit-plus-lora-gallery/multiple-angles",
     "name": "Qwen Image Edit Plus Lora Gallery",
     "url": "https://fal.run/fal-ai/qwen-image-edit-plus-lora-gallery/multiple-angles",
@@ -9258,22 +9219,6 @@
       ],
       "date": "2025-12-19T15:38:51.622Z",
       "updatedAt": "2026-10-20T22:21:06.428Z"
-    }
-  },
-  {
-    "id": "fal-ai/qwen-image-layered/lora",
-    "name": "Qwen Image Layered",
-    "url": "https://fal.run/fal-ai/qwen-image-layered/lora",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Qwen-Image-Layered is a model capable of decomposing an image into multiple RGBA layers. Use loras to get your custom outputs.",
-      "status": "active",
-      "tags": [
-        "qwen",
-        "lora"
-      ],
-      "date": "2025-12-24T17:45:40.614Z",
-      "updatedAt": "2026-04-21T17:53:49.335Z"
     }
   },
   {
@@ -9566,6 +9511,19 @@
       ],
       "date": "2025-07-22T20:22:14.996Z",
       "updatedAt": "2026-06-24T16:20:56.785Z"
+    }
+  },
+  {
+    "id": "fal-ai/rife/exr",
+    "name": "Rife",
+    "url": "https://fal.run/fal-ai/rife/exr",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Interpolate videos with RIFE - Real-Time Intermediate Flow Estimation",
+      "status": "active",
+      "tags": [],
+      "date": "2026-12-04T18:40:56.087Z",
+      "updatedAt": "2026-12-04T18:40:56.087Z"
     }
   },
   {
@@ -10093,23 +10051,6 @@
     }
   },
   {
-    "id": "fal-ai/stable-audio-3/medium/base/text-to-audio",
-    "name": "Stable Audio 3 Medium Base Text to Audio",
-    "url": "https://fal.run/fal-ai/stable-audio-3/medium/base/text-to-audio",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "Stable Audio 3 Medium Base is the foundational 1.4 billion parameter text-to-audio checkpoint generating stereo music up to 6 minutes, intended as the unmodified base for custom fine-tuning workflows.",
-      "status": "active",
-      "tags": [
-        "music",
-        "audio",
-        "stereo"
-      ],
-      "date": "2026-05-22T15:14:47.254Z",
-      "updatedAt": "2026-07-01T04:56:00.169Z"
-    }
-  },
-  {
     "id": "fal-ai/stable-audio-3/medium/text-to-audio",
     "name": "Stable Audio 3",
     "url": "https://fal.run/fal-ai/stable-audio-3/medium/text-to-audio",
@@ -10123,23 +10064,6 @@
         "stereo"
       ],
       "date": "2026-05-22T15:10:08.656Z",
-      "updatedAt": "2026-07-01T04:56:00.169Z"
-    }
-  },
-  {
-    "id": "fal-ai/stable-audio-3/small/music/audio-to-audio",
-    "name": "Stable Audio 3",
-    "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-to-audio",
-    "meta": {
-      "category": "audio-to-audio",
-      "description": "Stable Audio 3 Small Music audio-to-audio is a 459 million parameter latent diffusion model that transforms input music into new variations up to 2 minutes guided by text prompts.",
-      "status": "active",
-      "tags": [
-        "music",
-        "style-transfer",
-        "remix"
-      ],
-      "date": "2026-05-22T15:47:07.213Z",
       "updatedAt": "2026-07-01T04:56:00.169Z"
     }
   },
@@ -11789,25 +11713,6 @@
     }
   },
   {
-    "id": "heygen/avatar-6/identity-to-video",
-    "name": "HeyGen Avatar 6 Identity to Video",
-    "url": "https://fal.run/heygen/avatar-6/identity-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "HeyGen Avatar 6 generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
-      "status": "active",
-      "tags": [
-        "heygen",
-        "avatar",
-        "talking-avatar",
-        "lip-sync",
-        "text-to-video"
-      ],
-      "date": "2026-11-16T19:51:36.902Z",
-      "updatedAt": "2026-11-25T03:23:38.561Z"
-    }
-  },
-  {
     "id": "heygen/avatar-6/image-to-video",
     "name": "HeyGen Avatar 6 Image to Video",
     "url": "https://fal.run/heygen/avatar-6/image-to-video",
@@ -12419,6 +12324,24 @@
     }
   },
   {
+    "id": "kandinsky/image-sr/v2",
+    "name": "Kandinsky Image SR 2.0",
+    "url": "https://fal.run/kandinsky/image-sr/v2",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Kandinsky ImageSR 2.0 enhances and upscales images, reconstructing fine details and textures while maintaining the overall structure and composition of the source image.",
+      "status": "active",
+      "tags": [
+        "upscale",
+        "super-resolution",
+        "image enhancement",
+        "restoration"
+      ],
+      "date": "2026-12-03T13:19:18.230Z",
+      "updatedAt": "2026-12-04T21:47:25.284Z"
+    }
+  },
+  {
     "id": "kling/v4/flash/image-to-video",
     "name": "Kling 4.0 Flash Image to Video",
     "url": "https://fal.run/kling/v4/flash/image-to-video",
@@ -12922,6 +12845,23 @@
       ],
       "date": "2026-11-10T18:15:58.904Z",
       "updatedAt": "2026-11-10T19:04:53.506Z"
+    }
+  },
+  {
+    "id": "lightricks/ltx-2.5/shot-edit",
+    "name": "LTX 2.5 Shot Edit",
+    "url": "https://fal.run/lightricks/ltx-2.5/shot-edit",
+    "meta": {
+      "category": "video-to-video",
+      "description": "LTX 2.5 Shot Edit propagates changes from edited keyframes across a source video, guided by a text prompt and adjustable effect strength.",
+      "status": "active",
+      "tags": [
+        "video-editing",
+        "keyframes",
+        "vfx"
+      ],
+      "date": "2026-11-30T17:53:31.855Z",
+      "updatedAt": "2026-12-05T03:23:41.477Z"
     }
   },
   {
@@ -15453,6 +15393,60 @@
       ],
       "date": "2026-04-07T19:26:26.334Z",
       "updatedAt": "2026-10-20T22:17:10.600Z"
+    }
+  },
+  {
+    "id": "tripo3d/h3.5/image-to-3d",
+    "name": "Tripo H3.5 Image to 3D",
+    "url": "https://fal.run/tripo3d/h3.5/image-to-3d",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Tripo H3.5 generates detailed 3D models from a single reference image, preserving proportions, complex poses, fine structures, and clear separation between parts.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "geometry",
+        "high-fidelity"
+      ],
+      "date": "2026-12-04T10:47:07.958Z",
+      "updatedAt": "2026-12-04T20:29:08.219Z"
+    }
+  },
+  {
+    "id": "tripo3d/h3.5/multiview-to-3d",
+    "name": "Tripo H3.5 Multiview to 3D",
+    "url": "https://fal.run/tripo3d/h3.5/multiview-to-3d",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Tripo H3.5 generates detailed 3D models from multiple reference views, capturing proportions, fine structures, and spatial relationships across different angles.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "multiview-to-3d",
+        "geometry",
+        "high-fidelity"
+      ],
+      "date": "2026-12-04T10:49:45.984Z",
+      "updatedAt": "2026-12-04T20:29:11.143Z"
+    }
+  },
+  {
+    "id": "tripo3d/h3.5/text-to-3d",
+    "name": "Tripo H3.5 Text to 3D",
+    "url": "https://fal.run/tripo3d/h3.5/text-to-3d",
+    "meta": {
+      "category": "text-to-3d",
+      "description": "Tripo H3.5 generates detailed 3D models from text descriptions, with geometric surface detail, crisp edges, clean surfaces, and distinct structural features.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "text-to-3d",
+        "geometry",
+        "high-fidelity"
+      ],
+      "date": "2026-12-04T10:46:20.728Z",
+      "updatedAt": "2026-12-04T20:29:03.309Z"
     }
   },
   {
