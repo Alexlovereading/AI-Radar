@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:25:10.874Z",
+  "generatedAt": "2026-12-05T10:44:31.234Z",
   "shanghaiDate": "2026-12-05",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 4,
+      "count": 8,
       "note": ""
     },
     {
@@ -54,6 +54,82 @@
   ],
   "items": [
     {
+      "slug": "github-trending-alishahryar1-free-claude-code",
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 89,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "stars": 76833,
+        "starsToday": 388,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-05T10:44:28.835Z"
+    },
+    {
+      "slug": "github-trending-unslothai-unsloth",
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 85,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 26,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "stars": 80943,
+        "starsToday": 175,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-05T10:44:28.832Z"
+    },
+    {
       "slug": "github-trending-cursor-plugins",
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
@@ -85,16 +161,16 @@
       ],
       "meta": {
         "description": "Cursor plugin specification and official plugins",
-        "stars": 21762,
+        "stars": 21764,
         "starsToday": 279,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-05T10:25:08.091Z"
+      "detectedAt": "2026-12-05T10:44:28.834Z"
     },
     {
-      "slug": "github-trending-tauricresearch-tradingagents",
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
+      "slug": "github-trending-niko1221-strata",
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -122,20 +198,20 @@
         }
       ],
       "meta": {
-        "description": "TradingAgents: Towards Agentic Finance Research",
-        "stars": 125390,
-        "starsToday": 215,
-        "language": "TypeScript"
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "stars": 51374,
+        "starsToday": 787,
+        "language": "C++"
       },
-      "detectedAt": "2026-12-05T10:25:08.093Z"
+      "detectedAt": "2026-12-05T10:44:28.833Z"
     },
     {
-      "slug": "github-trending-chromedevtools-chrome-devtools-mcp",
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "slug": "github-trending-ggml-org-llama-cpp",
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
-      "score": 63,
+      "score": 64,
       "tier": "watch",
       "breakdown": [
         {
@@ -143,7 +219,7 @@
           "label": "主题与事件重要性"
         },
         {
-          "points": 24,
+          "points": 25,
           "label": "当天热度"
         },
         {
@@ -160,50 +236,12 @@
         }
       ],
       "meta": {
-        "description": "Chrome DevTools for coding agents",
-        "stars": 60761,
-        "starsToday": 158,
-        "language": "TypeScript"
+        "description": "LLM inference in C/C++",
+        "stars": 137374,
+        "starsToday": 169,
+        "language": "C++"
       },
-      "detectedAt": "2026-12-05T10:25:08.093Z"
-    },
-    {
-      "slug": "github-trending-infisical-infisical",
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 55,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 10,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 31559,
-        "starsToday": 66,
-        "language": "TypeScript"
-      },
-      "detectedAt": "2026-12-05T10:25:08.066Z"
+      "detectedAt": "2026-12-05T10:44:28.833Z"
     }
   ]
 }
