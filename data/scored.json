@@ -14251,6 +14251,48 @@
     ]
   },
   {
+    "key": "blackforestlabsflung8b",
+    "name": "black-forest-labs/flung-8b",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "black-forest-labs/flung-8b",
+        "name": "black-forest-labs/flung-8b",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "detectedAt": "2026-12-05T13:44:35.444Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 621,
+          "likes": 167
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
