@@ -151,19 +151,6 @@
     }
   },
   {
-    "id": "anthracite-org/magnum-v4-72b",
-    "name": "Magnum v4 72B",
-    "url": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000005",
-        "input_cache_read": "0.0000025"
-      },
-      "context_length": 32768
-    }
-  },
-  {
     "id": "anthropic/claude-fable-5",
     "name": "Anthropic: Claude Fable 5",
     "url": "https://openrouter.ai/anthropic/claude-fable-5",
@@ -966,9 +953,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
     "meta": {
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.00000038",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.000000259",
+        "completion": "0.0000008",
+        "input_cache_read": "0.00000014"
       },
       "context_length": 163840
     }
@@ -1043,7 +1030,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000062544",
+        "prompt": "0.00000060516",
         "completion": "0.0000015075",
         "input_cache_read": "0.00000022"
       },
@@ -1985,11 +1972,10 @@
     "url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
     "meta": {
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000008",
+        "completion": "0.00000011"
       },
-      "context_length": 8192
+      "context_length": 4096
     }
   },
   {
@@ -2145,19 +2131,6 @@
         "completion": "0"
       },
       "context_length": 262144
-    }
-  },
-  {
-    "id": "mancer/weaver",
-    "name": "Mancer: Weaver (alpha)",
-    "url": "https://openrouter.ai/mancer/weaver",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000003"
-      },
-      "context_length": 8000
     }
   },
   {
@@ -2376,6 +2349,7 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -6080,9 +6054,9 @@
     "url": "https://openrouter.ai/tencent/hy3",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000825",
-        "completion": "0.00000033",
-        "input_cache_read": "0.000000020625",
+        "prompt": "0.000000132",
+        "completion": "0.000000528",
+        "input_cache_read": "0.000000033",
         "overrides": [
           {
             "utc_start": 0,
@@ -6109,9 +6083,9 @@
     "url": "https://openrouter.ai/tencent/hy4",
     "meta": {
       "pricing": {
-        "prompt": "0.000000417",
-        "completion": "0.0000012505",
-        "input_cache_read": "0.000000021"
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "input_cache_read": "0.000000042"
       },
       "context_length": 1048576
     }
@@ -6135,9 +6109,9 @@
     "url": "https://openrouter.ai/tencent/hy4-preview",
     "meta": {
       "pricing": {
-        "prompt": "0.0000007506",
-        "completion": "0.0000022509",
-        "input_cache_read": "0.0000000378",
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "input_cache_read": "0.000000042",
         "overrides": [
           {
             "utc_start": 0,
@@ -6284,19 +6258,6 @@
         "completion": "-1"
       },
       "context_length": 1000000
-    }
-  },
-  {
-    "id": "undi95/remm-slerp-l2-13b",
-    "name": "ReMM SLERP 13B",
-    "url": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 6144
     }
   },
   {
