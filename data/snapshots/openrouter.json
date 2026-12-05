@@ -2487,19 +2487,6 @@
     }
   },
   {
-    "id": "mistralai/devstral-2512",
-    "name": "Mistral: Devstral 2 2512",
-    "url": "https://openrouter.ai/mistralai/devstral-2512",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.000002",
-        "input_cache_read": "0.00000004"
-      },
-      "context_length": 262144
-    }
-  },
-  {
     "id": "mistralai/ministral-14b-2512",
     "name": "Mistral: Ministral 3 14B 2512",
     "url": "https://openrouter.ai/mistralai/ministral-14b-2512",
@@ -2549,32 +2536,6 @@
         "input_cache_read": "0.0000000075"
       },
       "context_length": 262144
-    }
-  },
-  {
-    "id": "mistralai/mistral-large",
-    "name": "Mistral Large",
-    "url": "https://openrouter.ai/mistralai/mistral-large",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 128000
-    }
-  },
-  {
-    "id": "mistralai/mistral-large-2407",
-    "name": "Mistral Large 2407",
-    "url": "https://openrouter.ai/mistralai/mistral-large-2407",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 131072
     }
   },
   {
@@ -2653,19 +2614,6 @@
     }
   },
   {
-    "id": "mistralai/mistral-saba",
-    "name": "Mistral: Saba",
-    "url": "https://openrouter.ai/mistralai/mistral-saba",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000006",
-        "input_cache_read": "0.00000002"
-      },
-      "context_length": 32768
-    }
-  },
-  {
     "id": "mistralai/mistral-small-24b-instruct-2501",
     "name": "Mistral: Mistral Small 3",
     "url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
@@ -2725,19 +2673,6 @@
         "completion": "0.0000002"
       },
       "context_length": 256000
-    }
-  },
-  {
-    "id": "mistralai/mixtral-8x22b-instruct",
-    "name": "Mistral: Mixtral 8x22B Instruct",
-    "url": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 65536
     }
   },
   {
@@ -3053,42 +2988,6 @@
         "completion": "-1"
       },
       "context_length": 1000000
-    }
-  },
-  {
-    "id": "openai/gpt-3.5-turbo-0613",
-    "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-    "url": "https://openrouter.ai/openai/gpt-3.5-turbo-0613",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002"
-      },
-      "context_length": 4095
-    }
-  },
-  {
-    "id": "openai/gpt-3.5-turbo-16k",
-    "name": "OpenAI: GPT-3.5 Turbo 16k",
-    "url": "https://openrouter.ai/openai/gpt-3.5-turbo-16k",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000003",
-        "completion": "0.000004"
-      },
-      "context_length": 16385
-    }
-  },
-  {
-    "id": "openai/gpt-4",
-    "name": "OpenAI: GPT-4",
-    "url": "https://openrouter.ai/openai/gpt-4",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00003",
-        "completion": "0.00006"
-      },
-      "context_length": 8191
     }
   },
   {
@@ -5509,9 +5408,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000106",
-        "completion": "0.000000794",
-        "input_cache_read": "0.000000095"
+        "prompt": "0.000000101",
+        "completion": "0.000000755",
+        "input_cache_read": "0.000000091"
       },
       "context_length": 262144
     }
