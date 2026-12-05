@@ -1030,7 +1030,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000029082",
+        "prompt": "0.00000028068",
         "completion": "0.0000015497",
         "input_cache_read": "0.00000024"
       },
@@ -5431,9 +5431,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000122",
-        "input_cache_read": "0.000000075"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -6530,19 +6530,6 @@
         "prompt": "0.00000014",
         "completion": "0.00000028",
         "input_cache_read": "0.0000000028"
-      },
-      "context_length": 1048576
-    }
-  },
-  {
-    "id": "xiaomi/mimo-v2.6-flash-mopd",
-    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-    "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000005",
-        "input_cache_read": "0.000000025"
       },
       "context_length": 1048576
     }
