@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:25:31.358Z",
+  "generatedAt": "2026-12-06T10:44:54.254Z",
   "shanghaiDate": "2026-12-06",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 8,
+      "count": 6,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-alishahryar1-free-claude-code",
-      "name": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "stars": 77597,
-        "starsToday": 397,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-06T10:25:28.936Z"
-    },
-    {
       "slug": "github-trending-unslothai-unsloth",
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
@@ -123,11 +85,49 @@
       ],
       "meta": {
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "stars": 81396,
+        "stars": 81402,
         "starsToday": 181,
         "language": "Python"
       },
-      "detectedAt": "2026-12-06T10:25:28.932Z"
+      "detectedAt": "2026-12-06T10:44:51.835Z"
+    },
+    {
+      "slug": "github-trending-debpalash-voicestudio",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 75,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 26,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "stars": 123748,
+        "starsToday": 756,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-06T10:44:51.834Z"
     },
     {
       "slug": "github-trending-infisical-infisical",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 32234,
+        "stars": 32244,
         "starsToday": 499,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-06T10:25:28.895Z"
+      "detectedAt": "2026-12-06T10:44:51.832Z"
     },
     {
       "slug": "github-trending-chromedevtools-chrome-devtools-mcp",
@@ -199,16 +199,16 @@
       ],
       "meta": {
         "description": "Chrome DevTools for coding agents",
-        "stars": 61146,
+        "stars": 61151,
         "starsToday": 345,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-06T10:25:28.937Z"
+      "detectedAt": "2026-12-06T10:44:51.833Z"
     },
     {
-      "slug": "github-trending-cursor-plugins",
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
+      "slug": "github-trending-niko1221-strata",
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -236,12 +236,12 @@
         }
       ],
       "meta": {
-        "description": "Cursor plugin specification and official plugins",
-        "stars": 22003,
-        "starsToday": 274,
-        "language": "TypeScript"
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "stars": 52509,
+        "starsToday": 804,
+        "language": "C++"
       },
-      "detectedAt": "2026-12-06T10:25:28.935Z"
+      "detectedAt": "2026-12-06T10:44:51.797Z"
     },
     {
       "slug": "hackernews-50780294",
@@ -249,7 +249,7 @@
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "hackernews",
       "sourceLabel": "Hacker News",
-      "score": 50,
+      "score": 48,
       "tier": "watch",
       "breakdown": [
         {
@@ -265,7 +265,7 @@
           "label": "来源可信度"
         },
         {
-          "points": 8,
+          "points": 6,
           "label": "时效性"
         },
         {
@@ -280,7 +280,7 @@
         "num_comments": 14,
         "created_at": "2026-12-06T02:30:00Z"
       },
-      "detectedAt": "2026-12-06T10:25:29.539Z"
+      "detectedAt": "2026-12-06T10:44:52.460Z"
     }
   ]
 }
