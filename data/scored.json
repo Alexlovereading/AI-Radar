@@ -375293,6 +375293,44 @@
     ]
   },
   {
+    "key": "strataengineqwen435ba3bstrata",
+    "name": "strata-engine/Qwen4-35B-A3B-Strata",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "name": "strata-engine/Qwen4-35B-A3B-Strata",
+        "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+        "detectedAt": "2026-12-06T02:15:51.327Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 273879,
+          "likes": 212
+        }
+      }
+    ]
+  },
+  {
     "key": "manokaran1916llama323bfooddeliverygguf",
     "name": "manokaran1916/llama-3.2-3b-food-delivery-gguf",
     "score": 25,
