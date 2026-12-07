@@ -1021,8 +1021,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000078768",
-        "completion": "0.000001564",
+        "prompt": "0.00000077754",
+        "completion": "0.0000015851",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1034,9 +1034,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001401",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000014"
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
@@ -2029,6 +2029,19 @@
         "prompt": "0.0000005",
         "completion": "0.000001",
         "input_cache_read": "0.00000005"
+      },
+      "context_length": 262144
+    }
+  },
+  {
+    "id": "inclusionai/ling-3.2-flash",
+    "name": "inclusionAI: Ling 3.2 Flash",
+    "url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
       },
       "context_length": 262144
     }
@@ -6824,9 +6837,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000013992",
-        "completion": "0.00000041976",
-        "input_cache_read": "0.000000004452"
+        "prompt": "0.0000001259",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
