@@ -368232,6 +368232,141 @@
     ]
   },
   {
+    "key": "zaiglm52tee",
+    "name": "Z.ai: GLM 5.2 (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "z-ai/glm-5.2:tee",
+        "name": "Z.ai: GLM 5.2 (TEE)",
+        "url": "https://openrouter.ai/z-ai/glm-5.2:tee",
+        "detectedAt": "2026-12-07T20:10:29.075Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000055",
+            "completion": "0.00000175",
+            "input_cache_read": "0.000000055"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "zaiglm51tee",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "z-ai/glm-5.1:tee",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+        "detectedAt": "2026-12-07T20:10:29.075Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000085",
+            "completion": "0.00000275",
+            "input_cache_read": "0.000000085"
+          },
+          "context_length": 202752
+        }
+      }
+    ]
+  },
+  {
+    "key": "googlegemma426ba4btee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "google/gemma-4-26b-a4b-it:tee",
+        "name": "Google: Gemma 4 26B A4B  (TEE)",
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+        "detectedAt": "2026-12-07T20:10:29.075Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000045",
+            "completion": "0.000000165",
+            "input_cache_read": "0.0000000045"
+          },
+          "context_length": 262144
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -713969,6 +714104,88 @@
           ],
           "date": "2026-11-30T17:53:31.855Z",
           "updatedAt": "2026-12-05T03:23:41.477Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "qwenqwen435ba3btee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "qwen/qwen4-35b-a3b:tee",
+        "name": "Qwen: Qwen4 35B A3B (TEE)",
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+        "detectedAt": "2026-12-07T20:10:29.075Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000039",
+            "completion": "0.00000029",
+            "input_cache_read": "0.000000002925"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "thinkingmachinesinkling2minitee",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "thinkingmachines/inkling-2-mini:tee",
+        "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+        "detectedAt": "2026-12-07T20:10:29.075Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000025",
+            "completion": "0.0000001",
+            "input_cache_read": "0.0000000025"
+          },
+          "context_length": 262144
         }
       }
     ]
