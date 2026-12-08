@@ -714913,6 +714913,44 @@
     ]
   },
   {
+    "key": "nvidiaegohandv2ea",
+    "name": "nvidia/EgoHand-v2-EA",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "nvidia/EgoHand-v2-EA",
+        "name": "nvidia/EgoHand-v2-EA",
+        "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+        "detectedAt": "2026-12-08T19:08:59.031Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 0
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
