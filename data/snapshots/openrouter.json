@@ -2245,7 +2245,9 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "input_cache_read": "0.000000004"
+        "web_search": "0.0025",
+        "input_cache_read": "0.000000004",
+        "input_cache_write": "0.000000125"
       },
       "context_length": 1048576
     }
@@ -2427,9 +2429,9 @@
     "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -3811,18 +3813,18 @@
     "url": "https://openrouter.ai/openai/gpt-5.6-sol",
     "meta": {
       "pricing": {
-        "prompt": "0.000005",
-        "completion": "0.00003",
+        "prompt": "0.0000055",
+        "completion": "0.000033",
         "web_search": "0.01",
-        "input_cache_read": "0.0000005",
-        "input_cache_write": "0.00000625",
+        "input_cache_read": "0.00000055",
+        "input_cache_write": "0.000006875",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.00001",
-            "completion": "0.000045",
-            "input_cache_read": "0.000001",
-            "input_cache_write": "0.0000125"
+            "prompt": "0.000011",
+            "completion": "0.0000495",
+            "input_cache_read": "0.0000011",
+            "input_cache_write": "0.00001375"
           }
         ]
       },
@@ -5346,9 +5348,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000122",
-        "input_cache_read": "0.000000075"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
