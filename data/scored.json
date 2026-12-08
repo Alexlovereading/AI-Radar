@@ -714835,6 +714835,48 @@
     ]
   },
   {
+    "key": "googlenanobanana3",
+    "name": "Google: Nano Banana 3",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "google/gemini-nano-banana-3",
+        "name": "Google: Nano Banana 3",
+        "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+        "detectedAt": "2026-12-08T17:09:54.098Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000015",
+            "completion": "0.0000075",
+            "image_output": "0.00003",
+            "web_search": "0.014"
+          },
+          "context_length": 131072
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -741536,6 +741578,36 @@
           ],
           "contentSnippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
         }
+      }
+    ]
+  },
+  {
+    "key": "nanobanana3bringsprecisecreativecontroltoyourimages",
+    "name": "Nano Banana 3 brings precise creative control to your images",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "deepmind",
+        "sourceLabel": "Google DeepMind",
+        "category": "official-source",
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "name": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "detectedAt": "2026-12-08T17:10:02.758Z",
+        "meta": {}
       }
     ]
   },

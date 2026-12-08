@@ -1021,8 +1021,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000078768",
-        "completion": "0.000001564",
+        "prompt": "0.00000077585",
+        "completion": "0.0000015793",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1839,6 +1839,20 @@
         "input_cache_write": "0"
       },
       "context_length": 65536
+    }
+  },
+  {
+    "id": "google/gemini-nano-banana-3",
+    "name": "Google: Nano Banana 3",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image_output": "0.00003",
+        "web_search": "0.014"
+      },
+      "context_length": 131072
     }
   },
   {
