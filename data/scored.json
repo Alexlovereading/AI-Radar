@@ -368485,6 +368485,51 @@
     ]
   },
   {
+    "key": "googlegemma431btee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "google/gemma-4-31b-it:tee",
+        "name": "Google: Gemma 4 31B (TEE)",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+        "detectedAt": "2026-12-08T12:16:00.479Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000096",
+            "completion": "0.000000296",
+            "input_cache_read": "0.0000000096"
+          },
+          "context_length": 131072
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -375864,6 +375909,20 @@
           "pipeline_tag": "image-to-video",
           "downloads": 0,
           "likes": 200
+        }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "GensPI/Vidu-S3",
+        "name": "GensPI/Vidu-S3",
+        "url": "https://huggingface.co/GensPI/Vidu-S3",
+        "detectedAt": "2026-12-08T12:16:00.973Z",
+        "meta": {
+          "pipeline_tag": "image-to-video",
+          "downloads": 0,
+          "likes": 202
         }
       }
     ]
@@ -714520,6 +714579,47 @@
             "input_cache_write": "0"
           },
           "context_length": 65536
+        }
+      }
+    ]
+  },
+  {
+    "key": "amazonergotee",
+    "name": "Amazon Ergo (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "amazon/ergo-1.0:tee",
+        "name": "Amazon Ergo (TEE)",
+        "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+        "detectedAt": "2026-12-08T12:16:00.479Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000765",
+            "completion": "0.000002385",
+            "input_cache_read": "0.0000000270045"
+          },
+          "context_length": 1048576
         }
       }
     ]

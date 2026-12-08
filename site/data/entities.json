@@ -79140,6 +79140,22 @@
     "isRumor": true
   },
   {
+    "slug": "googlegemma431btee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "google/gemma-4-31b-it:tee",
+    "score": 35,
+    "lastVerified": "2026-12-08",
+    "sources": [
+      {
+        "label": "OpenRouter",
+        "url": "https://openrouter.ai/google/gemma-4-31b-it:tee"
+      }
+    ],
+    "isRumor": true
+  },
+  {
     "slug": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "status": "public-preview",
@@ -81932,6 +81948,10 @@
     "score": 30,
     "lastVerified": "2026-12-08",
     "sources": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/GensPI/Vidu-S3"
+      },
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/GensPI/Vidu-S3"
@@ -152379,6 +152399,22 @@
       {
         "label": "OpenRouter",
         "url": "https://openrouter.ai/google/gemini-nano-banana-2.1:batch"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "amazonergotee",
+    "name": "Amazon Ergo (TEE)",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "amazon/ergo-1.0:tee",
+    "score": 25,
+    "lastVerified": "2026-12-08",
+    "sources": [
+      {
+        "label": "OpenRouter",
+        "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
       }
     ],
     "isRumor": true

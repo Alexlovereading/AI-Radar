@@ -90,6 +90,19 @@
     }
   },
   {
+    "id": "amazon/ergo-1.0:tee",
+    "name": "Amazon Ergo (TEE)",
+    "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000765",
+        "completion": "0.000002385",
+        "input_cache_read": "0.0000000270045"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "amazon/nova-2-lite-v1",
     "name": "Amazon: Nova 2 Lite",
     "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
@@ -1962,6 +1975,19 @@
         "completion": "0"
       },
       "context_length": 262144
+    }
+  },
+  {
+    "id": "google/gemma-4-31b-it:tee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000096",
+        "completion": "0.000000296",
+        "input_cache_read": "0.0000000096"
+      },
+      "context_length": 131072
     }
   },
   {
