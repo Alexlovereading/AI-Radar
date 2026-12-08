@@ -1021,7 +1021,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000089",
+        "prompt": "0.00000087894",
         "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
@@ -1034,9 +1034,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.0000002696",
+        "prompt": "0.0000002423",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000027"
+        "input_cache_read": "0.00000024"
       },
       "context_length": 1048576
     }
@@ -1047,7 +1047,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000503",
+        "prompt": "0.00000005",
         "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       },
@@ -1976,19 +1976,6 @@
         "completion": "0"
       },
       "context_length": 262144
-    }
-  },
-  {
-    "id": "google/gemma-4-31b-it:tee",
-    "name": "Google: Gemma 4 31B (TEE)",
-    "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000000096",
-        "completion": "0.000000296",
-        "input_cache_read": "0.0000000096"
-      },
-      "context_length": 131072
     }
   },
   {
@@ -6937,9 +6924,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000002696",
+        "prompt": "0.0000002423",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000027"
+        "input_cache_read": "0.00000024"
       },
       "context_length": 1048576
     }
