@@ -126,19 +126,6 @@
     }
   },
   {
-    "id": "amazon/nova-premier-v1",
-    "name": "Amazon: Nova Premier 1.0",
-    "url": "https://openrouter.ai/amazon/nova-premier-v1",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.0000125",
-        "input_cache_read": "0.000000625"
-      },
-      "context_length": 1000000
-    }
-  },
-  {
     "id": "amazon/nova-pro-v1",
     "name": "Amazon: Nova Pro 1.0",
     "url": "https://openrouter.ai/amazon/nova-pro-v1",
@@ -2956,7 +2943,7 @@
         "completion": "0.00000016",
         "input_cache_read": "0.00000003"
       },
-      "context_length": 262144
+      "context_length": 1048576
     }
   },
   {
