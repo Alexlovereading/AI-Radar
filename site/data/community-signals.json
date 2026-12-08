@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:45:01.610Z",
+  "generatedAt": "2026-12-08T11:10:33.942Z",
   "shanghaiDate": "2026-12-08",
   "sources": [
     {
@@ -13,14 +13,14 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "note": ""
     },
     {
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-tt-a1i-archify",
-      "name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "stars": 106079,
-        "starsToday": 712,
-        "language": "JavaScript"
-      },
-      "detectedAt": "2026-12-08T10:44:59.228Z"
-    },
-    {
       "slug": "github-trending-unslothai-unsloth",
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
@@ -123,11 +85,11 @@
       ],
       "meta": {
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "stars": 82337,
+        "stars": 82341,
         "starsToday": 483,
         "language": "Python"
       },
-      "detectedAt": "2026-12-08T10:44:59.226Z"
+      "detectedAt": "2026-12-08T11:10:31.666Z"
     },
     {
       "slug": "github-trending-jackwener-opencli",
@@ -161,49 +123,11 @@
       ],
       "meta": {
         "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "stars": 32509,
+        "stars": 32514,
         "starsToday": 124,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-08T10:44:59.228Z"
-    },
-    {
-      "slug": "github-trending-infisical-infisical",
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 33272,
-        "starsToday": 582,
-        "language": "TypeScript"
-      },
-      "detectedAt": "2026-12-08T10:44:59.225Z"
+      "detectedAt": "2026-12-08T11:10:31.668Z"
     },
     {
       "slug": "github-trending-magnitudedev-magnitude",
@@ -237,11 +161,87 @@
       ],
       "meta": {
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "stars": 12332,
+        "stars": 12351,
         "starsToday": 1026,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-08T10:44:59.225Z"
+      "detectedAt": "2026-12-08T11:10:31.666Z"
+    },
+    {
+      "slug": "github-trending-chromedevtools-chrome-devtools-mcp",
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Chrome DevTools for coding agents",
+        "stars": 61968,
+        "starsToday": 432,
+        "language": "TypeScript"
+      },
+      "detectedAt": "2026-12-08T11:10:31.238Z"
+    },
+    {
+      "slug": "github-trending-jesdga95-basalt",
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "stars": 4341,
+        "starsToday": 523,
+        "language": "C++"
+      },
+      "detectedAt": "2026-12-08T11:10:31.667Z"
     }
   ]
 }
