@@ -712710,6 +712710,28 @@
           "date": "2026-11-16T19:46:03.270Z",
           "updatedAt": "2026-11-16T20:41:08.880Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "speridlabs/iris-z/depth-to-image",
+        "name": "Iris-Z Depth to Image",
+        "url": "https://fal.run/speridlabs/iris-z/depth-to-image",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Generates an image that follows the geometry of a depth map with Iris-Z, a FLUX.2-based joint RGB and depth model, guided by an optional text prompt. Accepts depth, disparity or colorized depth maps, keeps the input aspect ratio and renders at 512 or 1024 resolution.",
+          "status": "active",
+          "tags": [
+            "depth to image",
+            "depth conditioning",
+            "image generation",
+            "flux.2"
+          ],
+          "date": "2026-11-16T19:46:03.270Z",
+          "updatedAt": "2026-12-04T23:04:25.127Z"
+        }
       }
     ]
   },
@@ -718788,6 +718810,28 @@
           ],
           "date": "2025-12-23T19:39:44.048Z",
           "updatedAt": "2026-11-19T00:30:38.751Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/video/erase/keypoints",
+        "name": "Video",
+        "url": "https://fal.run/bria/video/erase/keypoints",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "High-fidelity keypoint-driven video object removal - minimal input, strong temporal consistency. Trained on licensed data for risk-free commercial video editing.",
+          "status": "active",
+          "tags": [
+            "bria",
+            "video",
+            "erase",
+            "keypoints"
+          ],
+          "date": "2025-12-23T19:47:59.068Z",
+          "updatedAt": "2026-11-18T21:53:15.960Z"
         }
       }
     ]
@@ -740900,6 +740944,256 @@
     ]
   },
   {
+    "key": "happywan",
+    "name": "Happy Wan",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/reference-to-video",
+        "name": "Happy Wan",
+        "url": "https://fal.run/alibaba/happy-wan/reference-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Happy Wan generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
+          "status": "active",
+          "tags": [
+            "video",
+            "reference-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-06T21:15:34.162Z",
+          "updatedAt": "2026-12-08T03:23:13.217Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/image-to-video",
+        "name": "Happy Wan",
+        "url": "https://fal.run/alibaba/happy-wan/image-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Happy Wan generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
+          "status": "active",
+          "tags": [
+            "video",
+            "image-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-06T21:15:34.178Z",
+          "updatedAt": "2026-12-08T03:23:13.104Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/text-to-video",
+        "name": "Happy Wan",
+        "url": "https://fal.run/alibaba/happy-wan/text-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Happy Wan generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+          "status": "active",
+          "tags": [
+            "video",
+            "text-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-06T21:15:34.188Z",
+          "updatedAt": "2026-12-08T03:23:13.200Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/edit-video",
+        "name": "Happy Wan",
+        "url": "https://fal.run/alibaba/happy-wan/edit-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Happy Wan edits an existing video using text instructions and optional image, video, and audio references, producing an edited clip that follows the source length.",
+          "status": "active",
+          "tags": [
+            "video",
+            "edit-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-06T21:15:33.990Z",
+          "updatedAt": "2026-12-08T03:23:13.098Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/extend-video",
+        "name": "Happy Wan",
+        "url": "https://fal.run/alibaba/happy-wan/extend-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Happy Wan continues an existing video from a text prompt and optional image, video, and audio references, returning only the newly generated segment.",
+          "status": "active",
+          "tags": [
+            "video",
+            "extend-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-06T21:15:33.955Z",
+          "updatedAt": "2026-12-08T03:23:13.070Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "happywanprime",
+    "name": "HappyWan Prime",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/prime/reference-to-video",
+        "name": "HappyWan Prime",
+        "url": "https://fal.run/alibaba/happy-wan/prime/reference-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "HappyWan Prime generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
+          "status": "active",
+          "tags": [
+            "video",
+            "reference-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-07T16:48:19.470Z",
+          "updatedAt": "2026-12-07T17:32:41.214Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/prime/text-to-video",
+        "name": "HappyWan Prime",
+        "url": "https://fal.run/alibaba/happy-wan/prime/text-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "HappyWan Prime generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+          "status": "active",
+          "tags": [
+            "video",
+            "text-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-07T16:48:01.988Z",
+          "updatedAt": "2026-12-07T17:32:23.157Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/prime/image-to-video",
+        "name": "HappyWan Prime",
+        "url": "https://fal.run/alibaba/happy-wan/prime/image-to-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "HappyWan Prime generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
+          "status": "active",
+          "tags": [
+            "video",
+            "image-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-07T16:48:13.057Z",
+          "updatedAt": "2026-12-07T17:34:48.628Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/prime/edit-video",
+        "name": "HappyWan Prime",
+        "url": "https://fal.run/alibaba/happy-wan/prime/edit-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "HappyWan Prime edits an existing video using text instructions and optional image, video, and audio references. The edited output follows the source length.",
+          "status": "active",
+          "tags": [
+            "video",
+            "edit-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-07T16:50:23.966Z",
+          "updatedAt": "2026-12-07T17:33:56.474Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/prime/extend-video",
+        "name": "HappyWan Prime",
+        "url": "https://fal.run/alibaba/happy-wan/prime/extend-video",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "HappyWan Prime continues an existing video from a text prompt and optional image, video, and audio references. It returns the newly generated segment.",
+          "status": "active",
+          "tags": [
+            "video",
+            "extend-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-07T16:50:32.887Z",
+          "updatedAt": "2026-12-07T17:34:42.546Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -747399,6 +747693,26 @@
         "name": "Qwen Image Edit 2509 Lora",
         "url": "https://fal.run/fal-ai/qwen-image-edit-2509-lora",
         "detectedAt": "2026-10-29T10:12:19.276Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "LoRA endpoint for the Qwen Image Edit 2509 model.",
+          "status": "active",
+          "tags": [
+            "image-to-image",
+            "image-editing"
+          ],
+          "date": "2025-12-15T21:23:02.927Z",
+          "updatedAt": "2026-01-26T21:41:57.155Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/qwen-image-edit-2509-lora",
+        "name": "Qwen Image Edit 2509 Lora",
+        "url": "https://fal.run/fal-ai/qwen-image-edit-2509-lora",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
         "meta": {
           "category": "image-to-image",
           "description": "LoRA endpoint for the Qwen Image Edit 2509 model.",
@@ -762183,6 +762497,26 @@
           "date": "2025-07-07T20:56:55.765Z",
           "updatedAt": "2026-06-17T18:20:01.178Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/sound-effects",
+        "name": "PixVerse Sound Effects",
+        "url": "https://fal.run/fal-ai/pixverse/sound-effects",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Add immersive sound effects and background music to your videos using PixVerse sound effects  generation",
+          "status": "active",
+          "tags": [
+            "audio",
+            "utility"
+          ],
+          "date": "2025-07-07T20:56:55.765Z",
+          "updatedAt": "2026-06-17T18:20:01.178Z"
+        }
       }
     ]
   },
@@ -767212,6 +767546,26 @@
         "name": "Image Editing Cartoonify",
         "url": "https://fal.run/fal-ai/image-editing/cartoonify",
         "detectedAt": "2026-11-28T11:24:28.717Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Transform your photos into vibrant cool cartoons with bold outlines and rich colors.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-29T20:28:53.641Z",
+          "updatedAt": "2026-04-21T17:49:04.581Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-editing/cartoonify",
+        "name": "Image Editing Cartoonify",
+        "url": "https://fal.run/fal-ai/image-editing/cartoonify",
+        "detectedAt": "2026-12-08T11:24:33.546Z",
         "meta": {
           "category": "image-to-image",
           "description": "Transform your photos into vibrant cool cartoons with bold outlines and rich colors.",
