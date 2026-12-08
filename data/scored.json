@@ -14430,6 +14430,48 @@
     ]
   },
   {
+    "key": "lightricksltx25",
+    "name": "Lightricks/LTX-2.5",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "Lightricks/LTX-2.5",
+        "name": "Lightricks/LTX-2.5",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "detectedAt": "2026-12-08T21:10:01.593Z",
+        "meta": {
+          "pipeline_tag": "image-to-video",
+          "downloads": 3132479,
+          "likes": 14722
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
@@ -741720,6 +741762,42 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
         "detectedAt": "2026-12-08T17:10:02.758Z",
         "meta": {}
+      }
+    ]
+  },
+  {
+    "key": "scalingacoordinatedresponsetocriticalvulnerabilities",
+    "name": "Scaling a coordinated response to critical vulnerabilities",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/vulnerability-response-with-ai",
+        "name": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "detectedAt": "2026-12-08T21:10:08.057Z",
+        "meta": {
+          "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "categories": [
+            "Security"
+          ],
+          "contentSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+        }
       }
     ]
   },
