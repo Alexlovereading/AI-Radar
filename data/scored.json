@@ -714365,6 +714365,50 @@
     ]
   },
   {
+    "key": "googlenanobanana21batch",
+    "name": "Google: Nano Banana 2.1 (batch)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "google/gemini-nano-banana-2.1:batch",
+        "name": "Google: Nano Banana 2.1 (batch)",
+        "url": "https://openrouter.ai/google/gemini-nano-banana-2.1:batch",
+        "detectedAt": "2026-12-08T05:26:09.030Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000075",
+            "completion": "0.00000375",
+            "image_output": "0.000015",
+            "web_search": "0.014",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0"
+          },
+          "context_length": 65536
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
