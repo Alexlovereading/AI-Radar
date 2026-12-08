@@ -1021,8 +1021,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000080796",
-        "completion": "0.0000015428",
+        "prompt": "0.00000079782",
+        "completion": "0.000001564",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1034,9 +1034,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001401",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000014"
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
@@ -1976,6 +1976,19 @@
         "completion": "0"
       },
       "context_length": 262144
+    }
+  },
+  {
+    "id": "google/gemma-4-31b-it:tee",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000096",
+        "completion": "0.000000296",
+        "input_cache_read": "0.0000000096"
+      },
+      "context_length": 131072
     }
   },
   {
@@ -5393,9 +5406,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000083",
+        "completion": "0.000000122",
+        "input_cache_read": "0.000000075"
       },
       "context_length": 262144
     }
@@ -5466,14 +5479,27 @@
     }
   },
   {
+    "id": "qwen/qwen3.6-27b:tee",
+    "name": "Qwen: Qwen3.6 27B (TEE)",
+    "url": "https://openrouter.ai/qwen/qwen3.6-27b:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000025",
+        "completion": "0.00000243",
+        "input_cache_read": "0.000000025"
+      },
+      "context_length": 262144
+    }
+  },
+  {
     "id": "qwen/qwen3.6-35b-a3b",
     "name": "Qwen: Qwen3.6 35B A3B",
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000115",
-        "completion": "0.000000864",
-        "input_cache_read": "0.000000104"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
@@ -5634,6 +5660,19 @@
         "prompt": "0.00000016",
         "completion": "0.000002",
         "input_cache_read": "0.00000004"
+      },
+      "context_length": 262144
+    }
+  },
+  {
+    "id": "qwen/qwen3.8-27b:tee",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000034",
+        "completion": "0.00000125",
+        "input_cache_read": "0.0000000034"
       },
       "context_length": 262144
     }
@@ -6042,9 +6081,9 @@
     "url": "https://openrouter.ai/tencent/hy3",
     "meta": {
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -6668,9 +6707,9 @@
     "url": "https://openrouter.ai/z-ai/glm-5.1",
     "meta": {
       "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000026"
+        "prompt": "0.0000008498",
+        "completion": "0.0000026708",
+        "input_cache_read": "0.00000015782"
       },
       "context_length": 204800
     }
@@ -6937,9 +6976,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000013992",
-        "completion": "0.00000041976",
-        "input_cache_read": "0.000000004452"
+        "prompt": "0.0000001259",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576
     }
