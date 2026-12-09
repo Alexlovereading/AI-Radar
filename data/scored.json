@@ -14486,6 +14486,48 @@
     ]
   },
   {
+    "key": "coherelabscoheretranscribe20nano",
+    "name": "CohereLabs/cohere-transcribe-2.0-nano",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "CohereLabs/cohere-transcribe-2.0-nano",
+        "name": "CohereLabs/cohere-transcribe-2.0-nano",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+        "detectedAt": "2026-12-09T01:11:38.281Z",
+        "meta": {
+          "pipeline_tag": "automatic-speech-recognition",
+          "downloads": 2871,
+          "likes": 238
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
