@@ -715167,6 +715167,387 @@
     ]
   },
   {
+    "key": "nanobanana3edit",
+    "name": "Nano Banana 3 Edit",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/edit",
+        "name": "Nano Banana 3 Edit",
+        "url": "https://fal.run/google/nano-banana-3/edit",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 Edit by Google edits reference images with text instructions, keeping multi-turn edits consistent, with editable SVG layers, transparent backgrounds, adaptive scene effects and output up to 8K.",
+          "status": "active",
+          "tags": [
+            "image editing",
+            "image to image",
+            "editable layers",
+            "transparent background",
+            "typography"
+          ],
+          "date": "2026-12-08T17:24:19.175Z",
+          "updatedAt": "2026-12-08T21:49:18.947Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nanobanana3",
+    "name": "Nano Banana 3",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3",
+        "name": "Nano Banana 3",
+        "url": "https://fal.run/google/nano-banana-3",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Nano Banana 3 by Google generates images from text prompts, with editable SVG layers, transparent backgrounds, color and font control, and output up to 8K.",
+          "status": "active",
+          "tags": [
+            "image generation",
+            "editable layers",
+            "transparent background",
+            "typography",
+            "text rendering"
+          ],
+          "date": "2026-12-08T17:21:32.299Z",
+          "updatedAt": "2026-12-08T21:49:01.476Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/layer-decomposition",
+        "name": "Nano Banana 3",
+        "url": "https://fal.run/google/nano-banana-3/layer-decomposition",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 by Google decomposes an image into 3 to 6 aligned PNG layers, with an inpainted background and transparent foreground objects for compositing.",
+          "status": "active",
+          "tags": [
+            "layer decomposition",
+            "image layers",
+            "transparent background",
+            "compositing"
+          ],
+          "date": "2026-12-08T17:52:39.096Z",
+          "updatedAt": "2026-12-08T21:49:26.025Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/segment",
+        "name": "Nano Banana 3",
+        "url": "https://fal.run/google/nano-banana-3/segment",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 by Google extracts objects from images as transparent PNG cutouts, using text descriptions or visual markup to select subjects and control their placement.",
+          "status": "active",
+          "tags": [
+            "segmentation",
+            "object extraction",
+            "transparent background",
+            "image cutouts"
+          ],
+          "date": "2026-12-08T17:53:36.420Z",
+          "updatedAt": "2026-12-08T21:49:32.007Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/dense-perception",
+        "name": "Nano Banana 3",
+        "url": "https://fal.run/google/nano-banana-3/dense-perception",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 by Google turns images into pixel-aligned PNG maps for instance segmentation, metric depth estimation, and surface normals, guided by text instructions.",
+          "status": "active",
+          "tags": [
+            "depth estimation",
+            "surface normals",
+            "instance segmentation",
+            "dense perception"
+          ],
+          "date": "2026-12-08T17:54:22.217Z",
+          "updatedAt": "2026-12-08T21:49:09.667Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nanobanana3svglayering",
+    "name": "Nano Banana 3 SVG Layering",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/svg-layering",
+        "name": "Nano Banana 3 SVG Layering",
+        "url": "https://fal.run/google/nano-banana-3/svg-layering",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 SVG Layering by Google generates layered SVG graphics with editable text and independently editable visual elements.",
+          "status": "active",
+          "tags": [
+            "svg",
+            "vector-graphics",
+            "graphic-design",
+            "image-generation",
+            "editable-layers",
+            "typography"
+          ],
+          "date": "2026-12-08T17:49:43.529Z",
+          "updatedAt": "2026-12-08T21:49:40.345Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nanobanana3upsample",
+    "name": "Nano Banana 3 Upsample",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/upsample",
+        "name": "Nano Banana 3 Upsample",
+        "url": "https://fal.run/google/nano-banana-3/upsample",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Nano Banana 3 Upsample by Google upscales images to higher resolutions while enhancing fine details, textures, and visual clarity.",
+          "status": "active",
+          "tags": [
+            "upscale",
+            "image-to-image"
+          ],
+          "date": "2026-12-08T18:47:30.044Z",
+          "updatedAt": "2026-12-08T21:49:48.880Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nanobanana3videotoimage",
+    "name": "Nano Banana 3 Video to Image",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "google/nano-banana-3/video-to-image",
+        "name": "Nano Banana 3 Video to Image",
+        "url": "https://fal.run/google/nano-banana-3/video-to-image",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "unknown",
+          "description": "Nano Banana 3 Video to Image by Google generates images from video inputs and text instructions, leveraging temporal context and visual understanding, with support for direct video and YouTube URLs.",
+          "status": "active",
+          "tags": [
+            "video-to-image",
+            "image-generation",
+            "video-understanding",
+            "video-reference",
+            "multimodal"
+          ],
+          "date": "2026-12-08T17:52:55.211Z",
+          "updatedAt": "2026-12-08T18:55:25.670Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "qwenaudio31ttsplus",
+    "name": "Qwen Audio 3.1 TTS Plus",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/qwen-audio-3.1-tts/plus",
+        "name": "Qwen Audio 3.1 TTS Plus",
+        "url": "https://fal.run/alibaba/qwen-audio-3.1-tts/plus",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-speech",
+          "description": "Generate natural multilingual speech from text with voice and language control using Qwen Audio 3.1 TTS Plus.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-12-08T00:37:08.684Z",
+          "updatedAt": "2026-12-08T00:42:04.601Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "qwenaudio31ttsflash",
+    "name": "Qwen Audio 3.1 TTS Flash",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/qwen-audio-3.1-tts/flash",
+        "name": "Qwen Audio 3.1 TTS Flash",
+        "url": "https://fal.run/alibaba/qwen-audio-3.1-tts/flash",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-speech",
+          "description": "Generate natural multilingual speech from text with fast voice and language control using Qwen Audio 3.1 TTS Flash.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-12-08T00:39:11.801Z",
+          "updatedAt": "2026-12-08T00:42:12.418Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -718995,6 +719376,27 @@
         "name": "Recraft V4 Styles Create Style",
         "url": "https://fal.run/recraft/v4/create-style",
         "detectedAt": "2026-11-19T11:10:28.829Z",
+        "meta": {
+          "category": "training",
+          "description": "Creates a reusable style from your reference images and returns a style ID you can pass to Recraft V4 Styles image and vector generation.",
+          "status": "active",
+          "tags": [
+            "transform",
+            "utility",
+            "stylized"
+          ],
+          "date": "2026-08-26T11:09:32.061Z",
+          "updatedAt": "2026-09-01T21:51:13.659Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "recraft/v4/create-style",
+        "name": "Recraft V4 Styles Create Style",
+        "url": "https://fal.run/recraft/v4/create-style",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
         "meta": {
           "category": "training",
           "description": "Creates a reusable style from your reference images and returns a style ID you can pass to Recraft V4 Styles image and vector generation.",
@@ -725430,6 +725832,34 @@
         "name": "Bria Product Holding (FIBO-Edit-1.5)",
         "url": "https://fal.run/bria/fibo-edit-1.5/product-holding",
         "detectedAt": "2026-12-03T11:47:06.935Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Bria Product Holding edits a person photo to show the subject holding or carrying a product, using one to three product reference images and optional text instructions. Built on FIBO-Edit-1.5, it preserves the source aspect ratio by default and supports a selectable output aspect ratio.",
+          "status": "active",
+          "tags": [
+            "product in hand",
+            "product placement",
+            "person holding product",
+            "product photography",
+            "e-commerce",
+            "marketing visuals",
+            "brand campaigns",
+            "UGC-style content",
+            "commercial use",
+            "licensed AI"
+          ],
+          "date": "2026-09-17T15:59:22.167Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/fibo-edit-1.5/product-holding",
+        "name": "Bria Product Holding (FIBO-Edit-1.5)",
+        "url": "https://fal.run/bria/fibo-edit-1.5/product-holding",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
         "meta": {
           "category": "image-to-image",
           "description": "Bria Product Holding edits a person photo to show the subject holding or carrying a product, using one to three product reference images and optional text instructions. Built on FIBO-Edit-1.5, it preserves the source aspect ratio by default and supports a selectable output aspect ratio.",
@@ -741938,6 +742368,172 @@
     ]
   },
   {
+    "key": "meshy75imageto3d",
+    "name": "Meshy 7.5 Image to 3D",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/v7.5/image-to-3d",
+        "name": "Meshy 7.5 Image to 3D",
+        "url": "https://fal.run/meshy/v7.5/image-to-3d",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-3d",
+          "description": "Meshy 7.5 generates detailed 3D models from a single reference image, reconstructing object shapes, surface details, and raised or engraved lettering as geometry.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "image-to-3d",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-12-07T15:13:33.244Z",
+          "updatedAt": "2026-12-08T19:37:58.713Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "recastpro",
+    "name": "Recast Pro",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/recast-pro",
+        "name": "Recast Pro",
+        "url": "https://fal.run/fal-ai/recast-pro",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Replace one or two people in a video with the people in your reference photos. Motion, camera, cuts and the original sound stay the same. Source video 5 to 30 seconds, output at 480p, 720p or 1080p.",
+          "status": "active",
+          "tags": [
+            "recast",
+            "motiontransfer"
+          ],
+          "date": "2026-12-07T17:41:41.798Z",
+          "updatedAt": "2026-12-09T03:23:34.577Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "meshy75multiimageto3d",
+    "name": "Meshy 7.5 Multi Image to 3D",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/v7.5/multi-image-to-3d",
+        "name": "Meshy 7.5 Multi Image to 3D",
+        "url": "https://fal.run/meshy/v7.5/multi-image-to-3d",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-3d",
+          "description": "Meshy 7.5 generates detailed 3D models from multiple reference images, combining different viewpoints to reconstruct object geometry and surface details.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "multi-image-to-3d",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-12-07T15:14:24.575Z",
+          "updatedAt": "2026-12-08T19:38:06.173Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "meshy75textto3d",
+    "name": "Meshy 7.5 Text to 3D",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/v7.5/text-to-3d",
+        "name": "Meshy 7.5 Text to 3D",
+        "url": "https://fal.run/meshy/v7.5/text-to-3d",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Meshy 7.5 generates detailed 3D models from text descriptions, translating object shapes, structural details, and surface ornamentation into geometry.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "text-to-3d",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-12-07T15:11:56.543Z",
+          "updatedAt": "2026-12-08T19:37:50.388Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -748320,6 +748916,27 @@
           "date": "2025-12-30T12:58:39.853Z",
           "updatedAt": "2026-04-21T17:48:20.404Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hunyuan-motion/fast",
+        "name": "Hunyuan Motion [0.46B]",
+        "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
+          "status": "active",
+          "tags": [
+            "text-to-3d",
+            "motion",
+            ""
+          ],
+          "date": "2025-12-30T12:58:39.853Z",
+          "updatedAt": "2026-04-21T17:48:20.404Z"
+        }
       }
     ]
   },
@@ -754115,6 +754732,26 @@
           "date": "2025-05-29T20:29:40.037Z",
           "updatedAt": "2026-04-21T17:49:12.006Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-editing/style-transfer",
+        "name": "Image Editing Style Transfer",
+        "url": "https://fal.run/fal-ai/image-editing/style-transfer",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Transform your photos into artistic masterpieces inspired by famous styles like Van Gogh's Starry Night or any artistic style you choose.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-29T20:29:40.037Z",
+          "updatedAt": "2026-04-21T17:49:12.006Z"
+        }
       }
     ]
   },
@@ -756750,6 +757387,25 @@
         "name": "Kokoro TTS (Japanese)",
         "url": "https://fal.run/fal-ai/kokoro/japanese",
         "detectedAt": "2026-12-02T11:47:11.026Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
+          "status": "active",
+          "tags": [
+            "speech"
+          ],
+          "date": "2025-02-14T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:50:39.734Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kokoro/japanese",
+        "name": "Kokoro TTS (Japanese)",
+        "url": "https://fal.run/fal-ai/kokoro/japanese",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
         "meta": {
           "category": "text-to-audio",
           "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
@@ -761593,6 +762249,26 @@
           "date": "2025-05-29T20:28:40.116Z",
           "updatedAt": "2026-04-21T17:49:02.385Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-editing/age-progression",
+        "name": "Image Editing Age Progression",
+        "url": "https://fal.run/fal-ai/image-editing/age-progression",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "See how you or others might look at different ages, from younger to older, while preserving core facial features.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-29T20:28:40.116Z",
+          "updatedAt": "2026-04-21T17:49:02.385Z"
+        }
       }
     ]
   },
@@ -761796,6 +762472,27 @@
         "name": "LTX-Video 13B 0.9.8 Distilled",
         "url": "https://fal.run/fal-ai/ltxv-13b-098-distilled",
         "detectedAt": "2026-11-18T11:10:32.317Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate long videos from prompts using LTX Video-0.9.8 13B Distilled and custom LoRA",
+          "status": "active",
+          "tags": [
+            "video",
+            "ltx-video",
+            "text-to-video"
+          ],
+          "date": "2025-07-17T03:01:15.578Z",
+          "updatedAt": "2026-07-13T19:05:24.786Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltxv-13b-098-distilled",
+        "name": "LTX-Video 13B 0.9.8 Distilled",
+        "url": "https://fal.run/fal-ai/ltxv-13b-098-distilled",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
         "meta": {
           "category": "text-to-video",
           "description": "Generate long videos from prompts using LTX Video-0.9.8 13B Distilled and custom LoRA",
@@ -762508,6 +763205,25 @@
           ],
           "date": "2025-03-20T00:00:00.000Z",
           "updatedAt": "2026-11-24T03:23:22.834Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hunyuan3d/v2/turbo",
+        "name": "Hunyuan3D",
+        "url": "https://fal.run/fal-ai/hunyuan3d/v2/turbo",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "image-to-3d",
+          "description": "Generate 3D models from your images using Hunyuan 3D. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
+          "status": "active",
+          "tags": [
+            "stylized"
+          ],
+          "date": "2025-03-20T00:00:00.000Z",
+          "updatedAt": "2026-11-24T03:23:22.878Z"
         }
       }
     ]
@@ -776237,6 +776953,29 @@
         "name": "LTX Video-0.9.7 13B Distilled",
         "url": "https://fal.run/fal-ai/ltx-video-13b-distilled/multiconditioning",
         "detectedAt": "2026-11-16T23:24:38.130Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Generate videos from prompts, images, and videos using LTX Video-0.9.7 13B Distilled and custom LoRA",
+          "status": "active",
+          "tags": [
+            "video",
+            "ltx-video",
+            "video-to-video",
+            "multicondition-to-video",
+            "image-to-video"
+          ],
+          "date": "2025-05-17T02:02:53.741Z",
+          "updatedAt": "2026-10-20T22:34:42.371Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-video-13b-distilled/multiconditioning",
+        "name": "LTX Video-0.9.7 13B Distilled",
+        "url": "https://fal.run/fal-ai/ltx-video-13b-distilled/multiconditioning",
+        "detectedAt": "2026-12-09T11:29:16.533Z",
         "meta": {
           "category": "video-to-video",
           "description": "Generate videos from prompts, images, and videos using LTX Video-0.9.7 13B Distilled and custom LoRA",
