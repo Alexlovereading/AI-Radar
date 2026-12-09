@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:30:30.887Z",
+  "generatedAt": "2026-12-09T10:45:43.135Z",
   "shanghaiDate": "2026-12-09",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "note": ""
     },
     {
@@ -54,9 +54,9 @@
   ],
   "items": [
     {
-      "slug": "github-trending-jackwener-opencli",
-      "name": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
+      "slug": "github-trending-ethanplusai-sellbird",
+      "name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 89,
@@ -84,12 +84,12 @@
         }
       ],
       "meta": {
-        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "stars": 32976,
-        "starsToday": 575,
-        "language": "JavaScript"
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "stars": 9305,
+        "starsToday": 241,
+        "language": "Python"
       },
-      "detectedAt": "2026-12-09T10:30:20.048Z"
+      "detectedAt": "2026-12-09T10:45:40.841Z"
     },
     {
       "slug": "github-trending-unslothai-unsloth",
@@ -127,7 +127,45 @@
         "starsToday": 465,
         "language": "Python"
       },
-      "detectedAt": "2026-12-09T10:30:20.045Z"
+      "detectedAt": "2026-12-09T10:45:40.837Z"
+    },
+    {
+      "slug": "github-trending-mksglu-context-mode",
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 77,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 18,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "stars": 35197,
+        "starsToday": 117,
+        "language": "JavaScript"
+      },
+      "detectedAt": "2026-12-09T10:45:40.839Z"
     },
     {
       "slug": "github-trending-magnitudedev-magnitude",
@@ -161,23 +199,23 @@
       ],
       "meta": {
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "stars": 13885,
+        "stars": 13900,
         "starsToday": 1409,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-09T10:30:20.044Z"
+      "detectedAt": "2026-12-09T10:45:40.836Z"
     },
     {
-      "slug": "github-trending-chromedevtools-chrome-devtools-mcp",
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "slug": "github-trending-purpledoubled-locally-uncensored",
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
+      "score": 75,
+      "tier": "spotlight",
       "breakdown": [
         {
-          "points": 20,
+          "points": 26,
           "label": "主题与事件重要性"
         },
         {
@@ -198,50 +236,12 @@
         }
       ],
       "meta": {
-        "description": "Chrome DevTools for coding agents",
-        "stars": 62519,
-        "starsToday": 398,
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "stars": 5683,
+        "starsToday": 463,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-09T10:30:20.006Z"
-    },
-    {
-      "slug": "github-trending-jesdga95-basalt",
-      "name": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "stars": 4838,
-        "starsToday": 618,
-        "language": "C++"
-      },
-      "detectedAt": "2026-12-09T10:30:20.047Z"
+      "detectedAt": "2026-12-09T10:45:40.840Z"
     }
   ]
 }
