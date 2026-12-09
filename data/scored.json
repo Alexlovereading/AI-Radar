@@ -715115,6 +715115,44 @@
     ]
   },
   {
+    "key": "tencentwepocketmodel102bmlx4bit",
+    "name": "tencent/WePocketModel1.0-2B-MLX-4bit",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "tencent/WePocketModel1.0-2B-MLX-4bit",
+        "name": "tencent/WePocketModel1.0-2B-MLX-4bit",
+        "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit",
+        "detectedAt": "2026-12-09T09:46:52.136Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 0,
+          "likes": 1
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
