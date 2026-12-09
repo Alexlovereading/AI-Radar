@@ -14412,6 +14412,20 @@
           "downloads": 2890,
           "likes": 427
         }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "black-forest-labs/flung-8b",
+        "name": "black-forest-labs/flung-8b",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b",
+        "detectedAt": "2026-12-09T20:44:45.093Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 3656,
+          "likes": 470
+        }
       }
     ]
   },
@@ -368910,6 +368924,42 @@
     ]
   },
   {
+    "key": "openaiandmoonshotpartnertointroduceearlierinterventionstohelppreventviolencerelatedharm",
+    "name": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "name": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "detectedAt": "2026-12-09T20:44:51.309Z",
+        "meta": {
+          "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "categories": [
+            "Safety and Alignment"
+          ],
+          "contentSnippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -375950,6 +376000,20 @@
           "downloads": 3086,
           "likes": 528
         }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "LumineResearch/Lumine2",
+        "name": "LumineResearch/Lumine2",
+        "url": "https://huggingface.co/LumineResearch/Lumine2",
+        "detectedAt": "2026-12-09T20:44:45.093Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 7469,
+          "likes": 719
+        }
       }
     ]
   },
@@ -376373,6 +376437,44 @@
           "pipeline_tag": "image-to-video",
           "downloads": 0,
           "likes": 202
+        }
+      }
+    ]
+  },
+  {
+    "key": "nanbeigenanbeige433b",
+    "name": "Nanbeige/Nanbeige4.3-3B",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "Nanbeige/Nanbeige4.3-3B",
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "detectedAt": "2026-12-09T20:44:45.093Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 8,
+          "likes": 371
         }
       }
     ]
