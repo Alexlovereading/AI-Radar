@@ -3114,8 +3114,7 @@
       "pricing": {
         "prompt": "0.0000002",
         "completion": "0.0000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000005"
+        "web_search": "0.01"
       },
       "context_length": 1047576
     }
@@ -3141,8 +3140,7 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000004",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
+        "web_search": "0.01"
       },
       "context_length": 1047576
     }
@@ -3231,8 +3229,7 @@
     "meta": {
       "pricing": {
         "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "completion": "0.0000003"
       },
       "context_length": 128000
     }
@@ -3244,8 +3241,7 @@
     "meta": {
       "pricing": {
         "prompt": "0.00000125",
-        "completion": "0.000005",
-        "input_cache_read": "0.000000625"
+        "completion": "0.000005"
       },
       "context_length": 128000
     }
@@ -3842,12 +3838,14 @@
         "completion": "0.0000006",
         "web_search": "0.01",
         "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.0000002",
             "completion": "0.0000009",
-            "input_cache_read": "0.00000002"
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
           }
         ]
       },
@@ -3864,12 +3862,14 @@
         "completion": "0.0000006",
         "web_search": "0.01",
         "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.0000002",
             "completion": "0.0000009",
-            "input_cache_read": "0.00000002"
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
           }
         ]
       },
@@ -4030,12 +4030,14 @@
         "completion": "0.000006",
         "web_search": "0.01",
         "input_cache_read": "0.0000001",
+        "input_cache_write": "0.00000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.000002",
             "completion": "0.000009",
-            "input_cache_read": "0.0000002"
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.0000025"
           }
         ]
       },
@@ -4052,12 +4054,14 @@
         "completion": "0.000006",
         "web_search": "0.01",
         "input_cache_read": "0.0000001",
+        "input_cache_write": "0.00000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.000002",
             "completion": "0.000009",
-            "input_cache_read": "0.0000002"
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.0000025"
           }
         ]
       },
@@ -4889,8 +4893,7 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000004",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
+        "web_search": "0.01"
       },
       "context_length": 200000
     }
@@ -5508,9 +5511,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000116",
-        "completion": "0.000000869",
-        "input_cache_read": "0.000000104"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
