@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:14:49.476Z",
+  "generatedAt": "2026-12-10T18:33:19.743Z",
   "shanghaiDate": "2026-12-11",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "stars": 35766,
+        "stars": 35769,
         "starsToday": 438,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-10T18:14:46.798Z"
+      "detectedAt": "2026-12-10T18:33:17.238Z"
     },
     {
       "slug": "hackernews-50841026",
@@ -97,7 +97,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "hackernews",
       "sourceLabel": "Hacker News",
-      "score": 79,
+      "score": 83,
       "tier": "spotlight",
       "breakdown": [
         {
@@ -105,7 +105,7 @@
           "label": "主题与事件重要性"
         },
         {
-          "points": 19,
+          "points": 23,
           "label": "当天热度"
         },
         {
@@ -123,51 +123,12 @@
       ],
       "meta": {
         "hnUrl": "https://news.ycombinator.com/item?id=50841026",
-        "points": 106,
-        "comments": 34,
-        "num_comments": 34,
+        "points": 132,
+        "comments": 47,
+        "num_comments": 47,
         "created_at": "2026-12-10T17:17:34Z"
       },
-      "detectedAt": "2026-12-10T18:14:47.432Z"
-    },
-    {
-      "slug": "hackernews-50840859",
-      "name": "What 490k people told Anthropic they want from AI",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 78,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 18,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=50840859",
-        "points": 66,
-        "comments": 85,
-        "num_comments": 85,
-        "created_at": "2026-12-10T17:04:23Z"
-      },
-      "detectedAt": "2026-12-10T18:14:47.432Z"
+      "detectedAt": "2026-12-10T18:33:17.880Z"
     },
     {
       "slug": "github-trending-elastic-elasticsearch",
@@ -201,11 +162,11 @@
       ],
       "meta": {
         "description": "Free and Open Source, Distributed, RESTful Search Engine",
-        "stars": 79379,
+        "stars": 79381,
         "starsToday": 233,
         "language": "Java"
       },
-      "detectedAt": "2026-12-10T18:14:46.801Z"
+      "detectedAt": "2026-12-10T18:33:17.243Z"
     },
     {
       "slug": "github-trending-koala73-worldmonitor",
@@ -239,11 +200,49 @@
       ],
       "meta": {
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "stars": 92148,
+        "stars": 92157,
         "starsToday": 357,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-10T18:14:46.800Z"
+      "detectedAt": "2026-12-10T18:33:17.242Z"
+    },
+    {
+      "slug": "github-trending-langbot-app-langbot",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 75,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 26,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "AI agents that work in your chats. Open-source platform connecting LLMs, Dify, n8n and knowledge bases to Slack, Discord, Telegram, WeChat, QQ and Lark. 让 AI 在对话里干活，开源多平台 AI 机器人。",
+        "stars": 21506,
+        "starsToday": 845,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-10T18:33:16.939Z"
     },
     {
       "slug": "github-trending-magnitudedev-magnitude",
@@ -277,49 +276,11 @@
       ],
       "meta": {
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "stars": 16093,
+        "stars": 16108,
         "starsToday": 1750,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-10T18:14:46.797Z"
-    },
-    {
-      "slug": "github-trending-purpledoubled-locally-uncensored",
-      "name": "PurpleDoubleD/locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-        "stars": 7087,
-        "starsToday": 1094,
-        "language": "TypeScript"
-      },
-      "detectedAt": "2026-12-10T18:14:46.801Z"
+      "detectedAt": "2026-12-10T18:33:17.237Z"
     }
   ]
 }
