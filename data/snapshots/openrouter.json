@@ -1021,9 +1021,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.0000005139",
-        "completion": "0.0000015639",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.00000050376",
+        "completion": "0.0000015004",
+        "input_cache_read": "0.00000023"
       },
       "context_length": 1048576
     }
@@ -4989,18 +4989,6 @@
         "prompt": "0.00000007",
         "completion": "0.0000005",
         "input_cache_read": "0.00000003"
-      },
-      "context_length": 1048576
-    }
-  },
-  {
-    "id": "particle-ai/particle-1:free",
-    "name": "Particle AI: Particle-1 (free)",
-    "url": "https://openrouter.ai/particle-ai/particle-1:free",
-    "meta": {
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
       },
       "context_length": 1048576
     }
