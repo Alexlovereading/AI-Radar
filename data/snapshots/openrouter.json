@@ -84,6 +84,7 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000003",
+        "web_search": "0.012",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576
@@ -1021,7 +1022,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000070487",
+        "prompt": "0.00000069473",
         "completion": "0.0000015369",
         "input_cache_read": "0.00000021"
       },
@@ -5420,9 +5421,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000008",
-        "completion": "0.000000118",
-        "input_cache_read": "0.000000072"
+        "prompt": "0.000000081",
+        "completion": "0.000000119",
+        "input_cache_read": "0.000000073"
       },
       "context_length": 262144
     }
