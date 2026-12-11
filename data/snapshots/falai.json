@@ -287,6 +287,74 @@
     }
   },
   {
+    "id": "alibaba/happy-wan/us/prime/extend-video",
+    "name": "HappyWan Prime US Extend Video",
+    "url": "https://fal.run/alibaba/happy-wan/us/prime/extend-video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references. It returns the newly generated segment. Inference runs in the US region.",
+      "status": "active",
+      "tags": [
+        "video",
+        "extend-video",
+        "happy-wan"
+      ],
+      "date": "2026-12-08T20:05:30.584Z",
+      "updatedAt": "2026-12-10T22:52:20.518Z"
+    }
+  },
+  {
+    "id": "alibaba/happy-wan/us/prime/image-to-video",
+    "name": "HappyWan Prime US Image to Video",
+    "url": "https://fal.run/alibaba/happy-wan/us/prime/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "HappyWan Prime US generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution. Inference runs in the US region.",
+      "status": "active",
+      "tags": [
+        "video",
+        "image-to-video",
+        "happy-wan"
+      ],
+      "date": "2026-12-08T20:02:47.668Z",
+      "updatedAt": "2026-12-10T22:52:03.599Z"
+    }
+  },
+  {
+    "id": "alibaba/happy-wan/us/prime/reference-to-video",
+    "name": "HappyWan Prime US Reference to Video",
+    "url": "https://fal.run/alibaba/happy-wan/us/prime/reference-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "HappyWan Prime US generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution. Inference runs in the US region.",
+      "status": "active",
+      "tags": [
+        "video",
+        "reference-to-video",
+        "happy-wan"
+      ],
+      "date": "2026-12-08T20:03:50.202Z",
+      "updatedAt": "2026-12-10T22:52:11.346Z"
+    }
+  },
+  {
+    "id": "alibaba/happy-wan/us/prime/text-to-video",
+    "name": "HappyWan Prime US Text to Video",
+    "url": "https://fal.run/alibaba/happy-wan/us/prime/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+      "status": "active",
+      "tags": [
+        "video",
+        "text-to-video",
+        "happy-wan"
+      ],
+      "date": "2026-12-08T20:01:28.614Z",
+      "updatedAt": "2026-12-10T22:51:55.910Z"
+    }
+  },
+  {
     "id": "alibaba/qwen-audio-3-tts",
     "name": "Qwen Audio 3.0 TTS (Flash)",
     "url": "https://fal.run/alibaba/qwen-audio-3-tts",
@@ -567,6 +635,42 @@
     }
   },
   {
+    "id": "blackforestlabs/flux-3.1/fast/image-to-video",
+    "name": "Flux 3.1 Video Fast",
+    "url": "https://fal.run/blackforestlabs/flux-3.1/fast/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Animate a starting image into video with sound, in 720p up to 4K.",
+      "status": "active",
+      "tags": [
+        "flux-3.1-video",
+        "black-forest-labs",
+        "image-to-video",
+        "4k"
+      ],
+      "date": "2026-12-09T11:51:38.726Z",
+      "updatedAt": "2026-12-10T17:48:55.242Z"
+    }
+  },
+  {
+    "id": "blackforestlabs/flux-3.1/fast/reference-to-video",
+    "name": "Flux 3.1 Video Fast",
+    "url": "https://fal.run/blackforestlabs/flux-3.1/fast/reference-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound guided by up to 8 reference images, videos and audio clips.",
+      "status": "active",
+      "tags": [
+        "flux-3.1-video",
+        "black-forest-labs",
+        "reference-to-video",
+        "4k"
+      ],
+      "date": "2026-12-09T11:52:29.570Z",
+      "updatedAt": "2026-12-10T17:49:09.735Z"
+    }
+  },
+  {
     "id": "blackforestlabs/flux-3.1/fast/text-to-image",
     "name": "Flux 3.1 Image Fast",
     "url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-image",
@@ -582,6 +686,24 @@
       ],
       "date": "2026-12-03T19:14:09.780Z",
       "updatedAt": "2026-12-04T20:03:45.291Z"
+    }
+  },
+  {
+    "id": "blackforestlabs/flux-3.1/fast/text-to-video",
+    "name": "Flux 3.1 Video Fast",
+    "url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound from a text prompt, in 720p up to 4K.",
+      "status": "active",
+      "tags": [
+        "flux-3.1-video",
+        "black-forest-labs",
+        "text-to-video",
+        "4k"
+      ],
+      "date": "2026-12-09T11:50:44.601Z",
+      "updatedAt": "2026-12-10T17:48:39.696Z"
     }
   },
   {
@@ -1242,6 +1364,40 @@
       ],
       "date": "2026-01-20T11:45:44.048Z",
       "updatedAt": "2026-05-20T14:20:09.828Z"
+    }
+  },
+  {
+    "id": "bria/fibo-gen-1.5/text-to-image",
+    "name": "Fibo Gen 1.5 Text to Image",
+    "url": "https://fal.run/bria/fibo-gen-1.5/text-to-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Text-to-image model with high-fidelity outputs, accurate typography, and style preset, strong in photorealism, textures, and beyond. JSON-structured prompts give enterprise and agentic workflows production-ready control. Trained on licensed data.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "realism"
+      ],
+      "date": "2026-08-18T08:34:15.254Z",
+      "updatedAt": "2026-11-19T00:28:41.835Z"
+    }
+  },
+  {
+    "id": "bria/fibo/generate",
+    "name": "Fibo",
+    "url": "https://fal.run/bria/fibo/generate",
+    "meta": {
+      "category": "text-to-image",
+      "description": "SOTA open-source text-to-image model delivering high-fidelity outputs with accurate typography. JSON-structured prompts provide production-ready controllability for enterprise and agentic workflows. Trained exclusively on licensed data.",
+      "status": "active",
+      "tags": [
+        "bria",
+        "fibo",
+        "prompt-adherence"
+      ],
+      "date": "2025-10-29T10:12:55.756Z",
+      "updatedAt": "2026-05-20T14:06:11.064Z"
     }
   },
   {
@@ -2426,6 +2582,19 @@
     }
   },
   {
+    "id": "fal-ai/boogu-image/edit",
+    "name": "Boogu Image",
+    "url": "https://fal.run/fal-ai/boogu-image/edit",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Image To Image Model using Boogu-Image",
+      "status": "active",
+      "tags": [],
+      "date": "2026-06-18T00:07:26.592Z",
+      "updatedAt": "2026-07-01T04:56:00.169Z"
+    }
+  },
+  {
     "id": "fal-ai/bria/background/remove",
     "name": "Bria RMBG 2.0",
     "url": "https://fal.run/fal-ai/bria/background/remove",
@@ -3245,25 +3414,6 @@
     }
   },
   {
-    "id": "fal-ai/fast-sdxl/inpainting",
-    "name": "Stable Diffusion XL",
-    "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Run SDXL at the speed of light",
-      "status": "active",
-      "tags": [
-        "diffusion",
-        "high-res",
-        "lora",
-        "ip-adapter",
-        "controlnet"
-      ],
-      "date": "2024-04-16T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:30.031Z"
-    }
-  },
-  {
     "id": "fal-ai/feynobg",
     "name": "Feynobg Background Remover",
     "url": "https://fal.run/fal-ai/feynobg",
@@ -3738,6 +3888,22 @@
     }
   },
   {
+    "id": "fal-ai/flux-2-lora-gallery/virtual-tryon",
+    "name": "Flux 2 Lora Gallery",
+    "url": "https://fal.run/fal-ai/flux-2-lora-gallery/virtual-tryon",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Virtual clothing try-on (2 images: person + garment)",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform"
+      ],
+      "date": "2025-11-25T19:50:48.195Z",
+      "updatedAt": "2026-04-21T17:46:41.345Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-2-max",
     "name": "Flux 2 Max",
     "url": "https://fal.run/fal-ai/flux-2-max",
@@ -3889,6 +4055,19 @@
       "tags": [],
       "date": "2026-01-15T12:20:58.031Z",
       "updatedAt": "2026-07-06T16:34:25.183Z"
+    }
+  },
+  {
+    "id": "fal-ai/flux-2/klein/4b/base",
+    "name": "FLUX.2 [klein] 4B Base",
+    "url": "https://fal.run/fal-ai/flux-2/klein/4b/base",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Text-to-image generation with FLUX.2 [klein] 4B Base from Black Forest Labs. Enhanced realism, crisper text generation, and native editing capabilities.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-01-15T18:57:56.846Z",
+      "updatedAt": "2026-03-17T17:02:13.492Z"
     }
   },
   {
@@ -4466,6 +4645,21 @@
     }
   },
   {
+    "id": "fal-ai/flux-pro/v1.1/redux",
+    "name": "FLUX1.1 [pro] Redux",
+    "url": "https://fal.run/fal-ai/flux-pro/v1.1/redux",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX1.1 [pro] Redux is a high-performance endpoint for the FLUX1.1 [pro] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
+      "status": "active",
+      "tags": [
+        "style transfer"
+      ],
+      "date": "2024-11-21T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:47:26.349Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-pro/v1/erase",
     "name": "Flux Pro Erase",
     "url": "https://fal.run/fal-ai/flux-pro/v1/erase",
@@ -5032,23 +5226,6 @@
     }
   },
   {
-    "id": "fal-ai/hunyuan-motion/fast",
-    "name": "Hunyuan Motion [0.46B]",
-    "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
-    "meta": {
-      "category": "text-to-3d",
-      "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
-      "status": "active",
-      "tags": [
-        "text-to-3d",
-        "motion",
-        ""
-      ],
-      "date": "2025-12-30T12:58:39.853Z",
-      "updatedAt": "2026-04-21T17:48:20.404Z"
-    }
-  },
-  {
     "id": "fal-ai/hunyuan3d-v3/image-to-3d",
     "name": "Hunyuan3d V3",
     "url": "https://fal.run/fal-ai/hunyuan3d-v3/image-to-3d",
@@ -5319,6 +5496,22 @@
     }
   },
   {
+    "id": "fal-ai/ideogram/v2a/turbo",
+    "name": "Ideogram V2A Turbo",
+    "url": "https://fal.run/fal-ai/ideogram/v2a/turbo",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Accelerated image generation with Ideogram V2A Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
+      "status": "active",
+      "tags": [
+        "realism",
+        "typography"
+      ],
+      "date": "2025-02-27T00:00:00.000Z",
+      "updatedAt": "2026-06-24T11:35:45.159Z"
+    }
+  },
+  {
     "id": "fal-ai/ideogram/v3",
     "name": "Ideogram Text to Image",
     "url": "https://fal.run/fal-ai/ideogram/v3",
@@ -5462,22 +5655,6 @@
     }
   },
   {
-    "id": "fal-ai/image-apps-v2/makeup-application",
-    "name": "Makeup Changer",
-    "url": "https://fal.run/fal-ai/image-apps-v2/makeup-application",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Apply realistic makeup styles with adjustable intensity.",
-      "status": "active",
-      "tags": [
-        "makeup",
-        "transform"
-      ],
-      "date": "2025-09-18T00:58:57.450Z",
-      "updatedAt": "2026-06-24T11:48:38.243Z"
-    }
-  },
-  {
     "id": "fal-ai/image-apps-v2/outpaint",
     "name": "Image Outpaint",
     "url": "https://fal.run/fal-ai/image-apps-v2/outpaint",
@@ -5521,6 +5698,21 @@
       ],
       "date": "2025-09-18T01:45:02.577Z",
       "updatedAt": "2026-04-21T17:48:57.117Z"
+    }
+  },
+  {
+    "id": "fal-ai/image-apps-v2/style-transfer",
+    "name": "Style Transfer",
+    "url": "https://fal.run/fal-ai/image-apps-v2/style-transfer",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Apply artistic styles like impressionism, cubism, or surrealism to your images.",
+      "status": "active",
+      "tags": [
+        "style-transfer"
+      ],
+      "date": "2025-09-18T01:44:34.974Z",
+      "updatedAt": "2026-12-09T03:23:25.017Z"
     }
   },
   {
@@ -6070,19 +6262,6 @@
     }
   },
   {
-    "id": "fal-ai/kling-video/o1/standard/reference-to-video",
-    "name": "Kling O1 Reference Image to Video [Standard]",
-    "url": "https://fal.run/fal-ai/kling-video/o1/standard/reference-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-12-15T09:39:25.599Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
     "id": "fal-ai/kling-video/o1/standard/video-to-video/edit",
     "name": "Kling O1 Edit Video [Standard]",
     "url": "https://fal.run/fal-ai/kling-video/o1/standard/video-to-video/edit",
@@ -6092,19 +6271,6 @@
       "status": "active",
       "tags": [],
       "date": "2025-12-15T09:34:39.306Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/o1/standard/video-to-video/reference",
-    "name": "Kling O1 Reference Video to Video [Standard]",
-    "url": "https://fal.run/fal-ai/kling-video/o1/standard/video-to-video/reference",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Kling O1 Omni generates new shots guided by an input reference video, preserving cinematic language such as motion, and camera style to produce seamless scene continuity.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-12-15T09:36:27.690Z",
       "updatedAt": "2026-04-26T22:25:17.147Z"
     }
   },
@@ -6958,19 +7124,6 @@
     }
   },
   {
-    "id": "fal-ai/longcat-video/image-to-video/720p",
-    "name": "LongCat Video",
-    "url": "https://fal.run/fal-ai/longcat-video/image-to-video/720p",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate long videos in 720p/30fps from images using LongCat Video",
-      "status": "active",
-      "tags": [],
-      "date": "2025-10-30T16:23:09.789Z",
-      "updatedAt": "2026-01-26T21:42:29.273Z"
-    }
-  },
-  {
     "id": "fal-ai/lora",
     "name": "Stable Diffusion with LoRAs",
     "url": "https://fal.run/fal-ai/lora",
@@ -7369,25 +7522,6 @@
     }
   },
   {
-    "id": "fal-ai/ltx-video-13b-distilled/multiconditioning",
-    "name": "LTX Video-0.9.7 13B Distilled",
-    "url": "https://fal.run/fal-ai/ltx-video-13b-distilled/multiconditioning",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Generate videos from prompts, images, and videos using LTX Video-0.9.7 13B Distilled and custom LoRA",
-      "status": "active",
-      "tags": [
-        "video",
-        "ltx-video",
-        "video-to-video",
-        "multicondition-to-video",
-        "image-to-video"
-      ],
-      "date": "2025-05-17T02:02:53.741Z",
-      "updatedAt": "2026-10-20T22:34:42.371Z"
-    }
-  },
-  {
     "id": "fal-ai/ltx-video/image-to-video",
     "name": "LTX Video (preview)",
     "url": "https://fal.run/fal-ai/ltx-video/image-to-video",
@@ -7398,23 +7532,6 @@
       "tags": [],
       "date": "2024-11-21T00:00:00.000Z",
       "updatedAt": "2026-10-19T14:57:02.858Z"
-    }
-  },
-  {
-    "id": "fal-ai/ltxv-13b-098-distilled",
-    "name": "LTX-Video 13B 0.9.8 Distilled",
-    "url": "https://fal.run/fal-ai/ltxv-13b-098-distilled",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate long videos from prompts using LTX Video-0.9.8 13B Distilled and custom LoRA",
-      "status": "active",
-      "tags": [
-        "video",
-        "ltx-video",
-        "text-to-video"
-      ],
-      "date": "2025-07-17T03:01:15.578Z",
-      "updatedAt": "2026-07-13T19:05:24.786Z"
     }
   },
   {
@@ -8231,6 +8348,23 @@
     }
   },
   {
+    "id": "fal-ai/nafnet/denoise",
+    "name": "NAFNet-denoise",
+    "url": "https://fal.run/fal-ai/nafnet/denoise",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+      "status": "active",
+      "tags": [
+        "image-restoration",
+        "deblur",
+        "denoise"
+      ],
+      "date": "2025-02-21T00:00:00.000Z",
+      "updatedAt": "2026-01-26T21:44:25.963Z"
+    }
+  },
+  {
     "id": "fal-ai/nano-banana",
     "name": "Nano Banana",
     "url": "https://fal.run/fal-ai/nano-banana",
@@ -8613,22 +8747,6 @@
       ],
       "date": "2025-06-30T20:57:46.375Z",
       "updatedAt": "2026-11-11T23:22:41.576Z"
-    }
-  },
-  {
-    "id": "fal-ai/pixverse/sound-effects",
-    "name": "PixVerse Sound Effects",
-    "url": "https://fal.run/fal-ai/pixverse/sound-effects",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Add immersive sound effects and background music to your videos using PixVerse sound effects  generation",
-      "status": "active",
-      "tags": [
-        "audio",
-        "utility"
-      ],
-      "date": "2025-07-07T20:56:55.765Z",
-      "updatedAt": "2026-06-17T18:20:01.178Z"
     }
   },
   {
@@ -9069,22 +9187,6 @@
       ],
       "date": "2025-10-03T21:13:29.106Z",
       "updatedAt": "2026-04-21T17:53:31.481Z"
-    }
-  },
-  {
-    "id": "fal-ai/qwen-image-edit-plus-lora-gallery/integrate-product",
-    "name": "Qwen Image Edit Plus Lora Gallery",
-    "url": "https://fal.run/fal-ai/qwen-image-edit-plus-lora-gallery/integrate-product",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Blend products into backgrounds with automatic perspective and lighting correction",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-11-11T20:16:11.899Z",
-      "updatedAt": "2026-04-21T17:53:33.712Z"
     }
   },
   {
@@ -10001,40 +10103,6 @@
     }
   },
   {
-    "id": "fal-ai/stable-audio-3/small/music/audio-outpainting",
-    "name": "Stable Audio 3 Small Music Audio Outpainting",
-    "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-outpainting",
-    "meta": {
-      "category": "audio-to-audio",
-      "description": "Stable Audio 3 Small Music audio outpainting is a 459 million parameter latent diffusion model that extends music compositions beyond their original endpoint via causal continuation.",
-      "status": "active",
-      "tags": [
-        "music",
-        "extension",
-        "continuation"
-      ],
-      "date": "2026-05-25T09:14:11.330Z",
-      "updatedAt": "2026-07-01T04:59:17.080Z"
-    }
-  },
-  {
-    "id": "fal-ai/stable-audio-3/small/music/audio-to-audio",
-    "name": "Stable Audio 3",
-    "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-to-audio",
-    "meta": {
-      "category": "audio-to-audio",
-      "description": "Stable Audio 3 Small Music audio-to-audio is a 459 million parameter latent diffusion model that transforms input music into new variations up to 2 minutes guided by text prompts.",
-      "status": "active",
-      "tags": [
-        "music",
-        "style-transfer",
-        "remix"
-      ],
-      "date": "2026-05-22T15:47:07.213Z",
-      "updatedAt": "2026-07-01T04:56:00.169Z"
-    }
-  },
-  {
     "id": "fal-ai/stable-audio-3/small/music/text-to-audio",
     "name": "Stable Audio 3 Small Music Text to Audio",
     "url": "https://fal.run/fal-ai/stable-audio-3/small/music/text-to-audio",
@@ -10048,23 +10116,6 @@
         "lightweight"
       ],
       "date": "2026-05-22T15:41:12.143Z",
-      "updatedAt": "2026-07-01T04:56:00.169Z"
-    }
-  },
-  {
-    "id": "fal-ai/stable-audio-3/small/sfx/audio-to-audio",
-    "name": "Stable Audio 3",
-    "url": "https://fal.run/fal-ai/stable-audio-3/small/sfx/audio-to-audio",
-    "meta": {
-      "category": "audio-to-audio",
-      "description": "Stable Audio 3 Small SFX audio-to-audio is a 459 million parameter latent diffusion model that transforms input audio into new sound-effect variations guided by text prompts.",
-      "status": "active",
-      "tags": [
-        "sfx",
-        "sound-effects",
-        "style-transfer"
-      ],
-      "date": "2026-05-25T09:35:48.838Z",
       "updatedAt": "2026-07-01T04:56:00.169Z"
     }
   },
@@ -10597,19 +10648,6 @@
     }
   },
   {
-    "id": "fal-ai/vidu/q2/reference-to-video/pro",
-    "name": "Vidu",
-    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-video/pro",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Use the latest Vidu Q2 Pro models which much more better quality and control on your videos.",
-      "status": "active",
-      "tags": [],
-      "date": "2026-01-19T19:49:20.023Z",
-      "updatedAt": "2026-10-20T22:37:10.713Z"
-    }
-  },
-  {
     "id": "fal-ai/vidu/q3/image-to-video",
     "name": "Vidu",
     "url": "https://fal.run/fal-ai/vidu/q3/image-to-video",
@@ -11115,23 +11153,6 @@
     }
   },
   {
-    "id": "fal-ai/z-image/base/lora",
-    "name": "Z Image Base Lora",
-    "url": "https://fal.run/fal-ai/z-image/base/lora",
-    "meta": {
-      "category": "text-to-image",
-      "description": "LoRA endpoint for Z-Image, the foundation model of the Z- Image family.",
-      "status": "active",
-      "tags": [
-        "z-image",
-        "base",
-        "lora"
-      ],
-      "date": "2026-01-27T17:26:38.446Z",
-      "updatedAt": "2026-04-26T22:46:56.987Z"
-    }
-  },
-  {
     "id": "fal-ai/z-image/turbo",
     "name": "Z Image Turbo",
     "url": "https://fal.run/fal-ai/z-image/turbo",
@@ -11159,24 +11180,6 @@
       "tags": [],
       "date": "2025-12-07T20:51:56.573Z",
       "updatedAt": "2026-04-21T17:56:50.577Z"
-    }
-  },
-  {
-    "id": "fal-ai/z-image/turbo/controlnet/lora",
-    "name": "Z Image Turbo Controlnet Lora",
-    "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
-      "status": "active",
-      "tags": [
-        "turbo",
-        "z-image",
-        "fast",
-        "lora"
-      ],
-      "date": "2025-12-07T20:55:46.527Z",
-      "updatedAt": "2026-04-26T22:46:56.987Z"
     }
   },
   {
@@ -11852,6 +11855,26 @@
       ],
       "date": "2026-11-16T19:51:33.688Z",
       "updatedAt": "2026-11-25T03:23:38.592Z"
+    }
+  },
+  {
+    "id": "heygen/avatar-6/turbo/identity-to-video",
+    "name": "HeyGen Avatar 6 Turbo Identity to Video",
+    "url": "https://fal.run/heygen/avatar-6/turbo/identity-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
+      "status": "active",
+      "tags": [
+        "heygen",
+        "avatar",
+        "talking-avatar",
+        "lip-sync",
+        "text-to-video",
+        "turbo"
+      ],
+      "date": "2026-11-16T19:51:38.770Z",
+      "updatedAt": "2026-11-25T03:23:38.627Z"
     }
   },
   {
@@ -12857,25 +12880,6 @@
       ],
       "date": "2026-11-30T17:52:59.954Z",
       "updatedAt": "2026-12-10T23:09:21.036Z"
-    }
-  },
-  {
-    "id": "lightricks/ltx-2.5/hdr",
-    "name": "LTX 2.5 SDR to HDR",
-    "url": "https://fal.run/lightricks/ltx-2.5/hdr",
-    "meta": {
-      "category": "video-to-video",
-      "description": "LTX 2.5 SDR to HDR converts existing SDR video for HDR finishing workflows. It returns a processed video and a ZIP archive of 16-bit half-float OpenEXR frames, with selectable ACEScg, ACEScct, linear sRGB, or ACES2065-1 color space.",
-      "status": "active",
-      "tags": [
-        "hdr",
-        "color-grading",
-        "openexr",
-        "acescg",
-        "vfx"
-      ],
-      "date": "2026-11-10T18:18:01.710Z",
-      "updatedAt": "2026-11-10T19:05:01.924Z"
     }
   },
   {
@@ -14589,22 +14593,6 @@
     }
   },
   {
-    "id": "perceptron/isaac-01",
-    "name": "Isaac 0.1",
-    "url": "https://fal.run/perceptron/isaac-01",
-    "meta": {
-      "category": "vision",
-      "description": "Isaac-01 is a multimodal vision-language model from Perceptron for various vision language tasks.",
-      "status": "active",
-      "tags": [
-        "multimodal",
-        "vision"
-      ],
-      "date": "2025-09-17T15:12:22.823Z",
-      "updatedAt": "2026-10-20T22:26:04.358Z"
-    }
-  },
-  {
     "id": "pixelcut/background-removal",
     "name": "Pixelcut Background Remover",
     "url": "https://fal.run/pixelcut/background-removal",
@@ -14718,6 +14706,24 @@
       ],
       "date": "2026-10-20T14:59:49.201Z",
       "updatedAt": "2026-11-11T10:02:44.317Z"
+    }
+  },
+  {
+    "id": "recraft/remove-background",
+    "name": "Recraft Remove Background",
+    "url": "https://fal.run/recraft/remove-background",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+      "status": "active",
+      "tags": [
+        "background-removal",
+        "svg",
+        "vector",
+        "image-to-image"
+      ],
+      "date": "2026-12-09T22:38:15.660Z",
+      "updatedAt": "2026-12-09T22:38:43.985Z"
     }
   },
   {

@@ -716274,6 +716274,96 @@
     ]
   },
   {
+    "key": "flux31videofast",
+    "name": "Flux 3.1 Video Fast",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3.1/fast/reference-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "url": "https://fal.run/blackforestlabs/flux-3.1/fast/reference-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound guided by up to 8 reference images, videos and audio clips.",
+          "status": "active",
+          "tags": [
+            "flux-3.1-video",
+            "black-forest-labs",
+            "reference-to-video",
+            "4k"
+          ],
+          "date": "2026-12-09T11:52:29.570Z",
+          "updatedAt": "2026-12-10T17:49:09.735Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3.1/fast/text-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "url": "https://fal.run/blackforestlabs/flux-3.1/fast/text-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Generate video with sound from a text prompt, in 720p up to 4K.",
+          "status": "active",
+          "tags": [
+            "flux-3.1-video",
+            "black-forest-labs",
+            "text-to-video",
+            "4k"
+          ],
+          "date": "2026-12-09T11:50:44.601Z",
+          "updatedAt": "2026-12-10T17:48:39.696Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3.1/fast/image-to-video",
+        "name": "Flux 3.1 Video Fast",
+        "url": "https://fal.run/blackforestlabs/flux-3.1/fast/image-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "FLUX 3.1 Video Fast is the fast mode of Black Forest Labs' newest video model, at a lower price for high-volume work. Animate a starting image into video with sound, in 720p up to 4K.",
+          "status": "active",
+          "tags": [
+            "flux-3.1-video",
+            "black-forest-labs",
+            "image-to-video",
+            "4k"
+          ],
+          "date": "2026-12-09T11:51:38.726Z",
+          "updatedAt": "2026-12-10T17:48:55.242Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -740424,6 +740514,30 @@
           "date": "2026-11-16T19:51:38.770Z",
           "updatedAt": "2026-11-18T03:23:39.266Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "heygen/avatar-6/turbo/identity-to-video",
+        "name": "HeyGen Avatar 6 Turbo Identity to Video",
+        "url": "https://fal.run/heygen/avatar-6/turbo/identity-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
+          "status": "active",
+          "tags": [
+            "heygen",
+            "avatar",
+            "talking-avatar",
+            "lip-sync",
+            "text-to-video",
+            "turbo"
+          ],
+          "date": "2026-11-16T19:51:38.770Z",
+          "updatedAt": "2026-11-25T03:23:38.627Z"
+        }
       }
     ]
   },
@@ -743637,6 +743751,212 @@
     ]
   },
   {
+    "key": "happywanprimeusreferencetovideo",
+    "name": "HappyWan Prime US Reference to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/us/prime/reference-to-video",
+        "name": "HappyWan Prime US Reference to Video",
+        "url": "https://fal.run/alibaba/happy-wan/us/prime/reference-to-video",
+        "detectedAt": "2026-12-11T11:44:20.562Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "HappyWan Prime US generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution. Inference runs in the US region.",
+          "status": "active",
+          "tags": [
+            "video",
+            "reference-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-08T20:03:50.202Z",
+          "updatedAt": "2026-12-10T22:52:11.346Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "happywanprimeusimagetovideo",
+    "name": "HappyWan Prime US Image to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/us/prime/image-to-video",
+        "name": "HappyWan Prime US Image to Video",
+        "url": "https://fal.run/alibaba/happy-wan/us/prime/image-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "HappyWan Prime US generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution. Inference runs in the US region.",
+          "status": "active",
+          "tags": [
+            "video",
+            "image-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-08T20:02:47.668Z",
+          "updatedAt": "2026-12-10T22:52:03.599Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "happywanprimeustexttovideo",
+    "name": "HappyWan Prime US Text to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/us/prime/text-to-video",
+        "name": "HappyWan Prime US Text to Video",
+        "url": "https://fal.run/alibaba/happy-wan/us/prime/text-to-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "HappyWan Prime US generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio. Inference runs in the US region.",
+          "status": "active",
+          "tags": [
+            "video",
+            "text-to-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-08T20:01:28.614Z",
+          "updatedAt": "2026-12-10T22:51:55.910Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "recraftremovebackground",
+    "name": "Recraft Remove Background",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "recraft/remove-background",
+        "name": "Recraft Remove Background",
+        "url": "https://fal.run/recraft/remove-background",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Remove the background from photos, illustrations and SVG vectors with Recraft, returning a transparent image or a clean SVG.",
+          "status": "active",
+          "tags": [
+            "background-removal",
+            "svg",
+            "vector",
+            "image-to-image"
+          ],
+          "date": "2026-12-09T22:38:15.660Z",
+          "updatedAt": "2026-12-09T22:38:43.985Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "happywanprimeusextendvideo",
+    "name": "HappyWan Prime US Extend Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "alibaba/happy-wan/us/prime/extend-video",
+        "name": "HappyWan Prime US Extend Video",
+        "url": "https://fal.run/alibaba/happy-wan/us/prime/extend-video",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references. It returns the newly generated segment. Inference runs in the US region.",
+          "status": "active",
+          "tags": [
+            "video",
+            "extend-video",
+            "happy-wan"
+          ],
+          "date": "2026-12-08T20:05:30.584Z",
+          "updatedAt": "2026-12-10T22:52:20.518Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -746344,6 +746664,26 @@
           ],
           "date": "2025-11-25T19:37:05.640Z",
           "updatedAt": "2026-04-21T17:46:37.953Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2-lora-gallery/virtual-tryon",
+        "name": "Flux 2 Lora Gallery",
+        "url": "https://fal.run/fal-ai/flux-2-lora-gallery/virtual-tryon",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Virtual clothing try-on (2 images: person + garment)",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-11-25T19:50:48.195Z",
+          "updatedAt": "2026-04-21T17:46:41.345Z"
         }
       }
     ]
@@ -749771,6 +750111,25 @@
           "date": "2024-11-21T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:47:26.349Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-pro/v1.1/redux",
+        "name": "FLUX1.1 [pro] Redux",
+        "url": "https://fal.run/fal-ai/flux-pro/v1.1/redux",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "FLUX1.1 [pro] Redux is a high-performance endpoint for the FLUX1.1 [pro] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
+          "status": "active",
+          "tags": [
+            "style transfer"
+          ],
+          "date": "2024-11-21T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:47:26.349Z"
+        }
       }
     ]
   },
@@ -751923,6 +752282,23 @@
         "name": "FLUX.2 [klein] 4B Base",
         "url": "https://fal.run/fal-ai/flux-2/klein/4b/base",
         "detectedAt": "2026-12-06T12:14:09.099Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Text-to-image generation with FLUX.2 [klein] 4B Base from Black Forest Labs. Enhanced realism, crisper text generation, and native editing capabilities.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-01-15T18:57:56.846Z",
+          "updatedAt": "2026-03-17T17:02:13.492Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2/klein/4b/base",
+        "name": "FLUX.2 [klein] 4B Base",
+        "url": "https://fal.run/fal-ai/flux-2/klein/4b/base",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
         "meta": {
           "category": "text-to-image",
           "description": "Text-to-image generation with FLUX.2 [klein] 4B Base from Black Forest Labs. Enhanced realism, crisper text generation, and native editing capabilities.",
@@ -774142,6 +774518,27 @@
           "date": "2025-02-21T00:00:00.000Z",
           "updatedAt": "2026-01-26T21:44:25.963Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nafnet/denoise",
+        "name": "NAFNet-denoise",
+        "url": "https://fal.run/fal-ai/nafnet/denoise",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+          "status": "active",
+          "tags": [
+            "image-restoration",
+            "deblur",
+            "denoise"
+          ],
+          "date": "2025-02-21T00:00:00.000Z",
+          "updatedAt": "2026-01-26T21:44:25.963Z"
+        }
       }
     ]
   },
@@ -775333,6 +775730,26 @@
         "name": "Ideogram V2A Turbo",
         "url": "https://fal.run/fal-ai/ideogram/v2a/turbo",
         "detectedAt": "2026-11-27T12:16:35.010Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Accelerated image generation with Ideogram V2A Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
+          "status": "active",
+          "tags": [
+            "realism",
+            "typography"
+          ],
+          "date": "2025-02-27T00:00:00.000Z",
+          "updatedAt": "2026-06-24T11:35:45.159Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ideogram/v2a/turbo",
+        "name": "Ideogram V2A Turbo",
+        "url": "https://fal.run/fal-ai/ideogram/v2a/turbo",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
         "meta": {
           "category": "text-to-image",
           "description": "Accelerated image generation with Ideogram V2A Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
@@ -779669,6 +780086,25 @@
           "date": "2025-09-18T01:44:34.974Z",
           "updatedAt": "2026-04-21T17:48:57.816Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/style-transfer",
+        "name": "Style Transfer",
+        "url": "https://fal.run/fal-ai/image-apps-v2/style-transfer",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Apply artistic styles like impressionism, cubism, or surrealism to your images.",
+          "status": "active",
+          "tags": [
+            "style-transfer"
+          ],
+          "date": "2025-09-18T01:44:34.974Z",
+          "updatedAt": "2026-12-09T03:23:25.017Z"
+        }
       }
     ]
   },
@@ -783376,6 +783812,23 @@
           "date": "2026-06-18T00:02:46.287Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/boogu-image/edit",
+        "name": "Boogu Image",
+        "url": "https://fal.run/fal-ai/boogu-image/edit",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Image To Image Model using Boogu-Image",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-18T00:07:26.592Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
       }
     ]
   },
@@ -783957,6 +784410,27 @@
           "date": "2026-08-18T08:34:15.254Z",
           "updatedAt": "2026-11-19T00:28:41.835Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/fibo-gen-1.5/text-to-image",
+        "name": "Fibo Gen 1.5 Text to Image",
+        "url": "https://fal.run/bria/fibo-gen-1.5/text-to-image",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Text-to-image model with high-fidelity outputs, accurate typography, and style preset, strong in photorealism, textures, and beyond. JSON-structured prompts give enterprise and agentic workflows production-ready control. Trained on licensed data.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform",
+            "realism"
+          ],
+          "date": "2026-08-18T08:34:15.254Z",
+          "updatedAt": "2026-11-19T00:28:41.835Z"
+        }
       }
     ]
   },
@@ -784152,6 +784626,27 @@
           ],
           "date": "2025-10-29T15:47:29.106Z",
           "updatedAt": "2026-05-20T14:25:11.633Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/fibo/generate",
+        "name": "Fibo",
+        "url": "https://fal.run/bria/fibo/generate",
+        "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "SOTA open-source text-to-image model delivering high-fidelity outputs with accurate typography. JSON-structured prompts provide production-ready controllability for enterprise and agentic workflows. Trained exclusively on licensed data.",
+          "status": "active",
+          "tags": [
+            "bria",
+            "fibo",
+            "prompt-adherence"
+          ],
+          "date": "2025-10-29T10:12:55.756Z",
+          "updatedAt": "2026-05-20T14:06:11.064Z"
         }
       }
     ]
