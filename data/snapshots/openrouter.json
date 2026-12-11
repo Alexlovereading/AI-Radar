@@ -1022,7 +1022,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000076571",
+        "prompt": "0.00000075557",
         "completion": "0.0000015793",
         "input_cache_read": "0.00000021"
       },
@@ -3255,23 +3255,7 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-image",
-    "name": "OpenAI: GPT-5 Image",
-    "url": "https://openrouter.ai/openai/gpt-5-image",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00001",
-        "completion": "0.00001",
-        "image_output": "0.00004",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000125"
       },
       "context_length": 400000
     }
@@ -3284,22 +3268,7 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
-        "input_cache_read": "0.000000025"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-mini:batch",
-    "name": "OpenAI: GPT-5 Mini (batch)",
-    "url": "https://openrouter.ai/openai/gpt-5-mini:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000000125",
-        "completion": "0.000001",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000000125"
+        "input_cache_read": "0.00000003"
       },
       "context_length": 400000
     }
@@ -3312,48 +3281,7 @@
       "pricing": {
         "prompt": "0.00000005",
         "completion": "0.0000004",
-        "web_search": "0.01",
-        "input_cache_read": "0.000000005"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-nano:batch",
-    "name": "OpenAI: GPT-5 Nano (batch)",
-    "url": "https://openrouter.ai/openai/gpt-5-nano:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000002",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000000025"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-pro",
-    "name": "OpenAI: GPT-5 Pro",
-    "url": "https://openrouter.ai/openai/gpt-5-pro",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000015",
-        "completion": "0.00012",
-        "web_search": "0.01"
-      },
-      "context_length": 400000
-    }
-  },
-  {
-    "id": "openai/gpt-5-pro:batch",
-    "name": "OpenAI: GPT-5 Pro (batch)",
-    "url": "https://openrouter.ai/openai/gpt-5-pro:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000075",
-        "completion": "0.00006",
-        "web_search": "0.01"
+        "input_cache_read": "0.00000001"
       },
       "context_length": 400000
     }
@@ -4067,20 +3995,6 @@
         ]
       },
       "context_length": 1050000
-    }
-  },
-  {
-    "id": "openai/gpt-5:batch",
-    "name": "OpenAI: GPT-5 (batch)",
-    "url": "https://openrouter.ai/openai/gpt-5:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000000625",
-        "completion": "0.000005",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000000625"
-      },
-      "context_length": 400000
     }
   },
   {
@@ -4860,46 +4774,6 @@
     }
   },
   {
-    "id": "openai/o3",
-    "name": "OpenAI: o3",
-    "url": "https://openrouter.ai/openai/o3",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000005"
-      },
-      "context_length": 200000
-    }
-  },
-  {
-    "id": "openai/o3-pro",
-    "name": "OpenAI: o3 Pro",
-    "url": "https://openrouter.ai/openai/o3-pro",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00002",
-        "completion": "0.00008",
-        "web_search": "0.01"
-      },
-      "context_length": 200000
-    }
-  },
-  {
-    "id": "openai/o3:batch",
-    "name": "OpenAI: o3 (batch)",
-    "url": "https://openrouter.ai/openai/o3:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000004",
-        "web_search": "0.01"
-      },
-      "context_length": 200000
-    }
-  },
-  {
     "id": "openrouter/auto",
     "name": "Auto Router",
     "url": "https://openrouter.ai/openrouter/auto",
@@ -5084,6 +4958,32 @@
         "web_search": "0.005"
       },
       "context_length": 128000
+    }
+  },
+  {
+    "id": "prism-ml/ternary-bonsai-2-27b",
+    "name": "PrismML: Ternary Bonsai 2 27B",
+    "url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000075",
+        "completion": "0.0000005",
+        "input_cache_read": "0.0000000375"
+      },
+      "context_length": 262144
+    }
+  },
+  {
+    "id": "prism-ml/ternary-bonsai-2-9b",
+    "name": "PrismML: Ternary Bonsai 2 9B",
+    "url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000008",
+        "completion": "0.00000013",
+        "input_cache_read": "0.00000004"
+      },
+      "context_length": 262144
     }
   },
   {
@@ -5736,9 +5636,9 @@
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000003"
+        "prompt": "0.000000024",
+        "completion": "0.000000144",
+        "input_cache_read": "0.0000000012"
       },
       "context_length": 1048576
     }

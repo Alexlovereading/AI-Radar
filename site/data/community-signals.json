@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:51:19.583Z",
+  "generatedAt": "2026-12-11T13:13:25.290Z",
   "shanghaiDate": "2026-12-11",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "stars": 36176,
+        "stars": 36189,
         "starsToday": 469,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-11T12:51:17.079Z"
+      "detectedAt": "2026-12-11T13:13:22.680Z"
     },
     {
       "slug": "github-trending-kkkkhazix-khazix-skills",
@@ -123,11 +123,50 @@
       ],
       "meta": {
         "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-        "stars": 23337,
+        "stars": 23342,
         "starsToday": 175,
         "language": "Python"
       },
-      "detectedAt": "2026-12-11T12:51:17.120Z"
+      "detectedAt": "2026-12-11T13:13:23.043Z"
+    },
+    {
+      "slug": "hackernews-50852005",
+      "name": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 76,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 16,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50852005",
+        "points": 95,
+        "comments": 28,
+        "num_comments": 28,
+        "created_at": "2026-12-11T12:28:05Z"
+      },
+      "detectedAt": "2026-12-11T13:13:23.583Z"
     },
     {
       "slug": "github-trending-koala73-worldmonitor",
@@ -161,11 +200,11 @@
       ],
       "meta": {
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "stars": 92657,
+        "stars": 92669,
         "starsToday": 673,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-11T12:51:17.120Z"
+      "detectedAt": "2026-12-11T13:13:23.043Z"
     },
     {
       "slug": "github-trending-zed-industries-gpui",
@@ -199,11 +238,11 @@
       ],
       "meta": {
         "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "stars": 5094,
+        "stars": 5102,
         "starsToday": 1078,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-11T12:51:17.125Z"
+      "detectedAt": "2026-12-11T13:13:23.048Z"
     },
     {
       "slug": "github-trending-dietrichgebert-ponytail",
@@ -237,11 +276,11 @@
       ],
       "meta": {
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 208879,
+        "stars": 208900,
         "starsToday": 645,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-11T12:51:17.124Z"
+      "detectedAt": "2026-12-11T13:13:23.047Z"
     }
   ]
 }
