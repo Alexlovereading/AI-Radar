@@ -1022,8 +1022,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000034997",
-        "completion": "0.0000015015",
+        "prompt": "0.000000348266",
+        "completion": "0.0000015227",
         "input_cache_read": "0.00000024"
       },
       "context_length": 1048576
@@ -1048,9 +1048,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000498",
-        "completion": "0.0000001992",
-        "input_cache_read": "0.000000000996"
+        "prompt": "0.00000012",
+        "completion": "0.00000048",
+        "input_cache_read": "0.0000000024"
       },
       "context_length": 1048576
     }
@@ -5420,9 +5420,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000111",
-        "input_cache_read": "0.000000068"
+        "prompt": "0.000000085",
+        "completion": "0.000000124",
+        "input_cache_read": "0.000000076"
       },
       "context_length": 262144
     }
@@ -6078,35 +6078,6 @@
     }
   },
   {
-    "id": "tencent/hy3",
-    "name": "Tencent: Hy3",
-    "url": "https://openrouter.ai/tencent/hy3",
-    "meta": {
-      "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
-        "overrides": [
-          {
-            "utc_start": 0,
-            "utc_end": 1600,
-            "prompt": "0.000000132",
-            "completion": "0.000000528",
-            "input_cache_read": "0.000000033"
-          },
-          {
-            "utc_start": 1600,
-            "utc_end": 0,
-            "prompt": "0.0000000825",
-            "completion": "0.00000033",
-            "input_cache_read": "0.000000020625"
-          }
-        ]
-      },
-      "context_length": 262144
-    }
-  },
-  {
     "id": "tencent/hy4",
     "name": "Tencent: Hy4",
     "url": "https://openrouter.ai/tencent/hy4",
@@ -6696,9 +6667,9 @@
     "url": "https://openrouter.ai/z-ai/glm-5.1",
     "meta": {
       "pricing": {
-        "prompt": "0.0000009394",
-        "completion": "0.0000029524",
-        "input_cache_read": "0.00000017446"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
       },
       "context_length": 204800
     }
@@ -6965,9 +6936,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001386",
-        "completion": "0.0000004158",
-        "input_cache_read": "0.00000000441"
+        "prompt": "0.00000055",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576
     }
