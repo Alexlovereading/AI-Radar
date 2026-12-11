@@ -369066,6 +369066,118 @@
     ]
   },
   {
+    "key": "openaigpt63astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+        "detectedAt": "2026-12-11T19:26:56.727Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000008",
+            "completion": "0.00004",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000004",
+            "input_cache_write": "0.00001",
+            "overrides": [
+              {
+                "min_prompt_tokens": 272000,
+                "prompt": "0.000016",
+                "completion": "0.00006",
+                "input_cache_read": "0.0000008",
+                "input_cache_write": "0.00002"
+              }
+            ]
+          },
+          "context_length": 1050000
+        }
+      }
+    ]
+  },
+  {
+    "key": "openaigpt63astrabatch",
+    "name": "OpenAI: GPT-6.3 Astra (batch)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "openai/gpt-6.3-astra:batch",
+        "name": "OpenAI: GPT-6.3 Astra (batch)",
+        "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+        "detectedAt": "2026-12-11T19:26:56.728Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000004",
+            "completion": "0.00002",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000005",
+            "overrides": [
+              {
+                "min_prompt_tokens": 272000,
+                "prompt": "0.000008",
+                "completion": "0.00003",
+                "input_cache_read": "0.0000004",
+                "input_cache_write": "0.00001"
+              }
+            ]
+          },
+          "context_length": 1050000
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
