@@ -716824,6 +716824,44 @@
     ]
   },
   {
+    "key": "eleutheraiselfpredqwen314bratepredictor",
+    "name": "EleutherAI/selfpred-qwen3-14b-rate-predictor",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "EleutherAI/selfpred-qwen3-14b-rate-predictor",
+        "name": "EleutherAI/selfpred-qwen3-14b-rate-predictor",
+        "url": "https://huggingface.co/EleutherAI/selfpred-qwen3-14b-rate-predictor",
+        "detectedAt": "2026-12-12T20:11:18.810Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 0
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
