@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:10:46.434Z",
+  "generatedAt": "2026-12-12T11:26:47.131Z",
   "shanghaiDate": "2026-12-12",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 10,
+      "count": 8,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-kkkkhazix-khazix-skills",
-      "name": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-        "stars": 23621,
-        "starsToday": 321,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-12T11:10:44.088Z"
-    },
-    {
       "slug": "github-trending-mksglu-context-mode",
       "name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
@@ -123,11 +85,11 @@
       ],
       "meta": {
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "stars": 37324,
+        "stars": 37342,
         "starsToday": 1273,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-12T11:10:44.062Z"
+      "detectedAt": "2026-12-12T11:26:44.263Z"
     },
     {
       "slug": "github-trending-koala73-worldmonitor",
@@ -161,49 +123,11 @@
       ],
       "meta": {
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "stars": 93188,
+        "stars": 93194,
         "starsToday": 608,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-12T11:10:44.087Z"
-    },
-    {
-      "slug": "github-trending-mervinpraison-praisonai",
-      "name": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-        "stars": 10119,
-        "starsToday": 203,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-12T11:10:44.090Z"
+      "detectedAt": "2026-12-12T11:26:44.300Z"
     },
     {
       "slug": "github-trending-zed-industries-gpui",
@@ -237,11 +161,87 @@
       ],
       "meta": {
         "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "stars": 5668,
+        "stars": 5672,
         "starsToday": 648,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-12T11:10:44.092Z"
+      "detectedAt": "2026-12-12T11:26:44.296Z"
+    },
+    {
+      "slug": "github-trending-baarai-artex",
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "stars": 38495,
+        "starsToday": 1501,
+        "language": "Go"
+      },
+      "detectedAt": "2026-12-12T11:26:44.299Z"
+    },
+    {
+      "slug": "github-trending-copilotkit-openbot",
+      "name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "stars": 15310,
+        "starsToday": 223,
+        "language": "TypeScript"
+      },
+      "detectedAt": "2026-12-12T11:26:44.301Z"
     },
     {
       "slug": "hackernews-50855968",
@@ -275,12 +275,12 @@
       ],
       "meta": {
         "hnUrl": "https://news.ycombinator.com/item?id=50855968",
-        "points": 208,
+        "points": 211,
         "comments": 40,
         "num_comments": 40,
         "created_at": "2026-12-11T17:12:56Z"
       },
-      "detectedAt": "2026-12-12T11:10:44.685Z"
+      "detectedAt": "2026-12-12T11:26:44.948Z"
     }
   ]
 }
