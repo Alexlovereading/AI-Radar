@@ -14718,6 +14718,48 @@
     ]
   },
   {
+    "key": "googlemagentarealtime3",
+    "name": "google/magenta-realtime-3",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "google/magenta-realtime-3",
+        "name": "google/magenta-realtime-3",
+        "url": "https://huggingface.co/google/magenta-realtime-3",
+        "detectedAt": "2026-12-12T06:41:47.377Z",
+        "meta": {
+          "pipeline_tag": "audio-to-audio",
+          "downloads": 10158,
+          "likes": 384
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
