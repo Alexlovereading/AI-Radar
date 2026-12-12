@@ -738793,6 +738793,30 @@
           "date": "2026-11-06T20:39:33.342Z",
           "updatedAt": "2026-11-06T21:26:24.481Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/t2.5/text-to-3d",
+        "name": "Meshy T2.5 Text to 3D",
+        "url": "https://fal.run/meshy/t2.5/text-to-3d",
+        "detectedAt": "2026-12-12T11:44:48.315Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Meshy T2.5 is Meshy's latest Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 30,000 triangles (default 15,000). Preview mode returns the untextured mesh, and full mode textures it with Meshy 7.1; compared with Meshy T2, it produces sharper detail at the cost of longer generation times.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "text-to-3d",
+            "smart-topology",
+            "low-poly",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-11-06T20:39:33.342Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
+        }
       }
     ]
   },
@@ -749462,6 +749486,23 @@
           "date": "2026-03-17T17:01:51.649Z",
           "updatedAt": "2026-11-14T03:23:20.053Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2/klein/4b/lora",
+        "name": "FLUX.2 [klein] 4B LoRA",
+        "url": "https://fal.run/fal-ai/flux-2/klein/4b/lora",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Text-to-image generation with FLUX.2 [klein] 4B from Black Forest Labs and custom LoRA. Enhanced realism, crisper text generation, and native editing capabilities.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-03-17T17:01:51.649Z",
+          "updatedAt": "2026-11-14T03:23:20.053Z"
+        }
       }
     ]
   },
@@ -750160,6 +750201,26 @@
           "date": "2025-12-15T23:32:35.288Z",
           "updatedAt": "2026-01-26T21:41:56.772Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/qwen-image-edit-2509-lora-gallery/multiple-angles",
+        "name": "Qwen Image Edit 2509 Lora Gallery",
+        "url": "https://fal.run/fal-ai/qwen-image-edit-2509-lora-gallery/multiple-angles",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Precise camera position and angle control (rotation, zoom, vertical movement)",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-12-15T23:32:35.288Z",
+          "updatedAt": "2026-01-26T21:41:56.772Z"
+        }
       }
     ]
   },
@@ -750817,6 +750878,27 @@
         "name": "Hunyuan Motion [0.46B]",
         "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
         "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
+          "status": "active",
+          "tags": [
+            "text-to-3d",
+            "motion",
+            ""
+          ],
+          "date": "2025-12-30T12:58:39.853Z",
+          "updatedAt": "2026-04-21T17:48:20.404Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hunyuan-motion/fast",
+        "name": "Hunyuan Motion [0.46B]",
+        "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
         "meta": {
           "category": "text-to-3d",
           "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
@@ -755793,6 +755875,27 @@
           "date": "2025-03-31T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:54:31.113Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/sana/v1.5/4.8b",
+        "name": "Sana v1.5 4.8B",
+        "url": "https://fal.run/fal-ai/sana/v1.5/4.8b",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Sana v1.5 4.8B is a powerful text-to-image model that generates ultra-high quality 4K images with remarkable detail.",
+          "status": "active",
+          "tags": [
+            "text to image",
+            "4k",
+            "high-quality"
+          ],
+          "date": "2025-03-31T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:54:31.113Z"
+        }
       }
     ]
   },
@@ -757170,6 +757273,26 @@
           "date": "2024-12-04T00:00:00.000Z",
           "updatedAt": "2026-04-26T22:29:17.821Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ideogram/v2/turbo",
+        "name": "Ideogram V2 Turbo",
+        "url": "https://fal.run/fal-ai/ideogram/v2/turbo",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Accelerated image generation with Ideogram V2 Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
+          "status": "active",
+          "tags": [
+            "realism",
+            "typography"
+          ],
+          "date": "2024-12-04T00:00:00.000Z",
+          "updatedAt": "2026-04-26T22:29:17.821Z"
+        }
       }
     ]
   },
@@ -758528,6 +758651,27 @@
         "name": "ACE Step Audio Outpaint",
         "url": "https://fal.run/fal-ai/ace-step/audio-outpaint",
         "detectedAt": "2026-11-16T12:20:31.184Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Extend the beginning or end of provided audio with lyrics and/or style using ACE-Step",
+          "status": "active",
+          "tags": [
+            "audio-to-audio",
+            "audio-outpaint",
+            "audio-extend"
+          ],
+          "date": "2025-05-11T17:57:21.159Z",
+          "updatedAt": "2026-10-20T21:58:41.715Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ace-step/audio-outpaint",
+        "name": "ACE Step Audio Outpaint",
+        "url": "https://fal.run/fal-ai/ace-step/audio-outpaint",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
         "meta": {
           "category": "audio-to-audio",
           "description": "Extend the beginning or end of provided audio with lyrics and/or style using ACE-Step",
@@ -764037,6 +764181,28 @@
         "name": "Z Image Turbo Controlnet Lora",
         "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
         "detectedAt": "2026-12-03T11:47:06.935Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
+          "status": "active",
+          "tags": [
+            "turbo",
+            "z-image",
+            "fast",
+            "lora"
+          ],
+          "date": "2025-12-07T20:55:46.527Z",
+          "updatedAt": "2026-04-26T22:46:56.987Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/z-image/turbo/controlnet/lora",
+        "name": "Z Image Turbo Controlnet Lora",
+        "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
         "meta": {
           "category": "image-to-image",
           "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
@@ -770650,6 +770816,23 @@
           "tags": [],
           "date": "2025-10-30T16:24:45.138Z",
           "updatedAt": "2026-01-26T21:42:29.128Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/longcat-video/image-to-video/720p",
+        "name": "LongCat Video",
+        "url": "https://fal.run/fal-ai/longcat-video/image-to-video/720p",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Generate long videos in 720p/30fps from images using LongCat Video",
+          "status": "active",
+          "tags": [],
+          "date": "2025-10-30T16:23:09.789Z",
+          "updatedAt": "2026-01-26T21:42:29.273Z"
         }
       }
     ]
@@ -784012,6 +784195,23 @@
           "date": "2025-12-15T09:39:25.599Z",
           "updatedAt": "2026-04-26T22:25:17.147Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kling-video/o1/standard/reference-to-video",
+        "name": "Kling O1 Reference Image to Video [Standard]",
+        "url": "https://fal.run/fal-ai/kling-video/o1/standard/reference-to-video",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
+          "status": "active",
+          "tags": [],
+          "date": "2025-12-15T09:39:25.599Z",
+          "updatedAt": "2026-04-26T22:25:17.147Z"
+        }
       }
     ]
   },
@@ -784223,6 +784423,23 @@
           "status": "active",
           "tags": [],
           "date": "2026-06-18T00:07:26.592Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/boogu-image",
+        "name": "Boogu Image",
+        "url": "https://fal.run/fal-ai/boogu-image",
+        "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Text To Image Model using Boogu-Image",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-18T00:02:46.287Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
       }
