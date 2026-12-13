@@ -3629,6 +3629,7 @@
       "pricing": {
         "prompt": "0.00003",
         "completion": "0.00018",
+        "web_search": "0.01",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
@@ -7242,7 +7243,7 @@
       "pricing": {
         "prompt": "0.0000000356",
         "completion": "0.0000000784",
-        "input_cache_read": "0.00000003"
+        "input_cache_read": "0.000000027"
       },
       "context_length": 1048576
     }
