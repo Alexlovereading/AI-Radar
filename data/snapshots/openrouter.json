@@ -2942,7 +2942,7 @@
     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.000000199",
+        "prompt": "0.00000021",
         "completion": "0.0000081",
         "input_cache_read": "0.00000018"
       },
@@ -5437,9 +5437,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000116",
-        "input_cache_read": "0.000000071"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -5527,9 +5527,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }
@@ -6939,9 +6939,90 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.000000018",
-        "completion": "0.00000045",
-        "input_cache_read": "0.0000000135"
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
       },
       "context_length": 1048576
     }
@@ -6965,9 +7046,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000054912",
-        "completion": "0.00000164736",
-        "input_cache_read": "0.000000017472"
+        "prompt": "0.00000055",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576
     }
@@ -6978,9 +7059,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000458",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000006",
+        "completion": "0.00000018",
+        "input_cache_read": "0.000000015"
       },
       "context_length": 1048576
     }
@@ -7099,7 +7180,7 @@
     "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.000000199",
+        "prompt": "0.00000021",
         "completion": "0.0000081",
         "input_cache_read": "0.00000018"
       },
@@ -7138,6 +7219,7 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
+        "web_search": "0.01",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.000000125",
         "overrides": [
@@ -7161,6 +7243,7 @@
       "pricing": {
         "prompt": "0.00000075",
         "completion": "0.0000045",
+        "web_search": "0.01",
         "input_cache_read": "0.000000075"
       },
       "context_length": 400000
@@ -7174,6 +7257,7 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.00001",
+        "web_search": "0.01",
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "overrides": [
@@ -7197,6 +7281,7 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000005",
+        "web_search": "0.01",
         "input_cache_read": "0.00000005",
         "input_cache_write": "0.00000125",
         "overrides": [
@@ -7244,15 +7329,14 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
+        "web_search": "0.005",
         "input_cache_read": "0.0000005",
-        "input_cache_write": "0",
         "overrides": [
           {
             "min_prompt_tokens": 200000,
             "prompt": "0.000004",
             "completion": "0.000012",
-            "input_cache_read": "0.000001",
-            "input_cache_write": "0"
+            "input_cache_read": "0.000001"
           }
         ]
       },
@@ -7265,9 +7349,9 @@
     "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000002"
       },
       "context_length": 1048576
     }
@@ -7291,9 +7375,9 @@
     "url": "https://openrouter.ai/~z-ai/glm-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.0000012",
-        "completion": "0.000004",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
       },
       "context_length": 1048576
     }
