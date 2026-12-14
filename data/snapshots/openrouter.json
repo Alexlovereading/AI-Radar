@@ -1022,8 +1022,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000082317",
-        "completion": "0.0000015381",
+        "prompt": "0.00000081303",
+        "completion": "0.0000015534",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -3893,18 +3893,18 @@
     "url": "https://openrouter.ai/openai/gpt-5.6-sol",
     "meta": {
       "pricing": {
-        "prompt": "0.0000055",
-        "completion": "0.000033",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.00000055",
-        "input_cache_write": "0.000006875",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000011",
-            "completion": "0.0000495",
-            "input_cache_read": "0.0000011",
-            "input_cache_write": "0.00001375"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
@@ -5424,9 +5424,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000082",
-        "completion": "0.00000012",
-        "input_cache_read": "0.000000073"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -5514,9 +5514,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
@@ -6952,9 +6952,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.000002",
-        "input_cache_read": "0.0000003"
+        "prompt": "0.00000054912",
+        "completion": "0.00000164736",
+        "input_cache_read": "0.000000017472"
       },
       "context_length": 1048576
     }
