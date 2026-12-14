@@ -378460,6 +378460,44 @@
     ]
   },
   {
+    "key": "bilgemaibilge9bbase",
+    "name": "BILGEM-AI/Bilge-9B-base",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "BILGEM-AI/Bilge-9B-base",
+        "name": "BILGEM-AI/Bilge-9B-base",
+        "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+        "detectedAt": "2026-12-14T16:30:09.742Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 4685,
+          "likes": 440
+        }
+      }
+    ]
+  },
+  {
     "key": "manokaran1916llama323bfooddeliverygguf",
     "name": "manokaran1916/llama-3.2-3b-food-delivery-gguf",
     "score": 25,
