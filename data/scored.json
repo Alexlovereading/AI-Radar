@@ -370640,6 +370640,42 @@
     ]
   },
   {
+    "key": "preservinghumanunderstandingintheageofsuperintelligence",
+    "name": "Preserving human understanding in the age of superintelligence",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/preserving-human-understanding",
+        "name": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "detectedAt": "2026-12-14T23:27:33.583Z",
+        "meta": {
+          "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
+          "categories": [
+            "Company"
+          ],
+          "contentSnippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -378529,6 +378565,44 @@
           "pipeline_tag": "text-generation",
           "downloads": 4685,
           "likes": 440
+        }
+      }
+    ]
+  },
+  {
+    "key": "steelmanlabsdexter108b",
+    "name": "SteelmanLabs/Dexter-1-0.8B",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "SteelmanLabs/Dexter-1-0.8B",
+        "name": "SteelmanLabs/Dexter-1-0.8B",
+        "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+        "detectedAt": "2026-12-14T23:27:26.272Z",
+        "meta": {
+          "pipeline_tag": "robotics",
+          "downloads": 1250,
+          "likes": 335
         }
       }
     ]
