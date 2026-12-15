@@ -1022,7 +1022,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000076571",
+        "prompt": "0.00000075557",
         "completion": "0.0000015863",
         "input_cache_read": "0.00000021"
       },
@@ -2043,9 +2043,9 @@
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.0000000765",
+        "completion": "0.0000002295",
+        "input_cache_read": "0.00000003825"
       },
       "context_length": 262144
     }
@@ -5439,9 +5439,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000077",
-        "completion": "0.000000114",
-        "input_cache_read": "0.00000007"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -6020,6 +6020,18 @@
         "completion": "0"
       },
       "context_length": 1000000
+    }
+  },
+  {
+    "id": "scaledown/toolcall-fast:free",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+    "meta": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "context_length": 100000
     }
   },
   {
@@ -6686,9 +6698,9 @@
     "url": "https://openrouter.ai/z-ai/glm-5.1",
     "meta": {
       "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000026"
+        "prompt": "0.0000009394",
+        "completion": "0.0000029524",
+        "input_cache_read": "0.00000017446"
       },
       "context_length": 204800
     }
