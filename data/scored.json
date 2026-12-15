@@ -720036,6 +720036,44 @@
     ]
   },
   {
+    "key": "eleutheraiemrerunqwen253bcareerseed0",
+    "name": "EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+        "name": "EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+        "url": "https://huggingface.co/EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+        "detectedAt": "2026-12-15T16:47:01.164Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 0,
+          "likes": 0
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
