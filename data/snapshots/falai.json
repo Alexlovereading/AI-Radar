@@ -5210,6 +5210,23 @@
     }
   },
   {
+    "id": "fal-ai/hunyuan-motion/fast",
+    "name": "Hunyuan Motion [0.46B]",
+    "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
+    "meta": {
+      "category": "text-to-3d",
+      "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
+      "status": "active",
+      "tags": [
+        "text-to-3d",
+        "motion",
+        ""
+      ],
+      "date": "2025-12-30T12:58:39.853Z",
+      "updatedAt": "2026-04-21T17:48:20.404Z"
+    }
+  },
+  {
     "id": "fal-ai/hunyuan3d-v3/image-to-3d",
     "name": "Hunyuan3d V3",
     "url": "https://fal.run/fal-ai/hunyuan3d-v3/image-to-3d",
@@ -6898,21 +6915,6 @@
     }
   },
   {
-    "id": "fal-ai/kokoro/italian",
-    "name": "Kokoro TTS (Italian)",
-    "url": "https://fal.run/fal-ai/kokoro/italian",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "A high-quality Italian text-to-speech model delivering smooth and expressive speech synthesis.",
-      "status": "active",
-      "tags": [
-        "speech"
-      ],
-      "date": "2025-02-14T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:50:39.130Z"
-    }
-  },
-  {
     "id": "fal-ai/kokoro/spanish",
     "name": "Kokoro TTS (Spanish)",
     "url": "https://fal.run/fal-ai/kokoro/spanish",
@@ -7194,6 +7196,19 @@
       "tags": [],
       "date": "2026-03-14T01:53:40.952Z",
       "updatedAt": "2026-10-20T22:10:52.904Z"
+    }
+  },
+  {
+    "id": "fal-ai/ltx-2.3-22b/text-to-video",
+    "name": "LTX-2.3 22B",
+    "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate video with audio from text using LTX-2.3",
+      "status": "active",
+      "tags": [],
+      "date": "2026-03-14T01:49:44.949Z",
+      "updatedAt": "2026-10-20T22:11:36.602Z"
     }
   },
   {
@@ -8311,6 +8326,23 @@
     }
   },
   {
+    "id": "fal-ai/nafnet/denoise",
+    "name": "NAFNet-denoise",
+    "url": "https://fal.run/fal-ai/nafnet/denoise",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+      "status": "active",
+      "tags": [
+        "image-restoration",
+        "deblur",
+        "denoise"
+      ],
+      "date": "2025-02-21T00:00:00.000Z",
+      "updatedAt": "2026-01-26T21:44:25.963Z"
+    }
+  },
+  {
     "id": "fal-ai/nano-banana",
     "name": "Nano Banana",
     "url": "https://fal.run/fal-ai/nano-banana",
@@ -8709,21 +8741,6 @@
     }
   },
   {
-    "id": "fal-ai/pixverse/v4.5/effects",
-    "name": "PixVerse V4.5 Effects",
-    "url": "https://fal.run/fal-ai/pixverse/v4.5/effects",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate high quality video clips with different effects using PixVerse v4.5",
-      "status": "active",
-      "tags": [
-        "image-to-video"
-      ],
-      "date": "2025-05-15T15:44:19.595Z",
-      "updatedAt": "2026-10-20T22:12:52.189Z"
-    }
-  },
-  {
     "id": "fal-ai/pixverse/v4.5/image-to-video",
     "name": "PixVerse V4.5 Image To Video",
     "url": "https://fal.run/fal-ai/pixverse/v4.5/image-to-video",
@@ -8737,22 +8754,6 @@
       ],
       "date": "2025-05-15T15:53:06.944Z",
       "updatedAt": "2026-10-20T22:12:54.753Z"
-    }
-  },
-  {
-    "id": "fal-ai/pixverse/v4.5/text-to-video",
-    "name": "PixVerse V4.5 Text To Video",
-    "url": "https://fal.run/fal-ai/pixverse/v4.5/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate high quality video clips from text and image prompts using PixVerse v4.5",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-05-15T15:48:45.845Z",
-      "updatedAt": "2026-10-20T22:12:57.611Z"
     }
   },
   {
@@ -8796,19 +8797,6 @@
       ],
       "date": "2025-12-01T16:59:49.183Z",
       "updatedAt": "2026-12-09T22:31:16.307Z"
-    }
-  },
-  {
-    "id": "fal-ai/pixverse/v5.5/transition",
-    "name": "PixVerse V5.5 Transition",
-    "url": "https://fal.run/fal-ai/pixverse/v5.5/transition",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Pixverse Transition",
-      "status": "active",
-      "tags": [],
-      "date": "2025-12-02T08:44:08.938Z",
-      "updatedAt": "2026-12-09T22:31:39.233Z"
     }
   },
   {
@@ -11170,24 +11158,6 @@
     }
   },
   {
-    "id": "fal-ai/z-image/turbo/controlnet/lora",
-    "name": "Z Image Turbo Controlnet Lora",
-    "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
-      "status": "active",
-      "tags": [
-        "turbo",
-        "z-image",
-        "fast",
-        "lora"
-      ],
-      "date": "2025-12-07T20:55:46.527Z",
-      "updatedAt": "2026-04-26T22:46:56.987Z"
-    }
-  },
-  {
     "id": "fal-ai/z-image/turbo/image-to-image",
     "name": "Z Image Turbo Image To Image",
     "url": "https://fal.run/fal-ai/z-image/turbo/image-to-image",
@@ -11883,6 +11853,26 @@
     }
   },
   {
+    "id": "heygen/avatar-6/turbo/ref-video-to-video",
+    "name": "HeyGen Avatar 6 Turbo Reference Video to Video",
+    "url": "https://fal.run/heygen/avatar-6/turbo/ref-video-to-video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, animates an animated or illustrated character from a reference video into a talking video lip-synced to a supplied speech track, with an optional reference photo of the same character. Videos of real people are not supported. Output is 1080p or 2K.",
+      "status": "active",
+      "tags": [
+        "heygen",
+        "avatar",
+        "talking-avatar",
+        "lip-sync",
+        "video-to-video",
+        "turbo"
+      ],
+      "date": "2026-11-16T19:51:35.142Z",
+      "updatedAt": "2026-11-25T03:23:38.726Z"
+    }
+  },
+  {
     "id": "heygen/heygen-video/image-to-video",
     "name": "HeyGen Video Image to Video",
     "url": "https://fal.run/heygen/heygen-video/image-to-video",
@@ -12429,6 +12419,59 @@
       ],
       "date": "2026-12-03T13:19:24.822Z",
       "updatedAt": "2026-12-04T21:47:27.705Z"
+    }
+  },
+  {
+    "id": "kling/v4.5-preview/draft-to-video",
+    "name": "Kling 4.5 Preview Draft to Video",
+    "url": "https://fal.run/kling/v4.5-preview/draft-to-video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Kling 4.5 Preview turns a 480p Draft Mode video from text-to-video or image-to-video into the final 1080p video, within 14 days.",
+      "status": "active",
+      "tags": [
+        "draft-to-video",
+        "draft-mode",
+        "kling"
+      ],
+      "date": "2026-12-14T09:34:38.330Z",
+      "updatedAt": "2026-12-15T00:27:15.742Z"
+    }
+  },
+  {
+    "id": "kling/v4.5-preview/image-to-video",
+    "name": "Kling 4.5 Preview Image to Video",
+    "url": "https://fal.run/kling/v4.5-preview/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Kling 4.5 Preview animates a start frame, an end frame or both into 1080p videos of 3 to 45 seconds, with a 480p Draft Mode.",
+      "status": "active",
+      "tags": [
+        "image-to-video",
+        "first-last-frame",
+        "draft-mode",
+        "kling"
+      ],
+      "date": "2026-12-14T09:32:05.512Z",
+      "updatedAt": "2026-12-15T00:27:04.984Z"
+    }
+  },
+  {
+    "id": "kling/v4.5-preview/text-to-video",
+    "name": "Kling 4.5 Preview Text to Video",
+    "url": "https://fal.run/kling/v4.5-preview/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+      "status": "active",
+      "tags": [
+        "text-to-video",
+        "cinematic",
+        "draft-mode",
+        "kling"
+      ],
+      "date": "2026-12-14T09:29:00.751Z",
+      "updatedAt": "2026-12-15T00:26:47.704Z"
     }
   },
   {
@@ -13123,23 +13166,6 @@
     }
   },
   {
-    "id": "meshy/relief",
-    "name": "Meshy Relief",
-    "url": "https://fal.run/meshy/relief",
-    "meta": {
-      "category": "image-to-3d",
-      "description": "Meshy Relief converts an image into a 3D relief model with a raised surface and a flat back.",
-      "status": "active",
-      "tags": [
-        "3d",
-        "relief",
-        "image-to-3d"
-      ],
-      "date": "2026-11-05T18:14:39.003Z",
-      "updatedAt": "2026-11-23T20:26:04.845Z"
-    }
-  },
-  {
     "id": "meshy/rigging",
     "name": "Meshy Rigging",
     "url": "https://fal.run/meshy/rigging",
@@ -13229,24 +13255,6 @@
         "pbr"
       ],
       "date": "2026-11-06T20:53:32.416Z",
-      "updatedAt": "2026-11-23T20:26:04.845Z"
-    }
-  },
-  {
-    "id": "meshy/v6/retexture",
-    "name": "Meshy 6 Retexture",
-    "url": "https://fal.run/meshy/v6/retexture",
-    "meta": {
-      "category": "3d-to-3d",
-      "description": "Meshy 6 retexture applies new textures to an existing 3D model from a text prompt or a reference image, with optional PBR maps.",
-      "status": "active",
-      "tags": [
-        "3d",
-        "3d-to-3d",
-        "textures",
-        "pbr"
-      ],
-      "date": "2026-10-14T17:17:24.119Z",
       "updatedAt": "2026-11-23T20:26:04.845Z"
     }
   },

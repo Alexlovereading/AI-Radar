@@ -744364,6 +744364,30 @@
           "date": "2026-11-16T19:51:35.142Z",
           "updatedAt": "2026-11-25T03:23:38.726Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "heygen/avatar-6/turbo/ref-video-to-video",
+        "name": "HeyGen Avatar 6 Turbo Reference Video to Video",
+        "url": "https://fal.run/heygen/avatar-6/turbo/ref-video-to-video",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, animates an animated or illustrated character from a reference video into a talking video lip-synced to a supplied speech track, with an optional reference photo of the same character. Videos of real people are not supported. Output is 1080p or 2K.",
+          "status": "active",
+          "tags": [
+            "heygen",
+            "avatar",
+            "talking-avatar",
+            "lip-sync",
+            "video-to-video",
+            "turbo"
+          ],
+          "date": "2026-11-16T19:51:35.142Z",
+          "updatedAt": "2026-11-25T03:23:38.726Z"
+        }
       }
     ]
   },
@@ -748162,6 +748186,131 @@
           "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
           "categories": [],
           "contentSnippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+        }
+      }
+    ]
+  },
+  {
+    "key": "kling45previewimagetovideo",
+    "name": "Kling 4.5 Preview Image to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4.5-preview/image-to-video",
+        "name": "Kling 4.5 Preview Image to Video",
+        "url": "https://fal.run/kling/v4.5-preview/image-to-video",
+        "detectedAt": "2026-12-15T11:12:41.526Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Kling 4.5 Preview animates a start frame, an end frame or both into 1080p videos of 3 to 45 seconds, with a 480p Draft Mode.",
+          "status": "active",
+          "tags": [
+            "image-to-video",
+            "first-last-frame",
+            "draft-mode",
+            "kling"
+          ],
+          "date": "2026-12-14T09:32:05.512Z",
+          "updatedAt": "2026-12-15T00:27:04.984Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "kling45previewtexttovideo",
+    "name": "Kling 4.5 Preview Text to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4.5-preview/text-to-video",
+        "name": "Kling 4.5 Preview Text to Video",
+        "url": "https://fal.run/kling/v4.5-preview/text-to-video",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p.",
+          "status": "active",
+          "tags": [
+            "text-to-video",
+            "cinematic",
+            "draft-mode",
+            "kling"
+          ],
+          "date": "2026-12-14T09:29:00.751Z",
+          "updatedAt": "2026-12-15T00:26:47.704Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "kling45previewdrafttovideo",
+    "name": "Kling 4.5 Preview Draft to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4.5-preview/draft-to-video",
+        "name": "Kling 4.5 Preview Draft to Video",
+        "url": "https://fal.run/kling/v4.5-preview/draft-to-video",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Kling 4.5 Preview turns a 480p Draft Mode video from text-to-video or image-to-video into the final 1080p video, within 14 days.",
+          "status": "active",
+          "tags": [
+            "draft-to-video",
+            "draft-mode",
+            "kling"
+          ],
+          "date": "2026-12-14T09:34:38.330Z",
+          "updatedAt": "2026-12-15T00:27:15.742Z"
         }
       }
     ]
@@ -753853,6 +754002,23 @@
           "date": "2026-03-14T01:49:44.949Z",
           "updatedAt": "2026-10-20T22:11:36.602Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-2.3-22b/text-to-video",
+        "name": "LTX-2.3 22B",
+        "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate video with audio from text using LTX-2.3",
+          "status": "active",
+          "tags": [],
+          "date": "2026-03-14T01:49:44.949Z",
+          "updatedAt": "2026-10-20T22:11:36.602Z"
+        }
       }
     ]
   },
@@ -754779,6 +754945,27 @@
         "name": "Hunyuan Motion [0.46B]",
         "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
         "detectedAt": "2026-12-12T11:44:48.316Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
+          "status": "active",
+          "tags": [
+            "text-to-3d",
+            "motion",
+            ""
+          ],
+          "date": "2025-12-30T12:58:39.853Z",
+          "updatedAt": "2026-04-21T17:48:20.404Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hunyuan-motion/fast",
+        "name": "Hunyuan Motion [0.46B]",
+        "url": "https://fal.run/fal-ai/hunyuan-motion/fast",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
         "meta": {
           "category": "text-to-3d",
           "description": "Generate 3D human motions via text-to-generation interface of Hunyuan Motion!",
@@ -779455,6 +779642,27 @@
         "name": "NAFNet-denoise",
         "url": "https://fal.run/fal-ai/nafnet/denoise",
         "detectedAt": "2026-12-11T11:44:20.563Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+          "status": "active",
+          "tags": [
+            "image-restoration",
+            "deblur",
+            "denoise"
+          ],
+          "date": "2025-02-21T00:00:00.000Z",
+          "updatedAt": "2026-01-26T21:44:25.963Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nafnet/denoise",
+        "name": "NAFNet-denoise",
+        "url": "https://fal.run/fal-ai/nafnet/denoise",
+        "detectedAt": "2026-12-15T11:12:41.527Z",
         "meta": {
           "category": "image-to-image",
           "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
