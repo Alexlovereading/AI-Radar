@@ -5600,6 +5600,40 @@
     ]
   },
   {
+    "key": "howmeesholetsaiclearlowriskpullrequests",
+    "name": "How Meesho lets AI clear low-risk pull requests",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 55,
+        "label": "major lab announced a named or versioned model"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "name": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "detectedAt": "2026-12-15T17:28:00.043Z",
+        "meta": {
+          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "categories": [],
+          "contentSnippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+        }
+      }
+    ]
+  },
+  {
     "key": "deepseekaideepseekv4flash0731",
     "name": "deepseek-ai/DeepSeek-V4-Flash-0731",
     "score": 50,
@@ -748386,6 +748420,36 @@
           ],
           "contentSnippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
         }
+      }
+    ]
+  },
+  {
+    "key": "disruptingtheuseofclaudeinadeceptiverecruitmentoperationforrussiaswarinukraine",
+    "name": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "anthropic",
+        "sourceLabel": "Anthropic",
+        "category": "official-source",
+        "id": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "name": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "detectedAt": "2026-12-15T17:28:00.552Z",
+        "meta": {}
       }
     ]
   },
