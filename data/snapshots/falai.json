@@ -12823,20 +12823,21 @@
   },
   {
     "id": "lightricks/ltx-2.5/alpha-gen",
-    "name": "LTX 2.5 Alpha Gen",
+    "name": "LTX 2.5 AlphaGen V2",
     "url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
     "meta": {
       "category": "video-to-video",
-      "description": "LTX 2.5 Alpha Gen extracts frame-matched foreground mattes from existing video, preserving partial transparency in hair and soft edges. It returns a grayscale matte MP4 and a ProRes 4444 cutout with straight alpha for compositing.",
+      "description": "Extracts a foreground matte and a ProRes 4444 cutout with straight alpha from a video. AlphaGen V2 selects the main subject automatically or follows rough masks on up to five distinct frames.",
       "status": "active",
       "tags": [
         "alpha-matte",
         "background-removal",
         "compositing",
-        "vfx"
+        "vfx",
+        "keyframes"
       ],
       "date": "2026-11-10T18:14:14.944Z",
-      "updatedAt": "2026-11-10T19:04:46.196Z"
+      "updatedAt": "2026-12-15T17:47:17.157Z"
     }
   },
   {
