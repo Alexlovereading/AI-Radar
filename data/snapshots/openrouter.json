@@ -1022,7 +1022,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000071332",
+        "prompt": "0.00000070318",
         "completion": "0.0000015369",
         "input_cache_read": "0.00000021"
       },
@@ -2252,6 +2252,18 @@
         "input_cache_read": "0.00000003"
       },
       "context_length": 128000
+    }
+  },
+  {
+    "id": "juice/juice-1",
+    "name": "Juice: Juice 1",
+    "url": "https://openrouter.ai/juice/juice-1",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.000022"
+      },
+      "context_length": 32000
     }
   },
   {
@@ -5439,9 +5451,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000074",
+        "completion": "0.000000108",
+        "input_cache_read": "0.000000066"
       },
       "context_length": 262144
     }
@@ -5721,6 +5733,19 @@
         "input_cache_write": "0.0000002"
       },
       "context_length": 1000000
+    }
+  },
+  {
+    "id": "qwen/qwen3.8-flash-next",
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000015",
+        "completion": "0.0000005",
+        "input_cache_read": "0.00000003"
+      },
+      "context_length": 262144
     }
   },
   {

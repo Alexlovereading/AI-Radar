@@ -6294,6 +6294,23 @@
           "downloads": 2975526,
           "likes": 7166
         }
+      },
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "qwen/qwen3.8-flash-next",
+        "name": "Qwen: Qwen3.8 Flash Next",
+        "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+        "detectedAt": "2026-12-15T21:11:46.536Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000005",
+            "input_cache_read": "0.00000003"
+          },
+          "context_length": 262144
+        }
       }
     ]
   },
@@ -720213,6 +720230,46 @@
           "pipeline_tag": "text-generation",
           "downloads": 0,
           "likes": 0
+        }
+      }
+    ]
+  },
+  {
+    "key": "juicejuice1",
+    "name": "Juice: Juice 1",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "juice/juice-1",
+        "name": "Juice: Juice 1",
+        "url": "https://openrouter.ai/juice/juice-1",
+        "detectedAt": "2026-12-15T21:11:46.536Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000004",
+            "completion": "0.000022"
+          },
+          "context_length": 32000
         }
       }
     ]
