@@ -15291,6 +15291,48 @@
     ]
   },
   {
+    "key": "openuncensoreddeepseekv41flash1214uncensored",
+    "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+        "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+        "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+        "detectedAt": "2026-12-16T17:08:28.269Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 4032,
+          "likes": 444
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
@@ -371180,6 +371222,40 @@
         "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
         "detectedAt": "2026-12-16T16:09:44.872Z",
         "meta": {}
+      }
+    ]
+  },
+  {
+    "key": "howbrexistestingdaybreaktospeedupsecurityreviews",
+    "name": "How Brex is testing Daybreak to speed up security reviews",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "name": "How Brex is testing Daybreak to speed up security reviews",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "detectedAt": "2026-12-16T17:08:33.995Z",
+        "meta": {
+          "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "categories": [],
+          "contentSnippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+        }
       }
     ]
   },
