@@ -745154,6 +745154,30 @@
           "date": "2026-11-16T19:51:38.770Z",
           "updatedAt": "2026-11-25T03:23:38.627Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "heygen/avatar-6/turbo/identity-to-video",
+        "name": "HeyGen Avatar 6 Turbo Identity to Video",
+        "url": "https://fal.run/heygen/avatar-6/turbo/identity-to-video",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
+          "status": "active",
+          "tags": [
+            "heygen",
+            "avatar",
+            "talking-avatar",
+            "lip-sync",
+            "text-to-video",
+            "turbo"
+          ],
+          "date": "2026-11-16T19:51:38.770Z",
+          "updatedAt": "2026-11-25T03:23:38.627Z"
+        }
       }
     ]
   },
@@ -749167,6 +749191,45 @@
     ]
   },
   {
+    "key": "pixversev7referencetovideo",
+    "name": "PixVerse V7 Reference to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "pixverse/v7/reference-to-video",
+        "name": "PixVerse V7 Reference to Video",
+        "url": "https://fal.run/pixverse/v7/reference-to-video",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "PixVerse V7 generates videos guided by image and video references, with optional audio references to control appearance, motion, camera movement, and rhythm through named references in the prompt.",
+          "status": "active",
+          "tags": [
+            "reference-to-video"
+          ],
+          "date": "2026-12-14T15:53:03.167Z",
+          "updatedAt": "2026-12-15T11:49:04.126Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -751948,6 +752011,26 @@
           ],
           "date": "2025-11-25T19:29:04.658Z",
           "updatedAt": "2026-11-19T00:23:34.330Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2-lora-gallery/virtual-tryon",
+        "name": "Flux 2 Lora Gallery",
+        "url": "https://fal.run/fal-ai/flux-2-lora-gallery/virtual-tryon",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Virtual clothing try-on (2 images: person + garment)",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-11-25T19:50:48.195Z",
+          "updatedAt": "2026-04-21T17:46:41.345Z"
         }
       }
     ]
@@ -758985,6 +759068,36 @@
           "date": "2026-04-27T21:44:33.078Z",
           "updatedAt": "2026-05-13T14:51:21.172Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "nvidia/nemotron-3-nano-omni/video",
+        "name": "Nemotron 3 Nano Omni",
+        "url": "https://fal.run/nvidia/nemotron-3-nano-omni/video",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "video-to-text",
+          "description": "Video reasoning variant of NVIDIA's Nemotron 3 Nano Omni. 30B A3B hybrid Transformer-Mamba MoE - accepts video plus a prompt and returns text.",
+          "status": "active",
+          "tags": [
+            "nemotron",
+            "nvidia",
+            "video-to-text",
+            "video-understanding",
+            "video-reasoning",
+            "reasoning",
+            "agentic",
+            "agents",
+            "open-weights",
+            "hybrid-moe",
+            "mamba",
+            "30b-a3b"
+          ],
+          "date": "2026-04-27T21:44:33.078Z",
+          "updatedAt": "2026-05-13T14:51:21.172Z"
+        }
       }
     ]
   },
@@ -762721,6 +762834,27 @@
           "date": "2026-01-20T11:21:02.673Z",
           "updatedAt": "2026-05-20T14:21:55.063Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/fibo-edit/erase_by_text",
+        "name": "Fibo Edit [Erase by Text]",
+        "url": "https://fal.run/bria/fibo-edit/erase_by_text",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Remove unwanted objects from images with a text prompt - fast, precise editing that seamlessly blends results. Built for production scale and trained on licensed data for safe commercial use.",
+          "status": "active",
+          "tags": [
+            "bria",
+            "fibo-edit",
+            "prompt-eraser"
+          ],
+          "date": "2026-01-20T11:21:02.673Z",
+          "updatedAt": "2026-05-20T14:21:55.063Z"
+        }
       }
     ]
   },
@@ -764694,6 +764828,25 @@
         "name": "Kokoro TTS (Japanese)",
         "url": "https://fal.run/fal-ai/kokoro/japanese",
         "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
+          "status": "active",
+          "tags": [
+            "speech"
+          ],
+          "date": "2025-02-14T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:50:39.734Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kokoro/japanese",
+        "name": "Kokoro TTS (Japanese)",
+        "url": "https://fal.run/fal-ai/kokoro/japanese",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
         "meta": {
           "category": "text-to-audio",
           "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
@@ -791259,6 +791412,26 @@
           "date": "2025-09-18T01:21:48.130Z",
           "updatedAt": "2026-06-24T11:33:42.056Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/hair-change",
+        "name": "Hair Change",
+        "url": "https://fal.run/fal-ai/image-apps-v2/hair-change",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Change hairstyles and hair colors in photos realistically.",
+          "status": "active",
+          "tags": [
+            "hair-edit",
+            "style-change"
+          ],
+          "date": "2025-09-18T01:21:48.130Z",
+          "updatedAt": "2026-06-24T11:33:42.056Z"
+        }
       }
     ]
   },
@@ -792710,6 +792883,50 @@
           "tags": [],
           "date": "2025-12-02T08:44:08.938Z",
           "updatedAt": "2026-12-09T22:31:39.233Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "pixversev45texttovideo",
+    "name": "PixVerse V4.5 Text To Video",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v4.5/text-to-video",
+        "name": "PixVerse V4.5 Text To Video",
+        "url": "https://fal.run/fal-ai/pixverse/v4.5/text-to-video",
+        "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate high quality video clips from text and image prompts using PixVerse v4.5",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-15T15:48:45.845Z",
+          "updatedAt": "2026-10-20T22:12:57.611Z"
         }
       }
     ]
