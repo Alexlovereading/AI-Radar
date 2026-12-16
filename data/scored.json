@@ -377720,6 +377720,58 @@
     ]
   },
   {
+    "key": "baiduunlimitedsvg",
+    "name": "baidu/Unlimited-SVG",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "baidu/Unlimited-SVG",
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "detectedAt": "2026-12-01T04:52:27.935Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 0,
+          "likes": 98
+        }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "baidu/Unlimited-SVG",
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "detectedAt": "2026-12-16T03:44:48.418Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 44080,
+          "likes": 3378
+        }
+      }
+    ]
+  },
+  {
     "key": "harnesshubinkling2minipiadapted",
     "name": "harness-hub/Inkling-2-Mini-pi-adapted",
     "score": 30,
@@ -720393,44 +720445,6 @@
           "pipeline_tag": "image-text-to-text",
           "downloads": 0,
           "likes": 96
-        }
-      }
-    ]
-  },
-  {
-    "key": "baiduunlimitedsvg",
-    "name": "baidu/Unlimited-SVG",
-    "score": 23,
-    "tier": "log-only",
-    "breakdown": [
-      {
-        "points": 15,
-        "label": "listed on a mainstream model directory"
-      },
-      {
-        "points": 8,
-        "label": "early measured adoption or engagement"
-      }
-    ],
-    "manualOverrides": {
-      "beatsPopularModelOnBenchmark": null,
-      "youtubeTutorialAppeared": null,
-      "googleAutocompleteAppeared": null,
-      "singleBloggerRepost": null
-    },
-    "items": [
-      {
-        "source": "huggingface",
-        "sourceLabel": "Hugging Face",
-        "category": "model-directory",
-        "id": "baidu/Unlimited-SVG",
-        "name": "baidu/Unlimited-SVG",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "detectedAt": "2026-12-01T04:52:27.935Z",
-        "meta": {
-          "pipeline_tag": "image-text-to-text",
-          "downloads": 0,
-          "likes": 98
         }
       }
     ]
