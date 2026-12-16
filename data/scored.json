@@ -5886,6 +5886,36 @@
     ]
   },
   {
+    "key": "pushingthefrontierofnaturalconversationswithgeminilive1andgeminiliveduplex1",
+    "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 55,
+        "label": "major lab announced a named or versioned model"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "deepmind",
+        "sourceLabel": "Google DeepMind",
+        "category": "official-source",
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "detectedAt": "2026-12-16T20:10:54.557Z",
+        "meta": {}
+      }
+    ]
+  },
+  {
     "key": "deepseekaideepseekv4flash0731",
     "name": "deepseek-ai/DeepSeek-V4-Flash-0731",
     "score": 50,
@@ -720901,6 +720931,44 @@
     ]
   },
   {
+    "key": "allenaisamudrace2cm4",
+    "name": "allenai/SamudrACE2-CM4",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "allenai/SamudrACE2-CM4",
+        "name": "allenai/SamudrACE2-CM4",
+        "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+        "detectedAt": "2026-12-16T20:10:47.162Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 0,
+          "likes": 0
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -749679,6 +749747,45 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
         "detectedAt": "2026-12-16T16:09:45.615Z",
         "meta": {}
+      }
+    ]
+  },
+  {
+    "key": "nemotron35decision",
+    "name": "nemotron-3.5-decision",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "ollama",
+        "sourceLabel": "Ollama",
+        "category": "model-directory",
+        "id": "nemotron-3.5-decision",
+        "name": "nemotron-3.5-decision",
+        "url": "https://ollama.com/library/nemotron-3.5-decision",
+        "detectedAt": "2026-12-16T20:10:48.935Z",
+        "meta": {
+          "description": null,
+          "capabilities": [
+            "decision"
+          ],
+          "pulls": null,
+          "tags": null,
+          "updatedRelative": null,
+          "updatedAt": null
+        }
       }
     ]
   },
