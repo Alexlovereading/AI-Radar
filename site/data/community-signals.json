@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:10:08.326Z",
+  "generatedAt": "2026-12-16T16:26:34.672Z",
   "shanghaiDate": "2026-12-17",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "stars": 108110,
+        "stars": 108134,
         "starsToday": 2126,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-16T16:10:03.923Z"
+      "detectedAt": "2026-12-16T16:26:32.039Z"
     },
     {
       "slug": "github-trending-zaneris-passenger",
@@ -123,11 +123,50 @@
       ],
       "meta": {
         "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-        "stars": 1766,
+        "stars": 1769,
         "starsToday": 521,
         "language": "C#"
       },
-      "detectedAt": "2026-12-16T16:10:03.925Z"
+      "detectedAt": "2026-12-16T16:26:32.041Z"
+    },
+    {
+      "slug": "hackernews-50921547",
+      "name": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 72,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 12,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50921547",
+        "points": 69,
+        "comments": 17,
+        "num_comments": 17,
+        "created_at": "2026-12-16T16:03:28Z"
+      },
+      "detectedAt": "2026-12-16T16:26:32.745Z"
     },
     {
       "slug": "github-trending-openai-plugins",
@@ -161,11 +200,49 @@
       ],
       "meta": {
         "description": "OpenAI Plugins",
-        "stars": 9717,
+        "stars": 9727,
         "starsToday": 621,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-16T16:10:03.891Z"
+      "detectedAt": "2026-12-16T16:26:32.023Z"
+    },
+    {
+      "slug": "github-trending-shanraisshan-claude-code-best-practice",
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "stars": 70925,
+        "starsToday": 899,
+        "language": "HTML"
+      },
+      "detectedAt": "2026-12-16T16:26:32.040Z"
     },
     {
       "slug": "github-trending-jamwithai-production-agentic-rag-course",
@@ -199,49 +276,11 @@
       ],
       "meta": {
         "description": null,
-        "stars": 10770,
+        "stars": 10776,
         "starsToday": 170,
         "language": "Python"
       },
-      "detectedAt": "2026-12-16T16:10:03.926Z"
-    },
-    {
-      "slug": "github-trending-shanraisshan-claude-code-best-practice",
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 63,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 24,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 70913,
-        "starsToday": 160,
-        "language": "HTML"
-      },
-      "detectedAt": "2026-12-16T16:10:03.924Z"
+      "detectedAt": "2026-12-16T16:26:32.042Z"
     }
   ]
 }

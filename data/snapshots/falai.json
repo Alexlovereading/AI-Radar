@@ -173,7 +173,7 @@
     "url": "https://fal.run/alibaba/happy-wan/prime/edit-video",
     "meta": {
       "category": "video-to-video",
-      "description": "HappyWan Prime edits an existing video using text instructions and optional image, video, and audio references. The edited output follows the source length.",
+      "description": "HappyWan Prime edits a video using text instructions and optional image, video, and audio references. The output follows the source length and supports 4K and 4K HDR.",
       "status": "active",
       "tags": [
         "video",
@@ -181,7 +181,7 @@
         "happy-wan"
       ],
       "date": "2026-12-07T16:50:23.966Z",
-      "updatedAt": "2026-12-10T22:51:37.309Z"
+      "updatedAt": "2026-12-16T16:22:13.051Z"
     }
   },
   {
@@ -190,7 +190,7 @@
     "url": "https://fal.run/alibaba/happy-wan/prime/extend-video",
     "meta": {
       "category": "video-to-video",
-      "description": "HappyWan Prime continues an existing video from a text prompt and optional image, video, and audio references. It returns the newly generated segment.",
+      "description": "HappyWan Prime extends a video using a text prompt and optional image, video, and audio references. It returns only the new segment, with output options including 4K and 4K HDR.",
       "status": "active",
       "tags": [
         "video",
@@ -198,7 +198,7 @@
         "happy-wan"
       ],
       "date": "2026-12-07T16:50:32.887Z",
-      "updatedAt": "2026-12-10T22:51:45.996Z"
+      "updatedAt": "2026-12-16T16:22:23.394Z"
     }
   },
   {
@@ -207,7 +207,7 @@
     "url": "https://fal.run/alibaba/happy-wan/prime/image-to-video",
     "meta": {
       "category": "image-to-video",
-      "description": "HappyWan Prime generates video from a first frame, a last frame, or both, guided by a text prompt, with optional audio and configurable duration and resolution.",
+      "description": "HappyWan Prime generates video from a first frame, a last frame, or both, guided by a text prompt. It supports optional audio, adjustable duration, and output up to 4K with optional HDR.",
       "status": "active",
       "tags": [
         "video",
@@ -215,7 +215,7 @@
         "happy-wan"
       ],
       "date": "2026-12-07T16:48:13.057Z",
-      "updatedAt": "2026-12-10T22:51:17.588Z"
+      "updatedAt": "2026-12-16T16:21:48.687Z"
     }
   },
   {
@@ -224,7 +224,7 @@
     "url": "https://fal.run/alibaba/happy-wan/prime/reference-to-video",
     "meta": {
       "category": "image-to-video",
-      "description": "HappyWan Prime generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
+      "description": "HappyWan Prime generates video from a text prompt and reference images, videos, or audio. It supports optional output audio, adjustable duration, and output up to 4K with optional HDR.",
       "status": "active",
       "tags": [
         "video",
@@ -232,7 +232,7 @@
         "happy-wan"
       ],
       "date": "2026-12-07T16:48:19.470Z",
-      "updatedAt": "2026-12-10T22:51:27.739Z"
+      "updatedAt": "2026-12-16T16:21:59.127Z"
     }
   },
   {
@@ -241,7 +241,7 @@
     "url": "https://fal.run/alibaba/happy-wan/prime/text-to-video",
     "meta": {
       "category": "text-to-video",
-      "description": "HappyWan Prime generates video from text prompts with optional audio, configurable resolution, duration, and aspect ratio.",
+      "description": "HappyWan Prime generates video from a text prompt with optional audio and adjustable duration and aspect ratio. Output resolutions include 4K and 4K HDR.",
       "status": "active",
       "tags": [
         "video",
@@ -249,7 +249,7 @@
         "happy-wan"
       ],
       "date": "2026-12-07T16:48:01.988Z",
-      "updatedAt": "2026-12-10T22:51:09.748Z"
+      "updatedAt": "2026-12-16T16:21:35.255Z"
     }
   },
   {
