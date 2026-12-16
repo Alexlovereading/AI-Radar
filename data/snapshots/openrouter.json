@@ -1022,8 +1022,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000061192",
-        "completion": "0.0000015028",
+        "prompt": "0.00000060178",
+        "completion": "0.0000015239",
         "input_cache_read": "0.00000022"
       },
       "context_length": 1048576
@@ -2215,6 +2215,19 @@
         "prompt": "0",
         "completion": "0",
         "request": "0.08"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "google/lyria-4",
+    "name": "Google: Lyria 4",
+    "url": "https://openrouter.ai/google/lyria-4",
+    "meta": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0.1"
       },
       "context_length": 1048576
     }
@@ -5530,9 +5543,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000074",
+        "completion": "0.000000109",
+        "input_cache_read": "0.000000067"
       },
       "context_length": 262144
     }
@@ -5620,9 +5633,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }

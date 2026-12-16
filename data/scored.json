@@ -720319,6 +720319,47 @@
     ]
   },
   {
+    "key": "googlelyria4",
+    "name": "Google: Lyria 4",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "google/lyria-4",
+        "name": "Google: Lyria 4",
+        "url": "https://openrouter.ai/google/lyria-4",
+        "detectedAt": "2026-12-16T00:51:56.994Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0",
+            "completion": "0",
+            "request": "0.1"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
