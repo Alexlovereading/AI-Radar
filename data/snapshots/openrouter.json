@@ -1022,9 +1022,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.000000559502",
-        "completion": "0.0000015533",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
     }
@@ -2507,6 +2507,19 @@
         "prompt": "0.0000001",
         "completion": "0.0000005",
         "input_cache_read": "0.000000004"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "meta/muse-ember-1.1",
+    "name": "Meta: Muse Ember 1.1",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000007",
+        "completion": "0.00000035",
+        "input_cache_read": "0.000000002"
       },
       "context_length": 1048576
     }
