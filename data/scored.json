@@ -5730,6 +5730,162 @@
     ]
   },
   {
+    "key": "gpt63astramax",
+    "name": "GPT-6.3 Astra (Max)",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "GPT-6.3 Astra (Max)",
+        "name": "GPT-6.3 Astra (Max)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-16T04:11:16.897Z",
+        "meta": {
+          "organization": "openai",
+          "license": "Proprietary",
+          "rating": 1545.989999654918,
+          "ratingLower": 1531.3948115665937,
+          "ratingUpper": 1560.5851877432422,
+          "voteCount": 2096,
+          "rank": 1,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-15"
+        }
+      }
+    ]
+  },
+  {
+    "key": "gemini4neonxhigh",
+    "name": "Gemini 4 Neon (xHigh)",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Gemini 4 Neon (xHigh)",
+        "name": "Gemini 4 Neon (xHigh)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-16T04:11:16.897Z",
+        "meta": {
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1521.3396228347772,
+          "ratingLower": 1514.9865273282232,
+          "ratingUpper": 1527.692718341331,
+          "voteCount": 13288,
+          "rank": 4,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-15"
+        }
+      }
+    ]
+  },
+  {
+    "key": "gemini4hydrogenxhigh",
+    "name": "Gemini 4 Hydrogen (xHigh)",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Gemini 4 Hydrogen (xHigh)",
+        "name": "Gemini 4 Hydrogen (xHigh)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-16T04:11:16.897Z",
+        "meta": {
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1506.8315922969489,
+          "ratingLower": 1500.5137148195379,
+          "ratingUpper": 1513.1494697743597,
+          "voteCount": 12415,
+          "rank": 7,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-15"
+        }
+      }
+    ]
+  },
+  {
     "key": "deepseekaideepseekv4flash0731",
     "name": "deepseek-ai/DeepSeek-V4-Flash-0731",
     "score": 50,
@@ -8384,6 +8540,54 @@
             "completion": "0"
           },
           "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "museembermax",
+    "name": "Muse Ember (Max)",
+    "score": 45,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Muse Ember (Max)",
+        "name": "Muse Ember (Max)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-16T04:11:16.897Z",
+        "meta": {
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1466.3214946996604,
+          "ratingLower": 1459.8029255791043,
+          "ratingUpper": 1472.8400638202168,
+          "voteCount": 12765,
+          "rank": 40,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-15"
         }
       }
     ]
@@ -720407,6 +720611,50 @@
             "request": "0.1"
           },
           "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "minimaxm4",
+    "name": "MiniMax-M4",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "MiniMax-M4",
+        "name": "MiniMax-M4",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-16T04:11:16.897Z",
+        "meta": {
+          "organization": "minimax",
+          "license": "Proprietary",
+          "rating": 1446.1257932683136,
+          "ratingLower": 1434.3936003780263,
+          "ratingUpper": 1457.8579861586006,
+          "voteCount": 2912,
+          "rank": 67,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-15"
         }
       }
     ]
