@@ -515,6 +515,23 @@
     }
   },
   {
+    "id": "alibaba/wan-3.0/text-to-video",
+    "name": "Wan Text to Video",
+    "url": "https://fal.run/alibaba/wan-3.0/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Wan 3.0 is the latest generation AI video model, delivering enhanced motion smoothness, superior scene fidelity, and greater visual coherence.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "lipsync"
+      ],
+      "date": "2026-08-03T22:57:05.176Z",
+      "updatedAt": "2026-10-20T22:08:28.198Z"
+    }
+  },
+  {
     "id": "baidu/unlimited-svg",
     "name": "Unlimited SVG",
     "url": "https://fal.run/baidu/unlimited-svg",
@@ -741,6 +758,24 @@
       ],
       "date": "2026-12-01T20:01:11.443Z",
       "updatedAt": "2026-12-09T22:08:33.343Z"
+    }
+  },
+  {
+    "id": "blackforestlabs/flux-3.1/text-to-video",
+    "name": "Flux 3.1 Video",
+    "url": "https://fal.run/blackforestlabs/flux-3.1/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "FLUX 3.1 Video is Black Forest Labs' newest video model. Generate video with sound from a text prompt, in 720p up to 4K and 5 to 20 seconds long.",
+      "status": "active",
+      "tags": [
+        "flux-3.1-video",
+        "black-forest-labs",
+        "text-to-video",
+        "4k"
+      ],
+      "date": "2026-12-09T11:44:55.501Z",
+      "updatedAt": "2026-12-10T17:47:51.546Z"
     }
   },
   {
@@ -1381,6 +1416,31 @@
     }
   },
   {
+    "id": "bria/rmbg-3",
+    "name": "RMBG-3.0",
+    "url": "https://fal.run/bria/rmbg-3",
+    "meta": {
+      "category": "image-to-image",
+      "description": "RMBG-3.0 removes backgrounds and returns a transparent PNG. It holds up on hard cases: group shots, motion blur, mesh and openwork, shadows and reflections. It keeps product text and logos intact. Built on Fibo 2.0 and trained only on licensed data.",
+      "status": "active",
+      "tags": [
+        "background removal",
+        "remove background API",
+        "transparent PNG",
+        "alpha matte",
+        "image segmentation",
+        "product cutout",
+        "e-commerce",
+        "catalog automation",
+        "hair matting",
+        "commercial use",
+        "licensed AI"
+      ],
+      "date": "2026-11-16T13:34:47.273Z",
+      "updatedAt": "2026-12-02T11:25:38.037Z"
+    }
+  },
+  {
     "id": "bria/upscale/creative",
     "name": "Upscale",
     "url": "https://fal.run/bria/upscale/creative",
@@ -1609,6 +1669,41 @@
     }
   },
   {
+    "id": "bytedance/seed3d/v3",
+    "name": "Seed3D 3.0 Image to 3D",
+    "url": "https://fal.run/bytedance/seed3d/v3",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "ByteDance Seed3D 3.0 turns one front view, or up to six views, into a textured 3D model with PBR maps, up to 2.5M faces and 8K textures.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "multiview",
+        "pbr"
+      ],
+      "date": "2026-12-16T04:21:40.496Z",
+      "updatedAt": "2026-12-16T05:31:20.534Z"
+    }
+  },
+  {
+    "id": "bytedance/seed3d/v3/texture",
+    "name": "Seed3D 3.0 Texture",
+    "url": "https://fal.run/bytedance/seed3d/v3/texture",
+    "meta": {
+      "category": "3d-to-3d",
+      "description": "ByteDance Seed3D 3.0 textures an existing 3D mesh from a reference image, with PBR maps up to 8K.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "texturing",
+        "pbr"
+      ],
+      "date": "2026-12-16T04:22:59.957Z",
+      "updatedAt": "2026-12-16T05:31:44.005Z"
+    }
+  },
+  {
     "id": "bytedance/seedance-2.0/fast/image-to-video",
     "name": "Seedance 2.0 Fast Image to Video",
     "url": "https://fal.run/bytedance/seedance-2.0/fast/image-to-video",
@@ -1691,23 +1786,6 @@
       ],
       "date": "2026-06-23T20:04:48.224Z",
       "updatedAt": "2026-11-23T03:23:15.906Z"
-    }
-  },
-  {
-    "id": "bytedance/seedance-2.0/mini/text-to-video",
-    "name": "Seedance 2.0 Mini Text to Video",
-    "url": "https://fal.run/bytedance/seedance-2.0/mini/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Seedance 2.0 Mini is a faster version of Seedance 2.0 that brings great performance and high generation speed at a lower cost.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-23T18:05:01.397Z",
-      "updatedAt": "2026-11-23T03:23:15.564Z"
     }
   },
   {
@@ -2029,23 +2107,6 @@
     }
   },
   {
-    "id": "bytedance/seedream/v5/flash/text-to-image",
-    "name": "Seedream",
-    "url": "https://fal.run/bytedance/seedream/v5/flash/text-to-image",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Seedream 5.0 Flash is a fast image generation and editing model, built for workflows where speed and budget matter.",
-      "status": "active",
-      "tags": [
-        "realism",
-        "typography",
-        "stylized"
-      ],
-      "date": "2026-09-23T09:49:42.125Z",
-      "updatedAt": "2026-09-30T01:19:34.727Z"
-    }
-  },
-  {
     "id": "bytedance/seedream/v5/lite/edit",
     "name": "Seedream",
     "url": "https://fal.run/bytedance/seedream/v5/lite/edit",
@@ -2198,24 +2259,6 @@
     }
   },
   {
-    "id": "cassetteai/sound-effects-generator",
-    "name": "Sound Effects Generator",
-    "url": "https://fal.run/cassetteai/sound-effects-generator",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "Create stunningly realistic sound effects in seconds - CassetteAI's Sound Effects Model generates high-quality SFX up to 30 seconds long in just 1 second of processing time",
-      "status": "active",
-      "tags": [
-        "sound",
-        "sfx",
-        "sound-effects",
-        "cassetteai"
-      ],
-      "date": "2025-04-03T22:14:05.362Z",
-      "updatedAt": "2026-04-26T21:42:30.607Z"
-    }
-  },
-  {
     "id": "clarityai/crystal-upscaler",
     "name": "Crystal Upscaler",
     "url": "https://fal.run/clarityai/crystal-upscaler",
@@ -2244,6 +2287,24 @@
       ],
       "date": "2025-12-17T18:13:38.786Z",
       "updatedAt": "2026-12-01T10:59:55.679Z"
+    }
+  },
+  {
+    "id": "descript/lipsync/v2.5",
+    "name": "Descript Lip Sync v2.5",
+    "url": "https://fal.run/descript/lipsync/v2.5",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+      "status": "active",
+      "tags": [
+        "video",
+        "lip sync",
+        "dubbing",
+        "video editing"
+      ],
+      "date": "2026-12-08T21:59:21.391Z",
+      "updatedAt": "2026-12-16T18:20:57.561Z"
     }
   },
   {
@@ -2800,6 +2861,22 @@
     }
   },
   {
+    "id": "fal-ai/chatterbox/text-to-speech/multilingual",
+    "name": "Chatterbox",
+    "url": "https://fal.run/fal-ai/chatterbox/text-to-speech/multilingual",
+    "meta": {
+      "category": "text-to-speech",
+      "description": "Whether you're working on memes, videos, games, or AI agents, Chatterbox brings your content to life. Use the first tts from resemble ai.",
+      "status": "active",
+      "tags": [
+        "text-to-speech",
+        "multilingual"
+      ],
+      "date": "2025-09-04T18:18:45.389Z",
+      "updatedAt": "2026-06-24T11:34:12.614Z"
+    }
+  },
+  {
     "id": "fal-ai/clarity-upscaler",
     "name": "Clarity Upscaler",
     "url": "https://fal.run/fal-ai/clarity-upscaler",
@@ -2957,21 +3034,6 @@
       ],
       "date": "2025-06-15T05:20:30.597Z",
       "updatedAt": "2026-10-20T22:19:12.774Z"
-    }
-  },
-  {
-    "id": "fal-ai/elevenlabs/audio-isolation",
-    "name": "ElevenLabs Audio Isolation",
-    "url": "https://fal.run/fal-ai/elevenlabs/audio-isolation",
-    "meta": {
-      "category": "audio-to-audio",
-      "description": "Isolate audio tracks using ElevenLabs advanced audio isolation technology.",
-      "status": "active",
-      "tags": [
-        "audio"
-      ],
-      "date": "2025-02-27T00:00:00.000Z",
-      "updatedAt": "2026-12-11T21:40:55.920Z"
     }
   },
   {
@@ -4176,6 +4238,23 @@
     }
   },
   {
+    "id": "fal-ai/flux-general",
+    "name": "FLUX.1 [dev] with Controlnets and Loras",
+    "url": "https://fal.run/fal-ai/flux-general",
+    "meta": {
+      "category": "text-to-image",
+      "description": "A versatile endpoint for the FLUX.1 [dev] model that supports multiple AI extensions including LoRA, ControlNet conditioning, and IP-Adapter integration, enabling comprehensive control over image generation through various guidance methods.",
+      "status": "active",
+      "tags": [
+        "lora",
+        "controlnet",
+        "ip-adapter"
+      ],
+      "date": "2024-08-21T00:00:00.000Z",
+      "updatedAt": "2026-06-24T10:42:17.837Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-general/image-to-image",
     "name": "FLUX.1 [dev] with Controlnets and Loras",
     "url": "https://fal.run/fal-ai/flux-general/image-to-image",
@@ -4635,6 +4714,21 @@
       "tags": [],
       "date": "2024-11-25T00:00:00.000Z",
       "updatedAt": "2026-06-24T23:02:10.109Z"
+    }
+  },
+  {
+    "id": "fal-ai/gemini-25-flash-image",
+    "name": "Gemini 2.5 Flash Image",
+    "url": "https://fal.run/fal-ai/gemini-25-flash-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Google's famous original image generation and editing model, a.k.a Nano Banana",
+      "status": "active",
+      "tags": [
+        "text-to-image"
+      ],
+      "date": "2025-08-26T01:20:51.897Z",
+      "updatedAt": "2026-10-20T21:49:57.160Z"
     }
   },
   {
@@ -6177,37 +6271,6 @@
       "tags": [
         "reference-to-video",
         ""
-      ],
-      "date": "2026-02-04T15:48:44.935Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/o3/pro/reference-to-video",
-    "name": "Kling O3 Reference to Video [Pro]",
-    "url": "https://fal.run/fal-ai/kling-video/o3/pro/reference-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
-      "status": "active",
-      "tags": [
-        "reference-to-video",
-        ""
-      ],
-      "date": "2026-02-04T15:48:44.935Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/o3/pro/text-to-video",
-    "name": "Kling O3 Text to Video [Pro]",
-    "url": "https://fal.run/fal-ai/kling-video/o3/pro/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate realistic videos using Kling O3 from Kling Team!",
-      "status": "active",
-      "tags": [
-        "text-to-video"
       ],
       "date": "2026-02-04T15:48:44.935Z",
       "updatedAt": "2026-04-26T22:25:17.147Z"
@@ -8963,6 +9026,22 @@
     }
   },
   {
+    "id": "fal-ai/qwen-image-layered",
+    "name": "Qwen Image Layered",
+    "url": "https://fal.run/fal-ai/qwen-image-layered",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Qwen-Image-Layered is a model capable of decomposing an image into multiple RGBA layers.",
+      "status": "active",
+      "tags": [
+        "qwen",
+        "layer"
+      ],
+      "date": "2025-12-19T15:38:51.622Z",
+      "updatedAt": "2026-10-20T22:21:06.428Z"
+    }
+  },
+  {
     "id": "fal-ai/qwen-image/image-to-image",
     "name": "Qwen Image",
     "url": "https://fal.run/fal-ai/qwen-image/image-to-image",
@@ -8975,22 +9054,6 @@
       ],
       "date": "2025-08-25T12:14:09.649Z",
       "updatedAt": "2026-10-20T22:21:11.052Z"
-    }
-  },
-  {
-    "id": "fal-ai/recast-pro",
-    "name": "Recast Pro",
-    "url": "https://fal.run/fal-ai/recast-pro",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Replace one or two people in a video with the people in your reference photos. Motion, camera, cuts and the original sound stay the same. Source video 5 to 45 seconds, output at 480p, 720p or 1080p.",
-      "status": "active",
-      "tags": [
-        "recast",
-        "motiontransfer"
-      ],
-      "date": "2026-12-07T17:41:41.798Z",
-      "updatedAt": "2026-12-11T03:23:33.598Z"
     }
   },
   {
@@ -9253,6 +9316,22 @@
       ],
       "date": "2026-02-16T21:45:43.314Z",
       "updatedAt": "2026-03-03T16:30:24.171Z"
+    }
+  },
+  {
+    "id": "fal-ai/recraft/vectorize",
+    "name": "Recraft",
+    "url": "https://fal.run/fal-ai/recraft/vectorize",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Converts a given raster image to SVG format using Recraft model.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform"
+      ],
+      "date": "2025-06-12T15:27:32.275Z",
+      "updatedAt": "2026-04-21T17:54:03.564Z"
     }
   },
   {
@@ -10447,23 +10526,6 @@
     }
   },
   {
-    "id": "fal-ai/vidu/q4/reference-to-video",
-    "name": "Vidu Q4 Reference to Video",
-    "url": "https://fal.run/fal-ai/vidu/q4/reference-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Vidu Q4 generates videos from up to 12 reference images and 3 voice clips, keeping characters, objects, and voices consistent across up to 16 seconds at up to 4K.",
-      "status": "active",
-      "tags": [
-        "reference-to-video",
-        "multi-shot",
-        "4k"
-      ],
-      "date": "2026-10-05T17:06:55.931Z",
-      "updatedAt": "2026-12-11T18:30:49.155Z"
-    }
-  },
-  {
     "id": "fal-ai/void-video-inpainting",
     "name": "Void Video Inpainting",
     "url": "https://fal.run/fal-ai/void-video-inpainting",
@@ -10529,23 +10591,6 @@
       "tags": [],
       "date": "2025-09-24T02:07:33.047Z",
       "updatedAt": "2026-04-27T18:04:43.973Z"
-    }
-  },
-  {
-    "id": "fal-ai/wan/v2.7/edit",
-    "name": "Wan",
-    "url": "https://fal.run/fal-ai/wan/v2.7/edit",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Transform and edit existing images with text-guided instructions using the WAN 2.7 model for creative image manipulation.",
-      "status": "active",
-      "tags": [
-        "wan",
-        "image-to-image",
-        "image-editing"
-      ],
-      "date": "2026-04-01T12:21:58.544Z",
-      "updatedAt": "2026-04-26T22:58:39.010Z"
     }
   },
   {
@@ -11013,24 +11058,6 @@
     }
   },
   {
-    "id": "google/gemini-3.8-flash-lite-tts",
-    "name": "Gemini 3.8 Flash Lite TTS",
-    "url": "https://fal.run/google/gemini-3.8-flash-lite-tts",
-    "meta": {
-      "category": "text-to-speech",
-      "description": "Generate expressive speech with Gemini 3.8 Flash Lite TTS. Choose from 30 voices, guide delivery with style instructions, and create single-speaker narration or two-speaker dialogue.",
-      "status": "active",
-      "tags": [
-        "text-to-speech",
-        "audio",
-        "dialogue",
-        "voiceover"
-      ],
-      "date": "2026-09-25T12:38:20.402Z",
-      "updatedAt": "2026-11-10T03:23:41.650Z"
-    }
-  },
-  {
     "id": "google/gemini-3.8-flash-tts",
     "name": "Gemini 3.8 Flash TTS",
     "url": "https://fal.run/google/gemini-3.8-flash-tts",
@@ -11358,6 +11385,24 @@
     }
   },
   {
+    "id": "google/nano-banana-3/dense-perception",
+    "name": "Nano Banana 3 Dense Perception",
+    "url": "https://fal.run/google/nano-banana-3/dense-perception",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Nano Banana 3 by Google turns images into pixel-aligned PNG maps for instance segmentation, metric depth estimation, and surface normals, guided by text instructions.",
+      "status": "active",
+      "tags": [
+        "depth estimation",
+        "surface normals",
+        "instance segmentation",
+        "dense perception"
+      ],
+      "date": "2026-12-08T17:54:22.217Z",
+      "updatedAt": "2026-12-10T22:45:43.807Z"
+    }
+  },
+  {
     "id": "google/nano-banana-3/edit",
     "name": "Nano Banana 3 Edit",
     "url": "https://fal.run/google/nano-banana-3/edit",
@@ -11395,6 +11440,44 @@
     }
   },
   {
+    "id": "google/nano-banana-3/segment",
+    "name": "Nano Banana 3 Segment",
+    "url": "https://fal.run/google/nano-banana-3/segment",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Nano Banana 3 by Google extracts objects from images as transparent PNG cutouts, using text descriptions or visual markup to select subjects and control their placement.",
+      "status": "active",
+      "tags": [
+        "segmentation",
+        "object extraction",
+        "transparent background",
+        "image cutouts"
+      ],
+      "date": "2026-12-08T17:53:36.420Z",
+      "updatedAt": "2026-12-10T22:45:24.267Z"
+    }
+  },
+  {
+    "id": "google/nano-banana-3/svg-layering",
+    "name": "Nano Banana 3 SVG Layering",
+    "url": "https://fal.run/google/nano-banana-3/svg-layering",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Nano Banana 3 SVG Layering by Google generates layered SVG graphics with editable text and independently editable visual elements.",
+      "status": "active",
+      "tags": [
+        "svg",
+        "vector-graphics",
+        "graphic-design",
+        "image-generation",
+        "editable-layers",
+        "typography"
+      ],
+      "date": "2026-12-08T17:49:43.529Z",
+      "updatedAt": "2026-12-10T03:23:39.593Z"
+    }
+  },
+  {
     "id": "google/nano-banana-3/upsample",
     "name": "Nano Banana 3 Upsample",
     "url": "https://fal.run/google/nano-banana-3/upsample",
@@ -11408,25 +11491,6 @@
       ],
       "date": "2026-12-08T18:47:30.044Z",
       "updatedAt": "2026-12-10T03:23:39.594Z"
-    }
-  },
-  {
-    "id": "google/nano-banana-3/video-to-image",
-    "name": "Nano Banana 3 Video to Image",
-    "url": "https://fal.run/google/nano-banana-3/video-to-image",
-    "meta": {
-      "category": "video-to-image",
-      "description": "Nano Banana 3 Video to Image by Google generates images from video inputs and text instructions, leveraging temporal context and visual understanding, with support for direct video and YouTube URLs.",
-      "status": "active",
-      "tags": [
-        "video-to-image",
-        "image-generation",
-        "video-understanding",
-        "video-reference",
-        "multimodal"
-      ],
-      "date": "2026-12-08T17:52:55.211Z",
-      "updatedAt": "2026-12-10T22:58:07.161Z"
     }
   },
   {
@@ -11758,25 +11822,6 @@
       ],
       "date": "2026-08-19T15:20:08.039Z",
       "updatedAt": "2026-12-09T03:23:40.443Z"
-    }
-  },
-  {
-    "id": "hunyuan-3d/v3.6/image-to-3d",
-    "name": "Hy 3D v3.6 Image to 3D",
-    "url": "https://fal.run/hunyuan-3d/v3.6/image-to-3d",
-    "meta": {
-      "category": "image-to-3d",
-      "description": "Hy 3D v3.6 generates 3D models from reference images, supporting geometry-only output or textured meshes with optional PBR materials.",
-      "status": "active",
-      "tags": [
-        "hunyuan-3d",
-        "image-to-3d",
-        "3d-generation",
-        "geometry",
-        "textures"
-      ],
-      "date": "2026-11-25T19:31:50.132Z",
-      "updatedAt": "2026-12-11T21:44:06.806Z"
     }
   },
   {
@@ -12444,25 +12489,6 @@
     }
   },
   {
-    "id": "krea/v2/medium/text-to-image",
-    "name": "Krea 2 Medium",
-    "url": "https://fal.run/krea/v2/medium/text-to-image",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Generate high-quality images from text with Krea 2 Medium, supporting aspect ratio, creativity controls, seeds, and optional style references.",
-      "status": "active",
-      "tags": [
-        "text-to-image",
-        "image-generation",
-        "style-reference",
-        "krea",
-        "krea-2"
-      ],
-      "date": "2026-05-27T08:10:52.341Z",
-      "updatedAt": "2026-11-24T03:23:39.170Z"
-    }
-  },
-  {
     "id": "krea/v2/medium/turbo/text-to-image",
     "name": "Krea 2 Medium Text to Image Turbo",
     "url": "https://fal.run/krea/v2/medium/turbo/text-to-image",
@@ -13053,6 +13079,24 @@
     }
   },
   {
+    "id": "meshy/v7.1/image-to-3d",
+    "name": "Meshy 7.1 Image to 3D",
+    "url": "https://fal.run/meshy/v7.1/image-to-3d",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Meshy 7.1 is the latest standard model from Meshy. It generates 3D models from a single image, with optional textures and PBR maps.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "textures",
+        "pbr"
+      ],
+      "date": "2026-09-19T21:10:35.224Z",
+      "updatedAt": "2026-11-23T20:26:04.845Z"
+    }
+  },
+  {
     "id": "meshy/v7.1/multi-image-to-3d",
     "name": "Meshy 7.1 Multi Image to 3D",
     "url": "https://fal.run/meshy/v7.1/multi-image-to-3d",
@@ -13161,6 +13205,45 @@
     }
   },
   {
+    "id": "meta/muse-image-2",
+    "name": "Muse Image 2",
+    "url": "https://fal.run/meta/muse-image-2",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Muse Image 2 generates photographs, illustrations, posters, diagrams, and graphics with text from written prompts, with customizable output dimensions, aspect ratios, and up to ten images per request.",
+      "status": "active",
+      "tags": [
+        "image",
+        "text-to-image",
+        "typography",
+        "meta",
+        "muse"
+      ],
+      "date": "2026-12-15T22:22:17.789Z",
+      "updatedAt": "2026-12-16T22:06:50.126Z"
+    }
+  },
+  {
+    "id": "meta/muse-image-2/edit",
+    "name": "Muse Image 2 Edit ",
+    "url": "https://fal.run/meta/muse-image-2/edit",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Muse Image 2 edits images through text instructions and combines elements from up to ten reference images, supporting changes to subjects, settings, lighting, and composition.",
+      "status": "active",
+      "tags": [
+        "image",
+        "image-to-image",
+        "image-editing",
+        "multi-image",
+        "meta",
+        "muse"
+      ],
+      "date": "2026-12-15T22:27:16.807Z",
+      "updatedAt": "2026-12-16T22:07:15.227Z"
+    }
+  },
+  {
     "id": "meta/muse-image/edit",
     "name": "Meta Muse Image Edit",
     "url": "https://fal.run/meta/muse-image/edit",
@@ -13215,6 +13298,24 @@
     }
   },
   {
+    "id": "meta/muse-video-2/image-to-video",
+    "name": "Muse Video 2 Image to Video",
+    "url": "https://fal.run/meta/muse-video-2/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Muse Video 2 animates an input image using text instructions for motion, camera movement, and dialogue, generating 4–30-second videos with audio at 720p.",
+      "status": "active",
+      "tags": [
+        "video",
+        "image-to-video",
+        "meta",
+        "muse"
+      ],
+      "date": "2026-12-15T22:34:24.880Z",
+      "updatedAt": "2026-12-16T22:31:30.072Z"
+    }
+  },
+  {
     "id": "meta/muse-video-2/reference-to-video",
     "name": "Muse Video 2 Reference to Video",
     "url": "https://fal.run/meta/muse-video-2/reference-to-video",
@@ -13230,6 +13331,24 @@
       ],
       "date": "2026-12-15T22:37:48.203Z",
       "updatedAt": "2026-12-17T03:22:29.938Z"
+    }
+  },
+  {
+    "id": "meta/muse-video-2/text-to-video",
+    "name": "Muse Video 2 Text to Video",
+    "url": "https://fal.run/meta/muse-video-2/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Muse Video 2 generates videos with audio from text descriptions of scenes, actions, camera movements, and dialogue, with configurable durations from 4 to 30 seconds.",
+      "status": "active",
+      "tags": [
+        "video",
+        "text-to-video",
+        "meta",
+        "muse"
+      ],
+      "date": "2026-12-15T22:32:29.604Z",
+      "updatedAt": "2026-12-16T22:30:23.881Z"
     }
   },
   {
@@ -14016,23 +14135,6 @@
     }
   },
   {
-    "id": "mureka/v9.5/generate/instrumental",
-    "name": "Mureka 9.5 Instrumental Generation",
-    "url": "https://fal.run/mureka/v9.5/generate/instrumental",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "Generates instrumental music from a text description or uploaded instrumental reference, with support for multiple variations.",
-      "status": "active",
-      "tags": [
-        "music",
-        "instrumental",
-        "music generation"
-      ],
-      "date": "2026-09-14T10:29:28.303Z",
-      "updatedAt": "2026-12-12T03:23:43.451Z"
-    }
-  },
-  {
     "id": "mureka/v9.5/generate/song",
     "name": "Mureka 9.5 Song Generation",
     "url": "https://fal.run/mureka/v9.5/generate/song",
@@ -14408,21 +14510,6 @@
     }
   },
   {
-    "id": "openrouter/router/decisions",
-    "name": "Router",
-    "url": "https://fal.run/openrouter/router/decisions",
-    "meta": {
-      "category": "text-to-text",
-      "description": "Run any decision model with fal, powered by OpenRouter.",
-      "status": "active",
-      "tags": [
-        ""
-      ],
-      "date": "2026-09-21T22:13:11.671Z",
-      "updatedAt": "2026-11-10T03:23:46.810Z"
-    }
-  },
-  {
     "id": "openrouter/router/enterprise",
     "name": "OpenRouter [Enterprise]",
     "url": "https://fal.run/openrouter/router/enterprise",
@@ -14472,6 +14559,19 @@
       "tags": [],
       "date": "2025-11-13T01:10:03.312Z",
       "updatedAt": "2026-05-06T21:21:33.117Z"
+    }
+  },
+  {
+    "id": "openrouter/router/video",
+    "name": "OpenRouter [Video]",
+    "url": "https://fal.run/openrouter/router/video",
+    "meta": {
+      "category": "video-to-text",
+      "description": "Run any video-capable LLM with fal. Analyze, summarize, and understand video files using Gemini (Google) models. Supports mp4, mpeg, mov, webm, and YouTube links. Powered by OpenRouter.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-01-13T23:31:16.485Z",
+      "updatedAt": "2026-11-21T03:23:42.566Z"
     }
   },
   {
@@ -14632,21 +14732,6 @@
     }
   },
   {
-    "id": "pixverse/v7/image-to-video",
-    "name": "PixVerse V7 Image to Video",
-    "url": "https://fal.run/pixverse/v7/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "PixVerse V7 animates a single image with optional text guidance for motion, generating 3–60-second videos at resolutions up to 2K with optional audio generation.",
-      "status": "active",
-      "tags": [
-        "image-to-video"
-      ],
-      "date": "2026-12-14T15:50:59.744Z",
-      "updatedAt": "2026-12-15T11:49:09.341Z"
-    }
-  },
-  {
     "id": "pixverse/v7/reference-to-video",
     "name": "PixVerse V7 Reference to Video",
     "url": "https://fal.run/pixverse/v7/reference-to-video",
@@ -14659,21 +14744,6 @@
       ],
       "date": "2026-12-14T15:53:03.167Z",
       "updatedAt": "2026-12-15T11:49:04.126Z"
-    }
-  },
-  {
-    "id": "pixverse/v7/text-to-video",
-    "name": "PixVerse V7 Text to Video",
-    "url": "https://fal.run/pixverse/v7/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "PixVerse V7 generates videos from text prompts describing scenes, subject actions, and camera movements, with durations of 3–60 seconds, resolutions up to 2K, and optional audio generation.",
-      "status": "active",
-      "tags": [
-        "text-to-video"
-      ],
-      "date": "2026-12-14T15:48:25.306Z",
-      "updatedAt": "2026-12-15T11:50:25.843Z"
     }
   },
   {
@@ -14891,22 +14961,6 @@
     }
   },
   {
-    "id": "sand-ai/magi-2/image-to-video",
-    "name": "Magi 2 Image to Video",
-    "url": "https://fal.run/sand-ai/magi-2/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Animates a starting image into 1080p video with an optional ending frame, motion prompt, and synchronized audio. Supports durations of 4–30 seconds and six aspect ratios.",
-      "status": "active",
-      "tags": [
-        "magi-2",
-        "sand-ai"
-      ],
-      "date": "2026-11-30T23:31:01.008Z",
-      "updatedAt": "2026-12-10T23:02:19.890Z"
-    }
-  },
-  {
     "id": "sand-ai/magi-2/reference-to-video",
     "name": "Magi 2 Reference to Video",
     "url": "https://fal.run/sand-ai/magi-2/reference-to-video",
@@ -14956,23 +15010,6 @@
       ],
       "date": "2025-05-09T03:29:12.011Z",
       "updatedAt": "2026-05-13T20:11:29.479Z"
-    }
-  },
-  {
-    "id": "sonilo/v1.1/text-to-music",
-    "name": "Sonilo V1.1 Text to Music",
-    "url": "https://fal.run/sonilo/v1.1/text-to-music",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "Generates licensed, commercial-use-safe music from a single text prompt, with full control over style, mood, instrumentation, and exact duration.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-03T11:27:07.889Z",
-      "updatedAt": "2026-11-19T00:44:18.704Z"
     }
   },
   {
@@ -16126,23 +16163,6 @@
       ],
       "date": "2026-10-01T20:22:24.341Z",
       "updatedAt": "2026-11-23T03:23:45.865Z"
-    }
-  },
-  {
-    "id": "xai/grok-imagine-video/v1.5/reference-to-video",
-    "name": "Grok Imagine Video 1.5 Reference to Video",
-    "url": "https://fal.run/xai/grok-imagine-video/v1.5/reference-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate videos from images and audio references using xAI's Grok Imagine 1.5 Video model.\n",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-07-29T22:42:07.062Z",
-      "updatedAt": "2026-11-23T03:23:45.920Z"
     }
   },
   {
