@@ -371324,6 +371324,96 @@
     ]
   },
   {
+    "key": "mistralmistral5flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "mistralai/mistral-5-flash",
+        "name": "Mistral: Mistral 5 Flash",
+        "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+        "detectedAt": "2026-12-17T16:10:46.883Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000105",
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000125"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "mistralmistral5nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "mistralai/mistral-5-nano",
+        "name": "Mistral: Mistral 5 Nano",
+        "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+        "detectedAt": "2026-12-17T16:10:46.883Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000000525",
+            "completion": "0.00000015",
+            "input_cache_read": "0.00000000625"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,

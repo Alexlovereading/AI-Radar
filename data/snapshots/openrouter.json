@@ -1022,8 +1022,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000085697",
-        "completion": "0.0000015228",
+        "prompt": "0.00000084514",
+        "completion": "0.0000015381",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1181,90 +1181,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
     "meta": {
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "overrides": [
-          {
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ],
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 0,
-            "utc_end": 100,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 100,
-            "utc_end": 400,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 400,
-            "utc_end": 600,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 600,
-            "utc_end": 1000,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 1000,
-            "utc_end": 0,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          }
-        ]
+        "prompt": "0.000000034",
+        "completion": "0.00000046",
+        "input_cache_read": "0.000000009"
       },
       "context_length": 1048576
     }
@@ -2830,6 +2749,32 @@
     }
   },
   {
+    "id": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000105",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000125"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000000525",
+        "completion": "0.00000015",
+        "input_cache_read": "0.00000000625"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "mistralai/mistral-large-2512",
     "name": "Mistral: Mistral Large 3 2512",
     "url": "https://openrouter.ai/mistralai/mistral-large-2512",
@@ -3093,18 +3038,6 @@
         "completion": "0.0000012"
       },
       "context_length": 262144
-    }
-  },
-  {
-    "id": "morph/morph-v3-fast:batch",
-    "name": "Morph: Morph V3 Fast (batch)",
-    "url": "https://openrouter.ai/morph/morph-v3-fast:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.0000006"
-      },
-      "context_length": 81920
     }
   },
   {
@@ -7059,90 +6992,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "overrides": [
-          {
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ],
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 0,
-            "utc_end": 100,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 100,
-            "utc_end": 400,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 400,
-            "utc_end": 600,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 600,
-            "utc_end": 1000,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 1000,
-            "utc_end": 0,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          }
-        ]
+        "prompt": "0.000000034",
+        "completion": "0.00000046",
+        "input_cache_read": "0.000000009"
       },
       "context_length": 1048576
     }
