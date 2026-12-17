@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:25:52.277Z",
+  "generatedAt": "2026-12-17T18:44:47.767Z",
   "shanghaiDate": "2026-12-18",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "note": ""
     },
     {
@@ -85,11 +85,89 @@
       ],
       "meta": {
         "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-        "stars": 2107,
+        "stars": 2112,
         "starsToday": 388,
         "language": "C#"
       },
-      "detectedAt": "2026-12-17T18:25:49.419Z"
+      "detectedAt": "2026-12-17T18:44:45.157Z"
+    },
+    {
+      "slug": "hackernews-50939643",
+      "name": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 72,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 12,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50939643",
+        "points": 75,
+        "comments": 8,
+        "num_comments": 8,
+        "created_at": "2026-12-17T17:56:25Z"
+      },
+      "detectedAt": "2026-12-17T18:44:45.897Z"
+    },
+    {
+      "slug": "hackernews-50940325",
+      "name": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 72,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 12,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+        "points": 20,
+        "comments": 85,
+        "num_comments": 85,
+        "created_at": "2026-12-17T18:33:57Z"
+      },
+      "detectedAt": "2026-12-17T18:44:45.896Z"
     },
     {
       "slug": "github-trending-google-gemini-gemini-skills",
@@ -123,11 +201,11 @@
       ],
       "meta": {
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "stars": 5833,
+        "stars": 5839,
         "starsToday": 242,
         "language": "Python"
       },
-      "detectedAt": "2026-12-17T18:25:49.417Z"
+      "detectedAt": "2026-12-17T18:44:45.154Z"
     },
     {
       "slug": "github-trending-obra-superpowers",
@@ -161,11 +239,11 @@
       ],
       "meta": {
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 339644,
+        "stars": 339652,
         "starsToday": 576,
         "language": "Shell"
       },
-      "detectedAt": "2026-12-17T18:25:49.420Z"
+      "detectedAt": "2026-12-17T18:44:45.157Z"
     },
     {
       "slug": "github-trending-openai-plugins",
@@ -199,11 +277,11 @@
       ],
       "meta": {
         "description": "OpenAI Plugins",
-        "stars": 11033,
+        "stars": 11043,
         "starsToday": 1238,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-17T18:25:49.389Z"
+      "detectedAt": "2026-12-17T18:44:45.117Z"
     },
     {
       "slug": "github-trending-shanraisshan-claude-code-best-practice",
@@ -237,50 +315,11 @@
       ],
       "meta": {
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 72254,
+        "stars": 72268,
         "starsToday": 1270,
         "language": "HTML"
       },
-      "detectedAt": "2026-12-17T18:25:49.417Z"
-    },
-    {
-      "slug": "hackernews-50939643",
-      "name": "Mistral 5 Flash",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 65,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 5,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=50939643",
-        "points": 39,
-        "comments": 2,
-        "num_comments": 2,
-        "created_at": "2026-12-17T17:56:25Z"
-      },
-      "detectedAt": "2026-12-17T18:25:50.156Z"
+      "detectedAt": "2026-12-17T18:44:45.154Z"
     }
   ]
 }
