@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:44:34.547Z",
+  "generatedAt": "2026-12-17T17:09:03.325Z",
   "shanghaiDate": "2026-12-18",
   "sources": [
     {
@@ -54,6 +54,45 @@
   ],
   "items": [
     {
+      "slug": "hackernews-50937919",
+      "name": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 81,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 21,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50937919",
+        "points": 122,
+        "comments": 38,
+        "num_comments": 38,
+        "created_at": "2026-12-17T16:05:10Z"
+      },
+      "detectedAt": "2026-12-17T17:09:01.512Z"
+    },
+    {
       "slug": "github-trending-zaneris-passenger",
       "name": "Zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
@@ -85,50 +124,11 @@
       ],
       "meta": {
         "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-        "stars": 2090,
+        "stars": 2094,
         "starsToday": 388,
         "language": "C#"
       },
-      "detectedAt": "2026-12-17T16:44:31.806Z"
-    },
-    {
-      "slug": "hackernews-50937919",
-      "name": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 72,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 12,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=50937919",
-        "points": 69,
-        "comments": 21,
-        "num_comments": 21,
-        "created_at": "2026-12-17T16:05:10Z"
-      },
-      "detectedAt": "2026-12-17T16:44:32.541Z"
+      "detectedAt": "2026-12-17T17:09:00.802Z"
     },
     {
       "slug": "github-trending-google-gemini-gemini-skills",
@@ -162,11 +162,11 @@
       ],
       "meta": {
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "stars": 5794,
+        "stars": 5811,
         "starsToday": 242,
         "language": "Python"
       },
-      "detectedAt": "2026-12-17T16:44:31.805Z"
+      "detectedAt": "2026-12-17T17:09:00.800Z"
     },
     {
       "slug": "github-trending-obra-superpowers",
@@ -200,11 +200,11 @@
       ],
       "meta": {
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 339599,
+        "stars": 339612,
         "starsToday": 576,
         "language": "Shell"
       },
-      "detectedAt": "2026-12-17T16:44:31.807Z"
+      "detectedAt": "2026-12-17T17:09:00.803Z"
     },
     {
       "slug": "github-trending-openai-plugins",
@@ -238,11 +238,11 @@
       ],
       "meta": {
         "description": "OpenAI Plugins",
-        "stars": 10955,
+        "stars": 10977,
         "starsToday": 1238,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-17T16:44:31.778Z"
+      "detectedAt": "2026-12-17T17:09:00.774Z"
     },
     {
       "slug": "github-trending-shanraisshan-claude-code-best-practice",
@@ -276,11 +276,11 @@
       ],
       "meta": {
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 72185,
+        "stars": 72204,
         "starsToday": 1270,
         "language": "HTML"
       },
-      "detectedAt": "2026-12-17T16:44:31.804Z"
+      "detectedAt": "2026-12-17T17:09:00.800Z"
     }
   ]
 }
