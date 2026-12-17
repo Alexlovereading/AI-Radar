@@ -721055,6 +721055,101 @@
     ]
   },
   {
+    "key": "ltx25layouttorender",
+    "name": "LTX 2.5 Layout to Render",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "lightricks/ltx-2.5/layout-to-render",
+        "name": "LTX 2.5 Layout to Render",
+        "url": "https://fal.run/lightricks/ltx-2.5/layout-to-render",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Renders a 3D layout video in the style of a reference image, preserving camera motion and framing. A text prompt and up to three optional keyframes guide the render.",
+          "status": "active",
+          "tags": [
+            "3d-layout",
+            "rendering",
+            "video-to-video",
+            "vfx",
+            "keyframes"
+          ],
+          "date": "2026-12-15T17:47:04.961Z",
+          "updatedAt": "2026-12-15T18:09:08.744Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "ltx25sdrtohdrv2",
+    "name": "LTX 2.5 SDR to HDR v2",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "lightricks/ltx-2.5/hdr",
+        "name": "LTX 2.5 SDR to HDR v2",
+        "url": "https://fal.run/lightricks/ltx-2.5/hdr",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Converts SDR video into a silent BT.2020 HLG master and a ZIP of 16-bit half-float OpenEXR frames. ProRes 422 HQ and 4444 inputs retain their profile in a MOV file.",
+          "status": "active",
+          "tags": [
+            "hdr",
+            "color-grading",
+            "openexr",
+            "acescg",
+            "vfx",
+            "prores"
+          ],
+          "date": "2026-11-10T18:18:01.710Z",
+          "updatedAt": "2026-12-15T17:47:25.320Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -724627,6 +724722,27 @@
           "date": "2026-08-26T11:22:54.272Z",
           "updatedAt": "2026-10-20T22:06:09.435Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "recraft/v4/style/pro/text-to-vector",
+        "name": "Recraft V4 Styles Pro Text to Vector",
+        "url": "https://fal.run/recraft/v4/style/pro/text-to-vector",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Generates vector images that hold a consistent style, from either a saved style ID or reference images attached directly.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform",
+            "editing"
+          ],
+          "date": "2026-08-26T11:22:54.272Z",
+          "updatedAt": "2026-10-20T22:06:09.435Z"
+        }
       }
     ]
   },
@@ -724887,6 +725003,27 @@
         "name": "Recraft V4 Styles Create Style",
         "url": "https://fal.run/recraft/v4/create-style",
         "detectedAt": "2026-12-09T11:29:16.533Z",
+        "meta": {
+          "category": "training",
+          "description": "Creates a reusable style from your reference images and returns a style ID you can pass to Recraft V4 Styles image and vector generation.",
+          "status": "active",
+          "tags": [
+            "transform",
+            "utility",
+            "stylized"
+          ],
+          "date": "2026-08-26T11:09:32.061Z",
+          "updatedAt": "2026-09-01T21:51:13.659Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "recraft/v4/create-style",
+        "name": "Recraft V4 Styles Create Style",
+        "url": "https://fal.run/recraft/v4/create-style",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
         "meta": {
           "category": "training",
           "description": "Creates a reusable style from your reference images and returns a style ID you can pass to Recraft V4 Styles image and vector generation.",
@@ -738687,6 +738824,26 @@
           "date": "2026-08-02T23:26:20.888Z",
           "updatedAt": "2026-09-01T21:35:15.577Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3/text-to-video/lora",
+        "name": "MiniMax H3 Text to Video LoRA",
+        "url": "https://fal.run/minimax/h3/text-to-video/lora",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate video with synchronized audio from a text prompt using MiniMax H3; load a trained LoRA at adjustable strength to lock in style, character, or motion.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-08-02T23:26:20.888Z",
+          "updatedAt": "2026-12-11T00:47:03.300Z"
+        }
       }
     ]
   },
@@ -746810,6 +746967,29 @@
           "date": "2026-11-24T22:55:57.727Z",
           "updatedAt": "2026-11-26T03:23:40.367Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "krea/v3/trainer",
+        "name": "Krea 3 Trainer",
+        "url": "https://fal.run/krea/v3/trainer",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "training",
+          "description": "Train a Krea 3 text-to-image LoRA on your own images.",
+          "status": "active",
+          "tags": [
+            "lora",
+            "training",
+            "text-to-image",
+            "krea",
+            "krea-3"
+          ],
+          "date": "2026-11-24T22:55:57.727Z",
+          "updatedAt": "2026-11-26T03:23:40.367Z"
+        }
       }
     ]
   },
@@ -749951,6 +750131,171 @@
           "tags": null,
           "updatedRelative": null,
           "updatedAt": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "musevideo2referencetovideo",
+    "name": "Muse Video 2 Reference to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meta/muse-video-2/reference-to-video",
+        "name": "Muse Video 2 Reference to Video",
+        "url": "https://fal.run/meta/muse-video-2/reference-to-video",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Muse Video 2 generates videos with audio, guided by text, reference images of characters, products, or locations, and optional voice or music references.",
+          "status": "active",
+          "tags": [
+            "video",
+            "reference-to-video",
+            "meta",
+            "muse"
+          ],
+          "date": "2026-12-15T22:37:48.203Z",
+          "updatedAt": "2026-12-17T03:22:29.938Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "musevideo2videotovideo",
+    "name": "Muse Video 2 Video to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meta/muse-video-2/video-to-video",
+        "name": "Muse Video 2 Video to Video",
+        "url": "https://fal.run/meta/muse-video-2/video-to-video",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Muse Video 2 transforms videos through text instructions for restyling, subject changes, visual or sound effects, camera movement, and motion, with optional image and audio references.",
+          "status": "active",
+          "tags": [
+            "video",
+            "video-to-video",
+            "video-editing",
+            "meta",
+            "muse"
+          ],
+          "date": "2026-12-15T22:43:31.955Z",
+          "updatedAt": "2026-12-16T22:32:04.779Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "h3maxdirector",
+    "name": "H3 Max Director",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3-max/director/start-session",
+        "name": "H3 Max Director",
+        "url": "https://fal.run/minimax/h3-max/director/start-session",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "worlds",
+          "description": "Start Session endpoint for H3 Max Director",
+          "status": "active",
+          "tags": [],
+          "date": "2026-12-16T16:57:30.052Z",
+          "updatedAt": "2026-12-16T19:58:54.317Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "musevideo2continuevideo",
+    "name": "Muse Video 2 Continue Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meta/muse-video-2/continue-video",
+        "name": "Muse Video 2 Continue Video",
+        "url": "https://fal.run/meta/muse-video-2/continue-video",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Muse Video 2 continues a video from its final frame using text instructions and optional image or audio references, returning a new 4–30-second clip with audio at 720p.",
+          "status": "active",
+          "tags": [
+            "video",
+            "video-to-video",
+            "video-extension",
+            "meta",
+            "muse"
+          ],
+          "date": "2026-12-15T22:42:11.614Z",
+          "updatedAt": "2026-12-16T22:31:53.367Z"
         }
       }
     ]
@@ -777614,6 +777959,26 @@
           "date": "2025-05-29T20:28:53.641Z",
           "updatedAt": "2026-04-21T17:49:04.581Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-editing/cartoonify",
+        "name": "Image Editing Cartoonify",
+        "url": "https://fal.run/fal-ai/image-editing/cartoonify",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Transform your photos into vibrant cool cartoons with bold outlines and rich colors.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-29T20:28:53.641Z",
+          "updatedAt": "2026-04-21T17:49:04.581Z"
+        }
       }
     ]
   },
@@ -779924,6 +780289,23 @@
           "tags": [],
           "date": "2025-10-30T14:41:43.380Z",
           "updatedAt": "2026-01-26T21:42:29.849Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/longcat-video/distilled/text-to-video/480p",
+        "name": "LongCat Video Distilled",
+        "url": "https://fal.run/fal-ai/longcat-video/distilled/text-to-video/480p",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate long videos from text using LongCat Video Distilled",
+          "status": "active",
+          "tags": [],
+          "date": "2025-10-28T23:29:22.398Z",
+          "updatedAt": "2026-01-26T21:42:31.218Z"
         }
       }
     ]
@@ -790608,6 +790990,23 @@
         "name": "Heygen Video Agent",
         "url": "https://fal.run/fal-ai/heygen/v3/video-agent",
         "detectedAt": "2026-12-03T11:47:06.935Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate videos with a single prompt. Describe what you want in plain text, and the agent handles avatar selection, scripting, scene composition - all in one. \n",
+          "status": "active",
+          "tags": [],
+          "date": "2026-04-16T14:17:14.120Z",
+          "updatedAt": "2026-04-26T23:11:58.879Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/heygen/v3/video-agent",
+        "name": "Heygen Video Agent",
+        "url": "https://fal.run/fal-ai/heygen/v3/video-agent",
+        "detectedAt": "2026-12-17T11:09:37.878Z",
         "meta": {
           "category": "text-to-video",
           "description": "Generate videos with a single prompt. Describe what you want in plain text, and the agent handles avatar selection, scripting, scene composition - all in one. \n",
