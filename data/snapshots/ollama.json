@@ -16,9 +16,25 @@
     }
   },
   {
-    "id": "d3",
-    "name": "d3",
-    "url": "https://ollama.com/library/d3",
+    "id": "clef-2",
+    "name": "clef-2",
+    "url": "https://ollama.com/library/clef-2",
+    "meta": {
+      "description": null,
+      "capabilities": [
+        "vision",
+        "decision"
+      ],
+      "pulls": null,
+      "tags": null,
+      "updatedRelative": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "id": "d3.1-nano",
+    "name": "d3.1-nano",
+    "url": "https://ollama.com/library/d3.1-nano",
     "meta": {
       "description": null,
       "capabilities": [
@@ -274,19 +290,6 @@
       "capabilities": [
         "decision"
       ],
-      "pulls": null,
-      "tags": null,
-      "updatedRelative": null,
-      "updatedAt": null
-    }
-  },
-  {
-    "id": "phonon",
-    "name": "phonon",
-    "url": "https://ollama.com/library/phonon",
-    "meta": {
-      "description": null,
-      "capabilities": [],
       "pulls": null,
       "tags": null,
       "updatedRelative": null,
