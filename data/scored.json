@@ -379396,6 +379396,44 @@
     ]
   },
   {
+    "key": "loyalailoyal6gb",
+    "name": "LoyalAI/loyal-6gb",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "LoyalAI/loyal-6gb",
+        "name": "LoyalAI/loyal-6gb",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "detectedAt": "2026-12-17T01:44:26.789Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 1856,
+          "likes": 282
+        }
+      }
+    ]
+  },
+  {
     "key": "manokaran1916llama323bfooddeliverygguf",
     "name": "manokaran1916/llama-3.2-3b-food-delivery-gguf",
     "score": 25,
