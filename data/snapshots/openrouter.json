@@ -5503,9 +5503,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000061",
-        "completion": "0.00000009",
-        "input_cache_read": "0.000000055"
+        "prompt": "0.000000043",
+        "completion": "0.000000063",
+        "input_cache_read": "0.000000038"
       },
       "context_length": 262144
     }
@@ -7185,24 +7185,6 @@
     "id": "~google/gemini-helium-latest",
     "name": "Google: Gemini Helium Latest",
     "url": "https://openrouter.ai/~google/gemini-helium-latest",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000015",
-        "completion": "0.0000075",
-        "image": "0.0000015",
-        "audio": "0.0000015",
-        "input_audio_cache": "0.000000075",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000075",
-        "input_cache_read": "0.000000075"
-      },
-      "context_length": 1048576
-    }
-  },
-  {
-    "id": "~google/gemini-hydrogen-latest",
-    "name": "Google: Gemini Hydrogen Latest",
-    "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
     "meta": {
       "pricing": {
         "prompt": "0.0000015",
