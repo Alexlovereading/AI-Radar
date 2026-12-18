@@ -2094,8 +2094,9 @@
     "url": "https://openrouter.ai/google/gemma-4-31b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004"
+        "prompt": "0.000000084",
+        "completion": "0.000000252",
+        "input_cache_read": "0.00000007"
       },
       "context_length": 262144
     }
@@ -5464,9 +5465,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000076",
+        "completion": "0.000000112",
+        "input_cache_read": "0.000000068"
       },
       "context_length": 262144
     }
