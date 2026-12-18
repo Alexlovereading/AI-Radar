@@ -725933,6 +725933,23 @@
           "date": "2025-12-23T19:47:59.068Z",
           "updatedAt": "2026-11-18T21:53:15.960Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/video/background-removal/green-screen-despill",
+        "name": "Video",
+        "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
+          "status": "active",
+          "tags": [],
+          "date": "2026-08-27T10:30:42.384Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
       }
     ]
   },
@@ -727226,6 +727243,26 @@
         "name": "Kling Video 4K Video to Video",
         "url": "https://fal.run/fal-ai/kling-video/o3/4k/video-to-video/reference",
         "detectedAt": "2026-12-04T12:16:17.012Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Kling's Native 4K is a video generation model that directly outputs professional-grade 4K video in one step, eliminating the need for post-production upscaling",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-08-31T18:18:32.678Z",
+          "updatedAt": "2026-09-01T21:51:13.659Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kling-video/o3/4k/video-to-video/reference",
+        "name": "Kling Video 4K Video to Video",
+        "url": "https://fal.run/fal-ai/kling-video/o3/4k/video-to-video/reference",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
         "meta": {
           "category": "video-to-video",
           "description": "Kling's Native 4K is a video generation model that directly outputs professional-grade 4K video in one step, eliminating the need for post-production upscaling",
@@ -740983,6 +741020,29 @@
           "date": "2026-10-28T07:04:54.004Z",
           "updatedAt": "2026-11-19T00:11:14.409Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "veed/dubbing",
+        "name": "VEED Dubbing Standard",
+        "url": "https://fal.run/veed/dubbing",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Dubs videos up to 10 minutes into 86 languages with cloned voices and lip-sync, preserving each speaker’s tone and emotion.",
+          "status": "active",
+          "tags": [
+            "dubbing",
+            "video translation",
+            "lip sync",
+            "voice cloning",
+            "multilingual"
+          ],
+          "date": "2026-10-28T07:04:54.004Z",
+          "updatedAt": "2026-11-19T00:11:14.409Z"
+        }
       }
     ]
   },
@@ -743805,6 +743865,30 @@
           ],
           "date": "2026-11-06T20:56:52.290Z",
           "updatedAt": "2026-11-06T21:26:24.713Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/t2/text-to-3d",
+        "name": "Meshy T2 Text to 3D",
+        "url": "https://fal.run/meshy/t2/text-to-3d",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Meshy T2 is Meshy's faster Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 15,000 triangles (default 4,000). Preview mode returns the untextured mesh, and full mode textures it with Meshy 7.1; it generates faster than Meshy T2.5, which suits low-poly assets.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "text-to-3d",
+            "smart-topology",
+            "low-poly",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-11-06T20:56:52.290Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
         }
       }
     ]
@@ -756888,6 +756972,23 @@
         "name": "LTX-2.3 22B",
         "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
         "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate video with audio from text using LTX-2.3",
+          "status": "active",
+          "tags": [],
+          "date": "2026-03-14T01:49:44.949Z",
+          "updatedAt": "2026-10-20T22:11:36.602Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-2.3-22b/text-to-video",
+        "name": "LTX-2.3 22B",
+        "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
         "meta": {
           "category": "text-to-video",
           "description": "Generate video with audio from text using LTX-2.3",
@@ -771869,6 +771970,28 @@
           "date": "2025-12-07T20:55:46.527Z",
           "updatedAt": "2026-04-26T22:46:56.987Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/z-image/turbo/controlnet/lora",
+        "name": "Z Image Turbo Controlnet Lora",
+        "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
+          "status": "active",
+          "tags": [
+            "turbo",
+            "z-image",
+            "fast",
+            "lora"
+          ],
+          "date": "2025-12-07T20:55:46.527Z",
+          "updatedAt": "2026-04-26T22:46:56.987Z"
+        }
       }
     ]
   },
@@ -782477,6 +782600,26 @@
           "date": "2025-12-17T16:53:08.608Z",
           "updatedAt": "2026-01-26T21:41:51.707Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/bria_video_eraser/erase/prompt",
+        "name": "Bria Video Eraser",
+        "url": "https://fal.run/bria/bria_video_eraser/erase/prompt",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "A high-fidelity capability for erasing unwanted objects, people, or visual elements from videos while maintaining aesthetic quality and temporal consistency",
+          "status": "active",
+          "tags": [
+            "bria",
+            "erase"
+          ],
+          "date": "2025-12-17T16:53:08.608Z",
+          "updatedAt": "2026-01-26T21:41:51.707Z"
+        }
       }
     ]
   },
@@ -785067,6 +785210,29 @@
           "date": "2024-04-16T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:45:29.319Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/fast-sdxl/inpainting",
+        "name": "Stable Diffusion XL",
+        "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Run SDXL at the speed of light",
+          "status": "active",
+          "tags": [
+            "diffusion",
+            "high-res",
+            "lora",
+            "ip-adapter",
+            "controlnet"
+          ],
+          "date": "2024-04-16T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:45:30.031Z"
+        }
       }
     ]
   },
@@ -786521,6 +786687,26 @@
         "name": "Makeup Changer",
         "url": "https://fal.run/fal-ai/image-apps-v2/makeup-application",
         "detectedAt": "2026-12-07T11:25:27.316Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Apply realistic makeup styles with adjustable intensity.",
+          "status": "active",
+          "tags": [
+            "makeup",
+            "transform"
+          ],
+          "date": "2025-09-18T00:58:57.450Z",
+          "updatedAt": "2026-06-24T11:48:38.243Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/makeup-application",
+        "name": "Makeup Changer",
+        "url": "https://fal.run/fal-ai/image-apps-v2/makeup-application",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
         "meta": {
           "category": "image-to-image",
           "description": "Apply realistic makeup styles with adjustable intensity.",
@@ -795733,6 +795919,49 @@
           ],
           "date": "2025-06-12T15:27:32.275Z",
           "updatedAt": "2026-04-21T17:54:03.564Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "pixversev55texttovideo",
+    "name": "PixVerse V5.5 Text To Video",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v5.5/text-to-video",
+        "name": "PixVerse V5.5 Text To Video",
+        "url": "https://fal.run/fal-ai/pixverse/v5.5/text-to-video",
+        "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate high quality video clips from text and image prompts using PixVerse v5.5",
+          "status": "active",
+          "tags": [
+            "text-to-video"
+          ],
+          "date": "2025-12-01T16:59:49.183Z",
+          "updatedAt": "2026-12-09T22:31:16.307Z"
         }
       }
     ]
