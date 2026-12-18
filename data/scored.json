@@ -371532,6 +371532,51 @@
     ]
   },
   {
+    "key": "deepseekdeepseekv41flash1214tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+        "detectedAt": "2026-12-18T01:11:40.864Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000006",
+            "completion": "0.00000145",
+            "input_cache_read": "0.00000001"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,

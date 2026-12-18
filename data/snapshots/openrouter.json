@@ -1022,8 +1022,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000084347",
-        "completion": "0.0000015381",
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1035,9 +1035,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -1197,6 +1197,19 @@
         "prompt": "0.00000005",
         "completion": "0.00000015",
         "input_cache_read": "0"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576
     }
@@ -2593,9 +2606,9 @@
     "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -5451,9 +5464,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000076",
+        "completion": "0.000000112",
+        "input_cache_read": "0.000000068"
       },
       "context_length": 262144
     }
@@ -5688,9 +5701,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.8-27b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000003",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1024000
     }
@@ -6977,9 +6990,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
     "meta": {
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576
     }
@@ -6990,9 +7003,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
