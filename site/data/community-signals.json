@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:25:16.792Z",
+  "generatedAt": "2026-12-18T16:45:02.776Z",
   "shanghaiDate": "2026-12-19",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,50 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 3603,
+        "stars": 3623,
         "starsToday": 768,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-18T16:25:13.923Z"
+      "detectedAt": "2026-12-18T16:44:59.742Z"
+    },
+    {
+      "slug": "hackernews-50953587",
+      "name": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 9,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=50953587",
+        "points": 53,
+        "comments": 22,
+        "num_comments": 22,
+        "created_at": "2026-12-18T16:33:12Z"
+      },
+      "detectedAt": "2026-12-18T16:45:00.625Z"
     },
     {
       "slug": "github-trending-google-gemini-gemini-skills",
@@ -123,11 +162,11 @@
       ],
       "meta": {
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "stars": 6439,
+        "stars": 6447,
         "starsToday": 711,
         "language": "Python"
       },
-      "detectedAt": "2026-12-18T16:25:13.957Z"
+      "detectedAt": "2026-12-18T16:44:59.776Z"
     },
     {
       "slug": "github-trending-obra-superpowers",
@@ -161,11 +200,11 @@
       ],
       "meta": {
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 340252,
+        "stars": 340260,
         "starsToday": 715,
         "language": "Shell"
       },
-      "detectedAt": "2026-12-18T16:25:13.958Z"
+      "detectedAt": "2026-12-18T16:44:59.777Z"
     },
     {
       "slug": "github-trending-openai-plugins",
@@ -199,11 +238,11 @@
       ],
       "meta": {
         "description": "OpenAI Plugins",
-        "stars": 11872,
+        "stars": 11876,
         "starsToday": 1117,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-18T16:25:13.956Z"
+      "detectedAt": "2026-12-18T16:44:59.774Z"
     },
     {
       "slug": "github-trending-shanraisshan-claude-code-best-practice",
@@ -237,11 +276,11 @@
       ],
       "meta": {
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 73242,
+        "stars": 73253,
         "starsToday": 1179,
         "language": "HTML"
       },
-      "detectedAt": "2026-12-18T16:25:13.958Z"
+      "detectedAt": "2026-12-18T16:44:59.777Z"
     }
   ]
 }
