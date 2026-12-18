@@ -371685,6 +371685,78 @@
     ]
   },
   {
+    "key": "howwebuiltintelligentuiinchatgpt",
+    "name": "How we built Intelligent UI in ChatGPT",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/how-we-built-intelligent-ui",
+        "name": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "detectedAt": "2026-12-18T17:25:40.444Z",
+        "meta": {
+          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "categories": [
+            "Engineering"
+          ],
+          "contentSnippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        }
+      }
+    ]
+  },
+  {
+    "key": "marketbeyondyourmeans",
+    "name": "Market beyond your means",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 35,
+        "label": "important announcement from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/index/market-beyond-your-means",
+        "name": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "detectedAt": "2026-12-18T17:25:40.444Z",
+        "meta": {
+          "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "categories": [
+            "Product"
+          ],
+          "contentSnippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -721774,6 +721846,47 @@
             "input_cache_read": "0.000000075"
           },
           "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "nexaginexic",
+    "name": "Nex AGI: Nex-IC",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "nex-agi/nex-ic",
+        "name": "Nex AGI: Nex-IC",
+        "url": "https://openrouter.ai/nex-agi/nex-ic",
+        "detectedAt": "2026-12-18T17:25:33.805Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000006",
+            "completion": "0.0000024",
+            "input_cache_read": "0.000000012"
+          },
+          "context_length": 262144
         }
       }
     ]
