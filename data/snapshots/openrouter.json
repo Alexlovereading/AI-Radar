@@ -2005,6 +2005,24 @@
     }
   },
   {
+    "id": "google/gemini-helium",
+    "name": "Google: Gemini Helium",
+    "url": "https://openrouter.ai/google/gemini-helium",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.000000075",
+        "web_search": "0.014",
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.000000075"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "google/gemini-nano-banana-2.1",
     "name": "Google: Nano Banana 2.1",
     "url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
@@ -2534,9 +2552,9 @@
     "url": "https://openrouter.ai/meta/muse-glimmer-30b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.0000009",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 131072
     }
@@ -3214,11 +3232,11 @@
     "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
     "meta": {
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.00000015",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.00000002",
+        "completion": "0.000000096",
+        "input_cache_read": "0.00000001"
       },
-      "context_length": 1048576
+      "context_length": 262144
     }
   },
   {
@@ -7280,6 +7298,24 @@
     "id": "~google/gemini-flash-latest",
     "name": "Google: Gemini Flash Latest",
     "url": "https://openrouter.ai/~google/gemini-flash-latest",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.000000075",
+        "web_search": "0.014",
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.000000075"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "~google/gemini-helium-latest",
+    "name": "Google: Gemini Helium Latest",
+    "url": "https://openrouter.ai/~google/gemini-helium-latest",
     "meta": {
       "pricing": {
         "prompt": "0.0000015",
