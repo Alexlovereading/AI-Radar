@@ -3040,6 +3040,19 @@
     }
   },
   {
+    "id": "moonshotai/kimi-k3:tee",
+    "name": "MoonshotAI: Kimi K3 (TEE)",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000185",
+        "completion": "0.0000095",
+        "input_cache_read": "0.000000140045"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "morph/morph-v3-fast",
     "name": "Morph: Morph V3 Fast",
     "url": "https://openrouter.ai/morph/morph-v3-fast",
@@ -5594,9 +5607,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
@@ -7244,6 +7257,19 @@
         "prompt": "0.000000192",
         "completion": "0.0000159",
         "input_cache_read": "0.000000182"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "~moonshotai/kimi-latest:tee",
+    "name": "MoonshotAI: Kimi Latest (TEE)",
+    "url": "https://openrouter.ai/~moonshotai/kimi-latest:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000185",
+        "completion": "0.0000095",
+        "input_cache_read": "0.000000140045"
       },
       "context_length": 1048576
     }
