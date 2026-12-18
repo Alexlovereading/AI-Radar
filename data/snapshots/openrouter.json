@@ -883,8 +883,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-chat",
     "meta": {
       "pricing": {
-        "prompt": "0.0000002574",
-        "completion": "0.0000010287"
+        "prompt": "0.00000032",
+        "completion": "0.00000089"
       },
       "context_length": 163840
     }
@@ -945,9 +945,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
     "meta": {
       "pricing": {
-        "prompt": "0.00000028",
-        "completion": "0.00000042",
-        "input_cache_read": "0.000000028"
+        "prompt": "0.00000026",
+        "completion": "0.00000038",
+        "input_cache_read": "0.00000013"
       },
       "context_length": 163840
     }
@@ -2505,6 +2505,7 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
+        "web_search": "0.0025",
         "input_cache_read": "0.00000015"
       },
       "context_length": 1048576
@@ -5450,9 +5451,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000076",
+        "completion": "0.000000112",
+        "input_cache_read": "0.000000068"
       },
       "context_length": 262144
     }
@@ -5540,9 +5541,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }
@@ -6201,9 +6202,9 @@
     "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 1048576
     }
