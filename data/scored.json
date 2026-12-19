@@ -8793,6 +8793,102 @@
     ]
   },
   {
+    "key": "geminiheliumxhigh",
+    "name": "Gemini Helium (xHigh)",
+    "score": 45,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Gemini Helium (xHigh)",
+        "name": "Gemini Helium (xHigh)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-19T04:11:35.278Z",
+        "meta": {
+          "organization": "google",
+          "license": "Proprietary",
+          "rating": 1502.7734238382734,
+          "ratingLower": 1493.2368654434513,
+          "ratingUpper": 1512.3099822330955,
+          "voteCount": 5582,
+          "rank": 10,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-18"
+        }
+      }
+    ]
+  },
+  {
+    "key": "museember10max",
+    "name": "Muse Ember 1.0 (Max)",
+    "score": 45,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Muse Ember 1.0 (Max)",
+        "name": "Muse Ember 1.0 (Max)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-19T04:11:35.278Z",
+        "meta": {
+          "organization": "meta",
+          "license": "Proprietary",
+          "rating": 1464.8365086231872,
+          "ratingLower": 1458.3983780883439,
+          "ratingUpper": 1471.2746391580306,
+          "voteCount": 13308,
+          "rank": 43,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-18"
+        }
+      }
+    ]
+  },
+  {
     "key": "tencenthy4preview",
     "name": "Tencent: Hy4 preview",
     "score": 40,
@@ -722228,6 +722324,47 @@
             "prompt": "0.0000005",
             "completion": "0.0000015",
             "input_cache_read": "0.000000015"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
+    "key": "primeintellectintellect4",
+    "name": "Prime Intellect: INTELLECT-4",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "prime-intellect/intellect-4",
+        "name": "Prime Intellect: INTELLECT-4",
+        "url": "https://openrouter.ai/prime-intellect/intellect-4",
+        "detectedAt": "2026-12-19T04:11:28.539Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.0000004",
+            "input_cache_read": "0.00000001"
           },
           "context_length": 1048576
         }
