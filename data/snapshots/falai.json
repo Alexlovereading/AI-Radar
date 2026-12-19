@@ -1508,19 +1508,6 @@
     }
   },
   {
-    "id": "bria/video/background-removal/green-screen-despill",
-    "name": "Video",
-    "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
-      "status": "active",
-      "tags": [],
-      "date": "2026-08-27T10:30:42.384Z",
-      "updatedAt": "2026-11-10T00:39:01.235Z"
-    }
-  },
-  {
     "id": "bria/video/background-removal/v3",
     "name": "Bria's VRMBG 3.0",
     "url": "https://fal.run/bria/video/background-removal/v3",
@@ -2032,6 +2019,57 @@
       ],
       "date": "2026-09-19T01:16:28.104Z",
       "updatedAt": "2026-11-23T03:23:15.983Z"
+    }
+  },
+  {
+    "id": "bytedance/seedance-2.6/image-to-video",
+    "name": "Seedance 2.6 Image to Video",
+    "url": "https://fal.run/bytedance/seedance-2.6/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Dreamina Seedance 2.6 animates a still image into a 4 to 30 second clip with native audio at 720p, 1080p or 4K, with optional end-frame control.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "lipsync"
+      ],
+      "date": "2026-12-18T02:14:17.088Z",
+      "updatedAt": "2026-12-18T13:22:48.595Z"
+    }
+  },
+  {
+    "id": "bytedance/seedance-2.6/reference-to-video",
+    "name": "Seedance 2.6 Reference to Video",
+    "url": "https://fal.run/bytedance/seedance-2.6/reference-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Dreamina Seedance 2.6 generates, edits and extends video from image, video and audio references, 4 to 30 seconds with native audio at 720p, 1080p or 4K.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "lipsync"
+      ],
+      "date": "2026-12-18T02:17:18.428Z",
+      "updatedAt": "2026-12-18T13:23:05.644Z"
+    }
+  },
+  {
+    "id": "bytedance/seedance-2.6/text-to-video",
+    "name": "Seedance 2.6 Text to Video",
+    "url": "https://fal.run/bytedance/seedance-2.6/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Dreamina Seedance 2.6 generates 4 to 30 second video with native audio from a text prompt at 720p, 1080p or 4K.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "lipsync"
+      ],
+      "date": "2026-12-18T02:10:52.876Z",
+      "updatedAt": "2026-12-18T15:49:27.198Z"
     }
   },
   {
@@ -2614,6 +2652,19 @@
       ],
       "date": "2025-10-26T18:13:23.036Z",
       "updatedAt": "2026-12-11T21:40:36.967Z"
+    }
+  },
+  {
+    "id": "fal-ai/boogu-image/edit",
+    "name": "Boogu Image",
+    "url": "https://fal.run/fal-ai/boogu-image/edit",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Image To Image Model using Boogu-Image",
+      "status": "active",
+      "tags": [],
+      "date": "2026-06-18T00:07:26.592Z",
+      "updatedAt": "2026-12-19T03:23:17.557Z"
     }
   },
   {
@@ -3419,25 +3470,6 @@
     }
   },
   {
-    "id": "fal-ai/fast-sdxl/inpainting",
-    "name": "Stable Diffusion XL",
-    "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Run SDXL at the speed of light",
-      "status": "active",
-      "tags": [
-        "diffusion",
-        "high-res",
-        "lora",
-        "ip-adapter",
-        "controlnet"
-      ],
-      "date": "2024-04-16T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:30.031Z"
-    }
-  },
-  {
     "id": "fal-ai/feynobg",
     "name": "Feynobg Background Remover",
     "url": "https://fal.run/fal-ai/feynobg",
@@ -4114,6 +4146,19 @@
     }
   },
   {
+    "id": "fal-ai/flux-2/klein/4b/lora",
+    "name": "FLUX.2 [klein] 4B LoRA",
+    "url": "https://fal.run/fal-ai/flux-2/klein/4b/lora",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Text-to-image generation with FLUX.2 [klein] 4B from Black Forest Labs and custom LoRA. Enhanced realism, crisper text generation, and native editing capabilities.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-03-17T17:01:51.649Z",
+      "updatedAt": "2026-11-14T03:23:20.053Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-2/klein/9b",
     "name": "FLUX.2 [klein] 9B",
     "url": "https://fal.run/fal-ai/flux-2/klein/9b",
@@ -4383,6 +4428,22 @@
     }
   },
   {
+    "id": "fal-ai/flux-krea-lora",
+    "name": "FLUX.1 Krea [dev] with LoRAs",
+    "url": "https://fal.run/fal-ai/flux-krea-lora",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Super fast endpoint for the FLUX.1 [dev] model with LoRA support, enabling rapid and high-quality image generation using pre-trained LoRA adaptations for personalization, specific styles, brand identities, and product-specific outputs.",
+      "status": "active",
+      "tags": [
+        "lora",
+        "personalization"
+      ],
+      "date": "2025-08-01T23:35:24.369Z",
+      "updatedAt": "2026-04-21T17:47:07.591Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-lora",
     "name": "FLUX.1 [dev] with LoRAs",
     "url": "https://fal.run/fal-ai/flux-lora",
@@ -4617,6 +4678,21 @@
       ],
       "date": "2024-11-21T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:47:25.750Z"
+    }
+  },
+  {
+    "id": "fal-ai/flux-pro/v1.1/redux",
+    "name": "FLUX1.1 [pro] Redux",
+    "url": "https://fal.run/fal-ai/flux-pro/v1.1/redux",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX1.1 [pro] Redux is a high-performance endpoint for the FLUX1.1 [pro] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
+      "status": "active",
+      "tags": [
+        "style transfer"
+      ],
+      "date": "2024-11-21T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:47:26.349Z"
     }
   },
   {
@@ -5216,21 +5292,6 @@
       ],
       "date": "2025-03-20T00:00:00.000Z",
       "updatedAt": "2026-11-24T03:23:22.868Z"
-    }
-  },
-  {
-    "id": "fal-ai/hunyuan3d/v2/turbo",
-    "name": "Hunyuan3D",
-    "url": "https://fal.run/fal-ai/hunyuan3d/v2/turbo",
-    "meta": {
-      "category": "image-to-3d",
-      "description": "Generate 3D models from your images using Hunyuan 3D. A native 3D generative model enabling versatile and high-quality 3D asset creation.",
-      "status": "active",
-      "tags": [
-        "stylized"
-      ],
-      "date": "2025-03-20T00:00:00.000Z",
-      "updatedAt": "2026-11-24T03:23:22.878Z"
     }
   },
   {
@@ -6114,6 +6175,19 @@
       "status": "active",
       "tags": [],
       "date": "2025-12-15T09:37:41.280Z",
+      "updatedAt": "2026-04-26T22:25:17.147Z"
+    }
+  },
+  {
+    "id": "fal-ai/kling-video/o1/standard/reference-to-video",
+    "name": "Kling O1 Reference Image to Video [Standard]",
+    "url": "https://fal.run/fal-ai/kling-video/o1/standard/reference-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
+      "status": "active",
+      "tags": [],
+      "date": "2025-12-15T09:39:25.599Z",
       "updatedAt": "2026-04-26T22:25:17.147Z"
     }
   },
@@ -7122,19 +7196,6 @@
     }
   },
   {
-    "id": "fal-ai/ltx-2.3-22b/text-to-video",
-    "name": "LTX-2.3 22B",
-    "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate video with audio from text using LTX-2.3",
-      "status": "active",
-      "tags": [],
-      "date": "2026-03-14T01:49:44.949Z",
-      "updatedAt": "2026-10-20T22:11:36.602Z"
-    }
-  },
-  {
     "id": "fal-ai/ltx-2.3-quality/audio-to-video",
     "name": "Ltx 2.3 Quality",
     "url": "https://fal.run/fal-ai/ltx-2.3-quality/audio-to-video",
@@ -7674,19 +7735,6 @@
     }
   },
   {
-    "id": "fal-ai/minimax/hailuo-02/pro/text-to-video",
-    "name": "MiniMax Hailuo 02 [Pro] (Text to Video)",
-    "url": "https://fal.run/fal-ai/minimax/hailuo-02/pro/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "MiniMax Hailuo-02 Text To Video API (Pro, 1080p): Advanced video generation model with 1080p resolution",
-      "status": "active",
-      "tags": [],
-      "date": "2025-06-18T00:41:11.159Z",
-      "updatedAt": "2026-10-20T22:34:58.154Z"
-    }
-  },
-  {
     "id": "fal-ai/minimax/hailuo-02/standard/image-to-video",
     "name": "MiniMax Hailuo 02 [Standard] (Image to Video)",
     "url": "https://fal.run/fal-ai/minimax/hailuo-02/standard/image-to-video",
@@ -7800,22 +7848,6 @@
       ],
       "date": "2025-10-27T13:06:48.176Z",
       "updatedAt": "2026-10-20T22:12:12.982Z"
-    }
-  },
-  {
-    "id": "fal-ai/minimax/image-01",
-    "name": "MiniMax (Hailuo AI) Text to Image",
-    "url": "https://fal.run/fal-ai/minimax/image-01",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Generate high quality images from text prompts using MiniMax Image-01. Longer text prompts will result in better quality images.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "realism"
-      ],
-      "date": "2025-05-06T16:11:12.334Z",
-      "updatedAt": "2026-10-20T22:20:23.241Z"
     }
   },
   {
@@ -8274,23 +8306,6 @@
     }
   },
   {
-    "id": "fal-ai/nucleus-image",
-    "name": "Nucleus Image",
-    "url": "https://fal.run/fal-ai/nucleus-image",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "typography"
-      ],
-      "date": "2026-04-16T10:33:09.225Z",
-      "updatedAt": "2026-04-28T16:39:35.437Z"
-    }
-  },
-  {
     "id": "fal-ai/object-removal",
     "name": "Object Removal",
     "url": "https://fal.run/fal-ai/object-removal",
@@ -8337,22 +8352,6 @@
       ],
       "date": "2025-03-31T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:52:36.780Z"
-    }
-  },
-  {
-    "id": "fal-ai/ovi/image-to-video",
-    "name": "Ovi",
-    "url": "https://fal.run/fal-ai/ovi/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Ovi can generate videos with audio from image and text inputs.",
-      "status": "active",
-      "tags": [
-        "image-to-audio-video",
-        "image-to-video"
-      ],
-      "date": "2025-10-03T14:39:19.458Z",
-      "updatedAt": "2026-04-21T17:52:38.041Z"
     }
   },
   {
@@ -10342,6 +10341,23 @@
     }
   },
   {
+    "id": "fal-ai/vibevoice",
+    "name": "VibeVoice 1.5B",
+    "url": "https://fal.run/fal-ai/vibevoice",
+    "meta": {
+      "category": "text-to-speech",
+      "description": "Generate long, expressive multi-voice speech using Microsoft's powerful TTS",
+      "status": "active",
+      "tags": [
+        "text-to-speech",
+        "multi-speaker",
+        "podcast"
+      ],
+      "date": "2025-08-27T14:33:10.717Z",
+      "updatedAt": "2026-10-20T22:54:19.167Z"
+    }
+  },
+  {
     "id": "fal-ai/vibevoice/7b",
     "name": "VibeVoice 7B",
     "url": "https://fal.run/fal-ai/vibevoice/7b",
@@ -10813,6 +10829,21 @@
       "tags": [],
       "date": "2026-04-29T18:49:30.952Z",
       "updatedAt": "2026-04-30T17:56:42.719Z"
+    }
+  },
+  {
+    "id": "fal-ai/workflow-utilities/reverse-video",
+    "name": "Workflow Utilities Reverse Video",
+    "url": "https://fal.run/fal-ai/workflow-utilities/reverse-video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "FFMPEG Utility to Reverse Videos",
+      "status": "active",
+      "tags": [
+        "video-to-video"
+      ],
+      "date": "2026-02-19T14:16:07.199Z",
+      "updatedAt": "2026-02-19T14:16:07.199Z"
     }
   },
   {
@@ -11616,26 +11647,6 @@
       ],
       "date": "2026-11-16T19:51:31.933Z",
       "updatedAt": "2026-11-25T03:23:38.649Z"
-    }
-  },
-  {
-    "id": "heygen/avatar-6/turbo/ref-video-to-video",
-    "name": "HeyGen Avatar 6 Turbo Reference Video to Video",
-    "url": "https://fal.run/heygen/avatar-6/turbo/ref-video-to-video",
-    "meta": {
-      "category": "video-to-video",
-      "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, animates an animated or illustrated character from a reference video into a talking video lip-synced to a supplied speech track, with an optional reference photo of the same character. Videos of real people are not supported. Output is 1080p or 2K.",
-      "status": "active",
-      "tags": [
-        "heygen",
-        "avatar",
-        "talking-avatar",
-        "lip-sync",
-        "video-to-video",
-        "turbo"
-      ],
-      "date": "2026-11-16T19:51:35.142Z",
-      "updatedAt": "2026-11-25T03:23:38.726Z"
     }
   },
   {
@@ -12588,25 +12599,6 @@
     }
   },
   {
-    "id": "krea/v3/trainer",
-    "name": "Krea 3 Trainer",
-    "url": "https://fal.run/krea/v3/trainer",
-    "meta": {
-      "category": "training",
-      "description": "Train a Krea 3 text-to-image LoRA on your own images.",
-      "status": "active",
-      "tags": [
-        "lora",
-        "training",
-        "text-to-image",
-        "krea",
-        "krea-3"
-      ],
-      "date": "2026-11-24T22:55:57.727Z",
-      "updatedAt": "2026-11-26T03:23:40.367Z"
-    }
-  },
-  {
     "id": "lightricks/ltx-2.5/alpha-gen",
     "name": "LTX 2.5 AlphaGen V2",
     "url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
@@ -13044,26 +13036,6 @@
     }
   },
   {
-    "id": "meshy/t2.5/text-to-3d",
-    "name": "Meshy T2.5 Text to 3D",
-    "url": "https://fal.run/meshy/t2.5/text-to-3d",
-    "meta": {
-      "category": "text-to-3d",
-      "description": "Meshy T2.5 is Meshy's latest Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 30,000 triangles (default 15,000). Preview mode returns the untextured mesh, and full mode textures it with Meshy 7.1; compared with Meshy T2, it produces sharper detail at the cost of longer generation times.",
-      "status": "active",
-      "tags": [
-        "3d",
-        "text-to-3d",
-        "smart-topology",
-        "low-poly",
-        "textures",
-        "pbr"
-      ],
-      "date": "2026-11-06T20:39:33.342Z",
-      "updatedAt": "2026-11-23T20:26:04.845Z"
-    }
-  },
-  {
     "id": "meshy/t2/image-to-3d",
     "name": "Meshy T2 Image to 3D",
     "url": "https://fal.run/meshy/t2/image-to-3d",
@@ -13084,23 +13056,45 @@
     }
   },
   {
-    "id": "meshy/t2/text-to-3d",
-    "name": "Meshy T2 Text to 3D",
-    "url": "https://fal.run/meshy/t2/text-to-3d",
+    "id": "meshy/t3-preview/image-to-3d",
+    "name": "Meshy T3 Preview Image to 3D",
+    "url": "https://fal.run/meshy/t3-preview/image-to-3d",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Meshy T3 Preview turns a single image into a 3D mesh with mostly four-sided faces by default. It can estimate the face count from the image or use a specified target.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "smart-topology",
+        "quad-mesh",
+        "textures",
+        "pbr",
+        "rigging"
+      ],
+      "date": "2026-12-17T21:53:25.456Z",
+      "updatedAt": "2026-12-17T21:55:03.932Z"
+    }
+  },
+  {
+    "id": "meshy/t3-preview/text-to-3d",
+    "name": "Meshy T3 Preview Text to 3D",
+    "url": "https://fal.run/meshy/t3-preview/text-to-3d",
     "meta": {
       "category": "text-to-3d",
-      "description": "Meshy T2 is Meshy's faster Smart Topology model. It generates a clean, triangle-only 3D mesh with natively separated parts from a text prompt, with a target polycount of up to 15,000 triangles (default 4,000). Preview mode returns the untextured mesh, and full mode textures it with Meshy 7.1; it generates faster than Meshy T2.5, which suits low-poly assets.",
+      "description": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and humanoid rigging.",
       "status": "active",
       "tags": [
         "3d",
         "text-to-3d",
         "smart-topology",
-        "low-poly",
+        "quad-mesh",
         "textures",
-        "pbr"
+        "pbr",
+        "rigging"
       ],
-      "date": "2026-11-06T20:56:52.290Z",
-      "updatedAt": "2026-11-23T20:26:04.845Z"
+      "date": "2026-12-17T21:53:20.428Z",
+      "updatedAt": "2026-12-17T21:55:04.252Z"
     }
   },
   {
@@ -14627,6 +14621,25 @@
     }
   },
   {
+    "id": "pixelcut/expand",
+    "name": "Pixelcut Expand",
+    "url": "https://fal.run/pixelcut/expand",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Pixelcut Expand extends images beyond their original borders, generating surrounding content that continues the scene’s lighting, surfaces, and perspective. It supports independent padding of up to 2,000 pixels per side without a text prompt.",
+      "status": "active",
+      "tags": [
+        "image",
+        "image-to-image",
+        "outpainting",
+        "image-expansion",
+        "pixelcut"
+      ],
+      "date": "2026-12-17T18:14:42.863Z",
+      "updatedAt": "2026-12-17T21:54:33.476Z"
+    }
+  },
+  {
     "id": "pixelcut/looping-video",
     "name": "Pixelcut Looping Video",
     "url": "https://fal.run/pixelcut/looping-video",
@@ -14822,23 +14835,6 @@
       ],
       "date": "2026-11-14T13:51:35.714Z",
       "updatedAt": "2026-12-10T22:57:07.427Z"
-    }
-  },
-  {
-    "id": "recraft/v4/create-style",
-    "name": "Recraft V4 Styles Create Style",
-    "url": "https://fal.run/recraft/v4/create-style",
-    "meta": {
-      "category": "training",
-      "description": "Creates a reusable style from your reference images and returns a style ID you can pass to Recraft V4 Styles image and vector generation.",
-      "status": "active",
-      "tags": [
-        "transform",
-        "utility",
-        "stylized"
-      ],
-      "date": "2026-08-26T11:09:32.061Z",
-      "updatedAt": "2026-09-01T21:51:13.659Z"
     }
   },
   {
@@ -15179,24 +15175,6 @@
       ],
       "date": "2026-11-17T07:10:17.236Z",
       "updatedAt": "2026-12-04T23:03:08.467Z"
-    }
-  },
-  {
-    "id": "speridlabs/iris-z",
-    "name": "Iris-Z Depth Estimation",
-    "url": "https://fal.run/speridlabs/iris-z",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Estimates relative depth from a single image with Iris-Z, a FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
-      "status": "active",
-      "tags": [
-        "depth estimation",
-        "depth map",
-        "monocular depth",
-        "image to depth"
-      ],
-      "date": "2026-11-16T19:40:06.066Z",
-      "updatedAt": "2026-12-04T23:04:25.127Z"
     }
   },
   {
@@ -15706,25 +15684,6 @@
     }
   },
   {
-    "id": "veed/dubbing",
-    "name": "VEED Dubbing Standard",
-    "url": "https://fal.run/veed/dubbing",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Dubs videos up to 10 minutes into 86 languages with cloned voices and lip-sync, preserving each speaker’s tone and emotion.",
-      "status": "active",
-      "tags": [
-        "dubbing",
-        "video translation",
-        "lip sync",
-        "voice cloning",
-        "multilingual"
-      ],
-      "date": "2026-10-28T07:04:54.004Z",
-      "updatedAt": "2026-11-19T00:11:14.409Z"
-    }
-  },
-  {
     "id": "veed/dubbing/pro",
     "name": "VEED Dubbing Pro",
     "url": "https://fal.run/veed/dubbing/pro",
@@ -15810,6 +15769,23 @@
       ],
       "date": "2026-07-13T13:57:01.579Z",
       "updatedAt": "2026-11-03T20:25:02.134Z"
+    }
+  },
+  {
+    "id": "veed/reframe",
+    "name": "Veed Reframe",
+    "url": "https://fal.run/veed/reframe",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Turn a landscape video into a vertical 9:16 video that follows the action shot by shot, with optional captions.",
+      "status": "active",
+      "tags": [
+        "reframe",
+        "video-to-video",
+        "transform"
+      ],
+      "date": "2026-12-02T12:30:48.547Z",
+      "updatedAt": "2026-12-02T13:27:14.734Z"
     }
   },
   {
@@ -15905,6 +15881,21 @@
       "tags": [],
       "date": "2026-01-18T08:06:36.211Z",
       "updatedAt": "2026-10-20T22:40:36.339Z"
+    }
+  },
+  {
+    "id": "wan/v2.6/reference-to-video/flash",
+    "name": "V2.6",
+    "url": "https://fal.run/wan/v2.6/reference-to-video/flash",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Wan 2.6 reference-to-video flash model.",
+      "status": "active",
+      "tags": [
+        "reference-to-video"
+      ],
+      "date": "2026-02-06T18:01:37.773Z",
+      "updatedAt": "2026-10-20T22:40:58.009Z"
     }
   },
   {
