@@ -182,22 +182,6 @@
     }
   },
   {
-    "id": "lfm3",
-    "name": "lfm3",
-    "url": "https://ollama.com/library/lfm3",
-    "meta": {
-      "description": null,
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "pulls": null,
-      "tags": null,
-      "updatedRelative": null,
-      "updatedAt": null
-    }
-  },
-  {
     "id": "medgemma2",
     "name": "medgemma2",
     "url": "https://ollama.com/library/medgemma2",
@@ -216,13 +200,28 @@
     }
   },
   {
-    "id": "mimo-v2.6",
-    "name": "mimo-v2.6",
-    "url": "https://ollama.com/library/mimo-v2.6",
+    "id": "mistral-5-flash",
+    "name": "mistral-5-flash",
+    "url": "https://ollama.com/library/mistral-5-flash",
     "meta": {
       "description": null,
       "capabilities": [
-        "vision",
+        "tools",
+        "thinking"
+      ],
+      "pulls": null,
+      "tags": null,
+      "updatedRelative": null,
+      "updatedAt": null
+    }
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "mistral-5-nano",
+    "url": "https://ollama.com/library/mistral-5-nano",
+    "meta": {
+      "description": null,
+      "capabilities": [
         "tools",
         "thinking"
       ],
