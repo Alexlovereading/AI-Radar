@@ -90,6 +90,19 @@
     }
   },
   {
+    "id": "amazon/ergo-1.0:batch",
+    "name": "Amazon Ergo (batch)",
+    "url": "https://openrouter.ai/amazon/ergo-1.0:batch",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000015"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "amazon/ergo-1.0:tee",
     "name": "Amazon Ergo (TEE)",
     "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
@@ -5608,9 +5621,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000111",
-        "completion": "0.000000835",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }

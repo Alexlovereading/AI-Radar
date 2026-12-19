@@ -722126,6 +722126,47 @@
     ]
   },
   {
+    "key": "amazonergobatch",
+    "name": "Amazon Ergo (batch)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "amazon/ergo-1.0:batch",
+        "name": "Amazon Ergo (batch)",
+        "url": "https://openrouter.ai/amazon/ergo-1.0:batch",
+        "detectedAt": "2026-12-19T00:48:13.147Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000005",
+            "completion": "0.0000015",
+            "input_cache_read": "0.000000015"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -751799,6 +751840,40 @@
           "tags": null,
           "updatedRelative": null,
           "updatedAt": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "howasmallwealthfirmputschatgptcodexanddotstowork",
+    "name": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openai",
+        "sourceLabel": "OpenAI",
+        "category": "official-source",
+        "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "name": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "detectedAt": "2026-12-19T00:48:19.670Z",
+        "meta": {
+          "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "categories": [],
+          "contentSnippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
         }
       }
     ]
