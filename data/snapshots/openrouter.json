@@ -5210,6 +5210,18 @@
     }
   },
   {
+    "id": "prime-intellect/intellect-4:free",
+    "name": "Prime Intellect: INTELLECT-4 (free)",
+    "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+    "meta": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
     "id": "prism-ml/ternary-bonsai-2-27b",
     "name": "PrismML: Ternary Bonsai 2 27B",
     "url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
@@ -5544,9 +5556,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.000000088",
-        "input_cache_read": "0.000000054"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -5635,9 +5647,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.000000111",
+        "completion": "0.000000835",
+        "input_cache_read": "0.0000001"
       },
       "context_length": 262144
     }
