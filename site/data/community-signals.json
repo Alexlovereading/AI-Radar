@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:25:04.383Z",
+  "generatedAt": "2026-12-19T10:45:01.880Z",
   "shanghaiDate": "2026-12-19",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 8,
+      "count": 7,
       "note": ""
     },
     {
@@ -54,6 +54,44 @@
   ],
   "items": [
     {
+      "slug": "github-trending-0x4m4-hexstrike-ai",
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 89,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "stars": 15352,
+        "starsToday": 654,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-19T10:44:58.807Z"
+    },
+    {
       "slug": "github-trending-leonxlnx-cinetic",
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
@@ -85,11 +123,49 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 4522,
+        "stars": 4534,
         "starsToday": 677,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-19T10:25:01.712Z"
+      "detectedAt": "2026-12-19T10:44:58.524Z"
+    },
+    {
+      "slug": "github-trending-antirez-ds4",
+      "name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 70,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 11,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "stars": 24738,
+        "starsToday": 75,
+        "language": "C"
+      },
+      "detectedAt": "2026-12-19T10:44:58.806Z"
     },
     {
       "slug": "github-trending-google-gemini-gemini-skills",
@@ -123,125 +199,11 @@
       ],
       "meta": {
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "stars": 6751,
+        "stars": 6759,
         "starsToday": 718,
         "language": "Python"
       },
-      "detectedAt": "2026-12-19T10:25:01.853Z"
-    },
-    {
-      "slug": "github-trending-obra-superpowers",
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 340638,
-        "starsToday": 712,
-        "language": "Shell"
-      },
-      "detectedAt": "2026-12-19T10:25:01.855Z"
-    },
-    {
-      "slug": "github-trending-openai-plugins",
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "OpenAI Plugins",
-        "stars": 12177,
-        "starsToday": 1136,
-        "language": "JavaScript"
-      },
-      "detectedAt": "2026-12-19T10:25:01.852Z"
-    },
-    {
-      "slug": "github-trending-shanraisshan-claude-code-best-practice",
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 73904,
-        "starsToday": 1184,
-        "language": "HTML"
-      },
-      "detectedAt": "2026-12-19T10:25:01.854Z"
+      "detectedAt": "2026-12-19T10:44:58.809Z"
     },
     {
       "slug": "hackernews-50961357",
@@ -280,7 +242,45 @@
         "num_comments": 3,
         "created_at": "2026-12-19T04:20:40Z"
       },
-      "detectedAt": "2026-12-19T10:25:02.607Z"
+      "detectedAt": "2026-12-19T10:44:59.492Z"
+    },
+    {
+      "slug": "github-trending-nvidia-physicsnemo",
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 51,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 26,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 6,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "stars": 3924,
+        "starsToday": 38,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-19T10:44:58.805Z"
     }
   ]
 }
