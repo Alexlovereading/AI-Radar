@@ -718382,6 +718382,28 @@
           "date": "2026-11-16T19:40:06.066Z",
           "updatedAt": "2026-12-04T23:04:25.127Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "speridlabs/iris-z",
+        "name": "Iris-Z Depth Estimation",
+        "url": "https://fal.run/speridlabs/iris-z",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Estimates relative depth from a single image with Iris-Z, a FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+          "status": "active",
+          "tags": [
+            "depth estimation",
+            "depth map",
+            "monocular depth",
+            "image to depth"
+          ],
+          "date": "2026-11-16T19:40:06.066Z",
+          "updatedAt": "2026-12-04T23:04:25.127Z"
+        }
       }
     ]
   },
@@ -727043,6 +727065,23 @@
         "name": "Video",
         "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
         "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
+          "status": "active",
+          "tags": [],
+          "date": "2026-08-27T10:30:42.384Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/video/background-removal/green-screen-despill",
+        "name": "Video",
+        "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
         "meta": {
           "category": "video-to-video",
           "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
@@ -744689,6 +744728,27 @@
           "date": "2026-11-05T18:14:39.003Z",
           "updatedAt": "2026-11-23T20:26:04.845Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/relief",
+        "name": "Meshy Relief",
+        "url": "https://fal.run/meshy/relief",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-3d",
+          "description": "Meshy Relief converts an image into a 3D relief model with a raised surface and a flat back.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "relief",
+            "image-to-3d"
+          ],
+          "date": "2026-11-05T18:14:39.003Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
+        }
       }
     ]
   },
@@ -748641,6 +748701,29 @@
         "name": "Krea 3 Trainer",
         "url": "https://fal.run/krea/v3/trainer",
         "detectedAt": "2026-12-17T11:09:37.878Z",
+        "meta": {
+          "category": "training",
+          "description": "Train a Krea 3 text-to-image LoRA on your own images.",
+          "status": "active",
+          "tags": [
+            "lora",
+            "training",
+            "text-to-image",
+            "krea",
+            "krea-3"
+          ],
+          "date": "2026-11-24T22:55:57.727Z",
+          "updatedAt": "2026-11-26T03:23:40.367Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "krea/v3/trainer",
+        "name": "Krea 3 Trainer",
+        "url": "https://fal.run/krea/v3/trainer",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
         "meta": {
           "category": "training",
           "description": "Train a Krea 3 text-to-image LoRA on your own images.",
@@ -763155,6 +763238,51 @@
     ]
   },
   {
+    "key": "minimaxhailuo02protexttovideo",
+    "name": "MiniMax Hailuo 02 [Pro] (Text to Video)",
+    "score": 5,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/minimax/hailuo-02/pro/text-to-video",
+        "name": "MiniMax Hailuo 02 [Pro] (Text to Video)",
+        "url": "https://fal.run/fal-ai/minimax/hailuo-02/pro/text-to-video",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "MiniMax Hailuo-02 Text To Video API (Pro, 1080p): Advanced video generation model with 1080p resolution",
+          "status": "active",
+          "tags": [],
+          "date": "2025-06-18T00:41:11.159Z",
+          "updatedAt": "2026-10-20T22:34:58.154Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "wanvace14b",
     "name": "Wan VACE 14B",
     "score": 0,
@@ -771214,6 +771342,26 @@
           "date": "2026-01-19T19:49:20.023Z",
           "updatedAt": "2026-10-20T22:37:10.713Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q2/reference-to-image",
+        "name": "Vidu",
+        "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+          "status": "active",
+          "tags": [
+            "images-to-imag",
+            "reference-to-image"
+          ],
+          "date": "2025-12-02T15:15:16.476Z",
+          "updatedAt": "2026-10-20T22:22:16.477Z"
+        }
       }
     ]
   },
@@ -776102,6 +776250,26 @@
         "name": "Marlin",
         "url": "https://fal.run/fal-ai/marlin",
         "detectedAt": "2026-12-13T12:16:57.738Z",
+        "meta": {
+          "category": "vision",
+          "description": "Marlin is a 2B video VLM tuned for the two questions developers actually want to ask of their videos: what is happening, and when?",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-05-21T15:22:11.912Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/marlin",
+        "name": "Marlin",
+        "url": "https://fal.run/fal-ai/marlin",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
         "meta": {
           "category": "vision",
           "description": "Marlin is a 2B video VLM tuned for the two questions developers actually want to ask of their videos: what is happening, and when?",
@@ -784673,6 +784841,27 @@
           "date": "2025-02-21T00:00:00.000Z",
           "updatedAt": "2026-01-26T21:44:25.963Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nafnet/denoise",
+        "name": "NAFNet-denoise",
+        "url": "https://fal.run/fal-ai/nafnet/denoise",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+          "status": "active",
+          "tags": [
+            "image-restoration",
+            "deblur",
+            "denoise"
+          ],
+          "date": "2025-02-21T00:00:00.000Z",
+          "updatedAt": "2026-01-26T21:44:25.963Z"
+        }
       }
     ]
   },
@@ -786766,6 +786955,29 @@
         "name": "Stable Diffusion XL",
         "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
         "detectedAt": "2026-12-18T11:25:41.416Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Run SDXL at the speed of light",
+          "status": "active",
+          "tags": [
+            "diffusion",
+            "high-res",
+            "lora",
+            "ip-adapter",
+            "controlnet"
+          ],
+          "date": "2024-04-16T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:45:30.031Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/fast-sdxl/inpainting",
+        "name": "Stable Diffusion XL",
+        "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
+        "detectedAt": "2026-12-20T11:25:02.943Z",
         "meta": {
           "category": "image-to-image",
           "description": "Run SDXL at the speed of light",
@@ -790961,6 +791173,26 @@
           ],
           "date": "2025-09-19T02:20:46.300Z",
           "updatedAt": "2026-04-21T17:48:56.017Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/product-holding",
+        "name": "Product Holding",
+        "url": "https://fal.run/fal-ai/image-apps-v2/product-holding",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Place products naturally in a person’s hands for realistic marketing visuals.",
+          "status": "active",
+          "tags": [
+            "product",
+            "marketing"
+          ],
+          "date": "2025-09-19T02:20:46.300Z",
+          "updatedAt": "2026-12-09T03:23:24.953Z"
         }
       }
     ]
@@ -797564,6 +797796,51 @@
           ],
           "date": "2025-12-01T16:59:49.183Z",
           "updatedAt": "2026-12-09T22:31:16.307Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nucleusimage",
+    "name": "Nucleus Image",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nucleus-image",
+        "name": "Nucleus Image",
+        "url": "https://fal.run/fal-ai/nucleus-image",
+        "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform",
+            "typography"
+          ],
+          "date": "2026-04-16T10:33:09.225Z",
+          "updatedAt": "2026-04-28T16:39:35.437Z"
         }
       }
     ]

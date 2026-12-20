@@ -898,23 +898,6 @@
     }
   },
   {
-    "id": "blackforestlabs/flux-3/keyframes-to-video/draft",
-    "name": "Flux 3 Keyframes To Video Draft",
-    "url": "https://fal.run/blackforestlabs/flux-3/keyframes-to-video/draft",
-    "meta": {
-      "category": "image-to-video",
-      "description": "FLUX.3 is Black Forest Labs' frontier audio/video model. Generate fast, low-cost draft previews pinned to your keyframe images, with a reusable draft cache for full-quality enhancement.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-08-04T03:26:17.415Z",
-      "updatedAt": "2026-10-20T22:28:13.367Z"
-    }
-  },
-  {
     "id": "blackforestlabs/flux-3/klein/base/edit-image/lora",
     "name": "FLUX 3 Klein Base Edit LoRA",
     "url": "https://fal.run/blackforestlabs/flux-3/klein/base/edit-image/lora",
@@ -963,23 +946,6 @@
       ],
       "date": "2026-10-26T18:52:25.583Z",
       "updatedAt": "2026-11-19T00:13:00.569Z"
-    }
-  },
-  {
-    "id": "blackforestlabs/flux-3/klein/base/trainer/edit",
-    "name": "FLUX 3 Klein Edit LoRA Trainer",
-    "url": "https://fal.run/blackforestlabs/flux-3/klein/base/trainer/edit",
-    "meta": {
-      "category": "training",
-      "description": "Fine-tune FLUX 3 Image Klein on before/after image pairs to teach it a custom edit, with up to 10 input images per pair.",
-      "status": "active",
-      "tags": [
-        "flux",
-        "lora",
-        "fine-tuning"
-      ],
-      "date": "2026-10-26T19:01:29.560Z",
-      "updatedAt": "2026-11-19T00:13:49.663Z"
     }
   },
   {
@@ -1156,22 +1122,6 @@
       ],
       "date": "2025-12-17T16:58:00.177Z",
       "updatedAt": "2026-11-19T00:30:22.959Z"
-    }
-  },
-  {
-    "id": "bria/bria_video_eraser/erase/prompt",
-    "name": "Bria Video Eraser",
-    "url": "https://fal.run/bria/bria_video_eraser/erase/prompt",
-    "meta": {
-      "category": "video-to-video",
-      "description": "A high-fidelity capability for erasing unwanted objects, people, or visual elements from videos while maintaining aesthetic quality and temporal consistency",
-      "status": "active",
-      "tags": [
-        "bria",
-        "erase"
-      ],
-      "date": "2025-12-17T16:53:08.608Z",
-      "updatedAt": "2026-01-26T21:41:51.707Z"
     }
   },
   {
@@ -1505,6 +1455,19 @@
       ],
       "date": "2025-06-30T06:13:15.906Z",
       "updatedAt": "2026-12-02T11:20:35.212Z"
+    }
+  },
+  {
+    "id": "bria/video/background-removal/green-screen-despill",
+    "name": "Video",
+    "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
+      "status": "active",
+      "tags": [],
+      "date": "2026-08-27T10:30:42.384Z",
+      "updatedAt": "2026-11-10T00:39:01.235Z"
     }
   },
   {
@@ -2655,19 +2618,6 @@
     }
   },
   {
-    "id": "fal-ai/boogu-image/edit",
-    "name": "Boogu Image",
-    "url": "https://fal.run/fal-ai/boogu-image/edit",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Image To Image Model using Boogu-Image",
-      "status": "active",
-      "tags": [],
-      "date": "2026-06-18T00:07:26.592Z",
-      "updatedAt": "2026-12-19T03:23:17.557Z"
-    }
-  },
-  {
     "id": "fal-ai/bria/background/remove",
     "name": "Bria RMBG 2.0",
     "url": "https://fal.run/fal-ai/bria/background/remove",
@@ -3467,6 +3417,25 @@
       ],
       "date": "2024-04-16T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:45:29.319Z"
+    }
+  },
+  {
+    "id": "fal-ai/fast-sdxl/inpainting",
+    "name": "Stable Diffusion XL",
+    "url": "https://fal.run/fal-ai/fast-sdxl/inpainting",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Run SDXL at the speed of light",
+      "status": "active",
+      "tags": [
+        "diffusion",
+        "high-res",
+        "lora",
+        "ip-adapter",
+        "controlnet"
+      ],
+      "date": "2024-04-16T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:45:30.031Z"
     }
   },
   {
@@ -4425,22 +4394,6 @@
       "tags": [],
       "date": "2025-05-28T18:38:52.637Z",
       "updatedAt": "2026-04-21T17:47:04.191Z"
-    }
-  },
-  {
-    "id": "fal-ai/flux-krea-lora",
-    "name": "FLUX.1 Krea [dev] with LoRAs",
-    "url": "https://fal.run/fal-ai/flux-krea-lora",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Super fast endpoint for the FLUX.1 [dev] model with LoRA support, enabling rapid and high-quality image generation using pre-trained LoRA adaptations for personalization, specific styles, brand identities, and product-specific outputs.",
-      "status": "active",
-      "tags": [
-        "lora",
-        "personalization"
-      ],
-      "date": "2025-08-01T23:35:24.369Z",
-      "updatedAt": "2026-04-21T17:47:07.591Z"
     }
   },
   {
@@ -5684,6 +5637,22 @@
     }
   },
   {
+    "id": "fal-ai/image-apps-v2/product-holding",
+    "name": "Product Holding",
+    "url": "https://fal.run/fal-ai/image-apps-v2/product-holding",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Place products naturally in a person’s hands for realistic marketing visuals.",
+      "status": "active",
+      "tags": [
+        "product",
+        "marketing"
+      ],
+      "date": "2025-09-19T02:20:46.300Z",
+      "updatedAt": "2026-12-09T03:23:24.953Z"
+    }
+  },
+  {
     "id": "fal-ai/image-apps-v2/relighting",
     "name": "Relighting",
     "url": "https://fal.run/fal-ai/image-apps-v2/relighting",
@@ -5745,22 +5714,6 @@
       ],
       "date": "2025-05-29T20:29:10.990Z",
       "updatedAt": "2026-04-21T17:49:06.173Z"
-    }
-  },
-  {
-    "id": "fal-ai/image-editing/hair-change",
-    "name": "Image Editing Hair Change",
-    "url": "https://fal.run/fal-ai/image-editing/hair-change",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Experiment with different hairstyles, from bald to any style you can imagine, while maintaining natural lighting and realistic results.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-05-29T20:29:16.914Z",
-      "updatedAt": "2026-04-21T17:49:06.698Z"
     }
   },
   {
@@ -6897,21 +6850,6 @@
     }
   },
   {
-    "id": "fal-ai/kokoro/japanese",
-    "name": "Kokoro TTS (Japanese)",
-    "url": "https://fal.run/fal-ai/kokoro/japanese",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
-      "status": "active",
-      "tags": [
-        "speech"
-      ],
-      "date": "2025-02-14T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:50:39.734Z"
-    }
-  },
-  {
     "id": "fal-ai/kokoro/spanish",
     "name": "Kokoro TTS (Spanish)",
     "url": "https://fal.run/fal-ai/kokoro/spanish",
@@ -7208,21 +7146,6 @@
       ],
       "date": "2026-06-01T21:21:38.139Z",
       "updatedAt": "2026-10-20T22:32:59.072Z"
-    }
-  },
-  {
-    "id": "fal-ai/ltx-2.3-quality/image-to-video",
-    "name": "Ltx 2.3 Quality",
-    "url": "https://fal.run/fal-ai/ltx-2.3-quality/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate high-quality video with audio from images using LTX-2.3",
-      "status": "active",
-      "tags": [
-        "image-to-video"
-      ],
-      "date": "2026-06-01T20:50:00.769Z",
-      "updatedAt": "2026-10-20T22:33:30.020Z"
     }
   },
   {
@@ -7563,6 +7486,22 @@
     }
   },
   {
+    "id": "fal-ai/marlin",
+    "name": "Marlin",
+    "url": "https://fal.run/fal-ai/marlin",
+    "meta": {
+      "category": "vision",
+      "description": "Marlin is a 2B video VLM tuned for the two questions developers actually want to ask of their videos: what is happening, and when?",
+      "status": "active",
+      "tags": [
+        "utility",
+        "editing"
+      ],
+      "date": "2026-05-21T15:22:11.912Z",
+      "updatedAt": "2026-07-01T04:56:00.169Z"
+    }
+  },
+  {
     "id": "fal-ai/meshy/rigging",
     "name": "Meshy Rigging",
     "url": "https://fal.run/fal-ai/meshy/rigging",
@@ -7732,6 +7671,19 @@
       "tags": [],
       "date": "2025-06-18T00:46:50.998Z",
       "updatedAt": "2026-10-20T22:34:54.154Z"
+    }
+  },
+  {
+    "id": "fal-ai/minimax/hailuo-02/pro/text-to-video",
+    "name": "MiniMax Hailuo 02 [Pro] (Text to Video)",
+    "url": "https://fal.run/fal-ai/minimax/hailuo-02/pro/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "MiniMax Hailuo-02 Text To Video API (Pro, 1080p): Advanced video generation model with 1080p resolution",
+      "status": "active",
+      "tags": [],
+      "date": "2025-06-18T00:41:11.159Z",
+      "updatedAt": "2026-10-20T22:34:58.154Z"
     }
   },
   {
@@ -8218,6 +8170,23 @@
     }
   },
   {
+    "id": "fal-ai/nafnet/denoise",
+    "name": "NAFNet-denoise",
+    "url": "https://fal.run/fal-ai/nafnet/denoise",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+      "status": "active",
+      "tags": [
+        "image-restoration",
+        "deblur",
+        "denoise"
+      ],
+      "date": "2025-02-21T00:00:00.000Z",
+      "updatedAt": "2026-01-26T21:44:25.963Z"
+    }
+  },
+  {
     "id": "fal-ai/nano-banana",
     "name": "Nano Banana",
     "url": "https://fal.run/fal-ai/nano-banana",
@@ -8303,6 +8272,23 @@
       ],
       "date": "2025-08-19T22:16:18.949Z",
       "updatedAt": "2026-10-20T21:52:29.017Z"
+    }
+  },
+  {
+    "id": "fal-ai/nucleus-image",
+    "name": "Nucleus Image",
+    "url": "https://fal.run/fal-ai/nucleus-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "typography"
+      ],
+      "date": "2026-04-16T10:33:09.225Z",
+      "updatedAt": "2026-04-28T16:39:35.437Z"
     }
   },
   {
@@ -9353,21 +9339,6 @@
     }
   },
   {
-    "id": "fal-ai/rife",
-    "name": "RIFE",
-    "url": "https://fal.run/fal-ai/rife",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Interpolate images with RIFE - Real-Time Intermediate Flow Estimation",
-      "status": "active",
-      "tags": [
-        "interpolation"
-      ],
-      "date": "2025-07-22T20:22:14.996Z",
-      "updatedAt": "2026-06-24T16:20:56.785Z"
-    }
-  },
-  {
     "id": "fal-ai/rife/video",
     "name": "RIFE",
     "url": "https://fal.run/fal-ai/rife/video",
@@ -10341,23 +10312,6 @@
     }
   },
   {
-    "id": "fal-ai/vibevoice",
-    "name": "VibeVoice 1.5B",
-    "url": "https://fal.run/fal-ai/vibevoice",
-    "meta": {
-      "category": "text-to-speech",
-      "description": "Generate long, expressive multi-voice speech using Microsoft's powerful TTS",
-      "status": "active",
-      "tags": [
-        "text-to-speech",
-        "multi-speaker",
-        "podcast"
-      ],
-      "date": "2025-08-27T14:33:10.717Z",
-      "updatedAt": "2026-10-20T22:54:19.167Z"
-    }
-  },
-  {
     "id": "fal-ai/vibevoice/7b",
     "name": "VibeVoice 7B",
     "url": "https://fal.run/fal-ai/vibevoice/7b",
@@ -10421,6 +10375,22 @@
       ],
       "date": "2025-10-24T09:28:39.019Z",
       "updatedAt": "2026-10-20T22:36:46.429Z"
+    }
+  },
+  {
+    "id": "fal-ai/vidu/q2/reference-to-image",
+    "name": "Vidu",
+    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+      "status": "active",
+      "tags": [
+        "images-to-imag",
+        "reference-to-image"
+      ],
+      "date": "2025-12-02T15:15:16.476Z",
+      "updatedAt": "2026-10-20T22:22:16.477Z"
     }
   },
   {
@@ -12599,6 +12569,25 @@
     }
   },
   {
+    "id": "krea/v3/trainer",
+    "name": "Krea 3 Trainer",
+    "url": "https://fal.run/krea/v3/trainer",
+    "meta": {
+      "category": "training",
+      "description": "Train a Krea 3 text-to-image LoRA on your own images.",
+      "status": "active",
+      "tags": [
+        "lora",
+        "training",
+        "text-to-image",
+        "krea",
+        "krea-3"
+      ],
+      "date": "2026-11-24T22:55:57.727Z",
+      "updatedAt": "2026-11-26T03:23:40.367Z"
+    }
+  },
+  {
     "id": "lightricks/ltx-2.5/alpha-gen",
     "name": "LTX 2.5 AlphaGen V2",
     "url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
@@ -12979,6 +12968,23 @@
         "pbr"
       ],
       "date": "2026-11-05T17:39:44.741Z",
+      "updatedAt": "2026-11-23T20:26:04.845Z"
+    }
+  },
+  {
+    "id": "meshy/relief",
+    "name": "Meshy Relief",
+    "url": "https://fal.run/meshy/relief",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Meshy Relief converts an image into a 3D relief model with a raised surface and a flat back.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "relief",
+        "image-to-3d"
+      ],
+      "date": "2026-11-05T18:14:39.003Z",
       "updatedAt": "2026-11-23T20:26:04.845Z"
     }
   },
@@ -15178,6 +15184,24 @@
     }
   },
   {
+    "id": "speridlabs/iris-z",
+    "name": "Iris-Z Depth Estimation",
+    "url": "https://fal.run/speridlabs/iris-z",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Estimates relative depth from a single image with Iris-Z, a FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+      "status": "active",
+      "tags": [
+        "depth estimation",
+        "depth map",
+        "monocular depth",
+        "image to depth"
+      ],
+      "date": "2026-11-16T19:40:06.066Z",
+      "updatedAt": "2026-12-04T23:04:25.127Z"
+    }
+  },
+  {
     "id": "tbc/mischief-1/image-to-video",
     "name": "Mischief 1",
     "url": "https://fal.run/tbc/mischief-1/image-to-video",
@@ -15881,21 +15905,6 @@
       "tags": [],
       "date": "2026-01-18T08:06:36.211Z",
       "updatedAt": "2026-10-20T22:40:36.339Z"
-    }
-  },
-  {
-    "id": "wan/v2.6/reference-to-video/flash",
-    "name": "V2.6",
-    "url": "https://fal.run/wan/v2.6/reference-to-video/flash",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Wan 2.6 reference-to-video flash model.",
-      "status": "active",
-      "tags": [
-        "reference-to-video"
-      ],
-      "date": "2026-02-06T18:01:37.773Z",
-      "updatedAt": "2026-10-20T22:40:58.009Z"
     }
   },
   {
