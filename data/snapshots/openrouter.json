@@ -1154,9 +1154,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "meta": {
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.000000098",
+        "completion": "0.000000294",
+        "input_cache_read": "0.00000000294"
       },
       "context_length": 1048576
     }
@@ -2073,7 +2073,8 @@
     "meta": {
       "pricing": {
         "prompt": "0.00000008",
-        "completion": "0.00000016"
+        "completion": "0.00000045",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 131072
     }
@@ -2980,9 +2981,8 @@
     "url": "https://openrouter.ai/moonshotai/kimi-k2.5",
     "meta": {
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.0000025",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.0000006",
+        "completion": "0.000003"
       },
       "context_length": 262144
     }
@@ -5542,9 +5542,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000065",
-        "completion": "0.00000075",
-        "input_cache_read": "0.0000000325"
+        "prompt": "0.00000015",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 262144
     }
