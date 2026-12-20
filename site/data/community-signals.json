@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:45:17.527Z",
+  "generatedAt": "2026-12-20T13:09:01.420Z",
   "shanghaiDate": "2026-12-20",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-0x4m4-hexstrike-ai",
-      "name": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "stars": 16049,
-        "starsToday": 632,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-20T12:45:10.934Z"
-    },
-    {
       "slug": "github-trending-antirez-ds4",
       "name": "antirez/ds4",
       "url": "https://github.com/antirez/ds4",
@@ -123,11 +85,49 @@
       ],
       "meta": {
         "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "stars": 24954,
+        "stars": 24957,
         "starsToday": 202,
         "language": "C"
       },
-      "detectedAt": "2026-12-20T12:45:10.933Z"
+      "detectedAt": "2026-12-20T13:08:58.963Z"
+    },
+    {
+      "slug": "github-trending-debpalash-voicestudio",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 75,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 26,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "stars": 130769,
+        "starsToday": 656,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-20T13:08:58.969Z"
     },
     {
       "slug": "github-trending-fastrepl-anarlog",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 11364,
+        "stars": 11370,
         "starsToday": 532,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-20T12:45:10.932Z"
+      "detectedAt": "2026-12-20T13:08:58.967Z"
     },
     {
       "slug": "github-trending-leonxlnx-cinetic",
@@ -199,16 +199,16 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 6055,
+        "stars": 6082,
         "starsToday": 1368,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-20T12:45:10.890Z"
+      "detectedAt": "2026-12-20T13:08:58.961Z"
     },
     {
-      "slug": "github-trending-nvidia-physicsnemo",
-      "name": "NVIDIA/physicsnemo",
-      "url": "https://github.com/NVIDIA/physicsnemo",
+      "slug": "github-trending-openhackai-openhack",
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 75,
@@ -236,12 +236,12 @@
         }
       ],
       "meta": {
-        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "stars": 4278,
-        "starsToday": 326,
-        "language": "Python"
+        "description": "The #1 Open Source Pentest Harness",
+        "stars": 2409,
+        "starsToday": 512,
+        "language": "TypeScript"
       },
-      "detectedAt": "2026-12-20T12:45:10.932Z"
+      "detectedAt": "2026-12-20T13:08:58.967Z"
     }
   ]
 }
