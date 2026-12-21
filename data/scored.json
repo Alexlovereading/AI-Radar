@@ -372075,6 +372075,51 @@
     ]
   },
   {
+    "key": "zaiglm53tee",
+    "name": "Z.ai: GLM 5.3 (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "z-ai/glm-5.3:tee",
+        "name": "Z.ai: GLM 5.3 (TEE)",
+        "url": "https://openrouter.ai/z-ai/glm-5.3:tee",
+        "detectedAt": "2026-12-21T11:09:01.423Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000018",
+            "completion": "0.00000575",
+            "input_cache_read": "0.00000045"
+          },
+          "context_length": 1048576
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
@@ -722752,6 +722797,47 @@
             "input_cache_read": "0.00000003"
           },
           "context_length": 524288
+        }
+      }
+    ]
+  },
+  {
+    "key": "zaiglmlatesttee",
+    "name": "Z.ai: GLM Latest (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "~z-ai/glm-latest:tee",
+        "name": "Z.ai: GLM Latest (TEE)",
+        "url": "https://openrouter.ai/~z-ai/glm-latest:tee",
+        "detectedAt": "2026-12-21T11:09:01.423Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.0000018",
+            "completion": "0.00000575",
+            "input_cache_read": "0.00000045"
+          },
+          "context_length": 1048576
         }
       }
     ]
