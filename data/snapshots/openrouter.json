@@ -1035,7 +1035,7 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000082655",
+        "prompt": "0.00000081641",
         "completion": "0.000001544",
         "input_cache_read": "0.0000002"
       },
@@ -2097,9 +2097,9 @@
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "context_length": 262144
     }
@@ -5674,9 +5674,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144
     }
@@ -6227,6 +6227,20 @@
         "input_cache_read": "0.0000001"
       },
       "context_length": 1048576
+    }
+  },
+  {
+    "id": "subquadratic/subq-savant-1.5",
+    "name": "Subquadratic: SubQ Savant 1.5",
+    "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.00000025",
+        "image_token": "0.0000001",
+        "input_cache_read": "0.000000005"
+      },
+      "context_length": 4194304
     }
   },
   {
