@@ -2659,9 +2659,9 @@
     "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -3049,6 +3049,19 @@
         "prompt": "0.000000372",
         "completion": "0.000005583",
         "input_cache_read": "0.0000001"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro:tee",
+    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004"
       },
       "context_length": 1048576
     }
@@ -5570,9 +5583,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.5-9b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000077",
-        "completion": "0.000000113",
-        "input_cache_read": "0.000000069"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144
     }
@@ -7336,6 +7349,19 @@
         "prompt": "0.0000002298",
         "completion": "0.000008991",
         "input_cache_read": "0.00000017205"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "~moonshotai/kimi-pro-latest:tee",
+    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+    "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004"
       },
       "context_length": 1048576
     }
