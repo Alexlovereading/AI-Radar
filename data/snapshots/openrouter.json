@@ -1067,8 +1067,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.000000763952",
-        "completion": "0.0000015863",
+        "prompt": "0.00000074543",
+        "completion": "0.0000015099",
         "input_cache_read": "0.00000021"
       },
       "context_length": 1048576
@@ -4819,6 +4819,29 @@
     }
   },
   {
+    "id": "openai/gpt-6.2-cyber",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00004",
+        "completion": "0.0002",
+        "input_cache_read": "0.000002",
+        "input_cache_write": "0.00005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.00008",
+            "completion": "0.0003",
+            "input_cache_read": "0.000004",
+            "input_cache_write": "0.0001"
+          }
+        ]
+      },
+      "context_length": 1050000
+    }
+  },
+  {
     "id": "openai/gpt-6.2-sol",
     "name": "OpenAI: GPT-6.2 Sol",
     "url": "https://openrouter.ai/openai/gpt-6.2-sol",
@@ -5706,9 +5729,9 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
     "meta": {
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144
     }
