@@ -15833,6 +15833,48 @@
     ]
   },
   {
+    "key": "nvidianvidianemotron35decision8bnvfp4",
+    "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+        "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+        "detectedAt": "2026-12-21T22:44:44.668Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 4033,
+          "likes": 473
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
@@ -380326,6 +380368,20 @@
           "pipeline_tag": "image-to-image",
           "downloads": 28623,
           "likes": 422
+        }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "detectedAt": "2026-12-21T22:44:44.668Z",
+        "meta": {
+          "pipeline_tag": "image-to-image",
+          "downloads": 509410,
+          "likes": 1514
         }
       }
     ]
