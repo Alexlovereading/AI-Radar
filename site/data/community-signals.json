@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:11:11.716Z",
+  "generatedAt": "2026-12-21T10:25:25.902Z",
   "shanghaiDate": "2026-12-21",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 8,
+      "count": 12,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-antirez-ds4",
-      "name": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "stars": 25169,
-        "starsToday": 202,
-        "language": "C"
-      },
-      "detectedAt": "2026-12-21T10:11:09.175Z"
-    },
-    {
       "slug": "github-trending-debpalash-voicestudio",
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
@@ -123,11 +85,11 @@
       ],
       "meta": {
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "stars": 132229,
+        "stars": 132254,
         "starsToday": 659,
         "language": "Python"
       },
-      "detectedAt": "2026-12-21T10:11:09.179Z"
+      "detectedAt": "2026-12-21T10:25:23.580Z"
     },
     {
       "slug": "github-trending-fastrepl-anarlog",
@@ -161,11 +123,11 @@
       ],
       "meta": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 12083,
+        "stars": 12088,
         "starsToday": 533,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-21T10:11:09.178Z"
+      "detectedAt": "2026-12-21T10:25:23.581Z"
     },
     {
       "slug": "github-trending-leonxlnx-cinetic",
@@ -199,11 +161,11 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 7746,
+        "stars": 7757,
         "starsToday": 1369,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-21T10:11:09.173Z"
+      "detectedAt": "2026-12-21T10:25:23.306Z"
     },
     {
       "slug": "github-trending-openhackai-openhack",
@@ -237,11 +199,49 @@
       ],
       "meta": {
         "description": "The #1 Open Source Pentest Harness",
-        "stars": 3433,
+        "stars": 3444,
         "starsToday": 511,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-21T10:11:09.178Z"
+      "detectedAt": "2026-12-21T10:25:23.578Z"
+    },
+    {
+      "slug": "github-trending-affaan-m-ecc",
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "stars": 325953,
+        "starsToday": 630,
+        "language": "JavaScript"
+      },
+      "detectedAt": "2026-12-21T10:25:23.583Z"
     }
   ]
 }
