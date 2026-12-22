@@ -80572,6 +80572,38 @@
     "isRumor": false
   },
   {
+    "slug": "anthropicclaudeopus56batch",
+    "name": "Anthropic: Claude Opus 5.6 (batch)",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "anthropic/claude-opus-5.6:batch",
+    "score": 35,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "OpenRouter",
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "anthropicclaudesonnet56batch",
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "anthropic/claude-sonnet-5.6:batch",
+    "score": 35,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "OpenRouter",
+        "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
+      }
+    ],
+    "isRumor": true
+  },
+  {
     "slug": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "status": "public-preview",
@@ -83520,6 +83552,10 @@
     "score": 30,
     "lastVerified": "2026-12-22",
     "sources": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+      },
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
@@ -155355,6 +155391,22 @@
       {
         "label": "fal.ai",
         "url": "https://fal.run/microsoft/mai-transcribe-2/speech-to-text"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "scaledowntoolcallfast",
+    "name": "ScaleDown: Toolcall Fast",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "scaledown/toolcall-fast",
+    "score": 25,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "OpenRouter",
+        "url": "https://openrouter.ai/scaledown/toolcall-fast"
       }
     ],
     "isRumor": true

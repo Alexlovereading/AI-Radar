@@ -96,8 +96,8 @@
     "url": "https://openrouter.ai/amazon/ergo-1.0:batch",
     "meta": {
       "pricing": {
-        "prompt": "0.000000467",
-        "completion": "0.000001412",
+        "prompt": "0.00000047",
+        "completion": "0.000001467",
         "input_cache_read": "0.000000015"
       },
       "context_length": 1048576
@@ -617,6 +617,22 @@
     }
   },
   {
+    "id": "anthropic/claude-opus-5.6:batch",
+    "name": "Anthropic: Claude Opus 5.6 (batch)",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004"
+      },
+      "context_length": 1000000
+    }
+  },
+  {
     "id": "anthropic/claude-opus-5:batch",
     "name": "Anthropic: Claude Opus 5 (batch)",
     "url": "https://openrouter.ai/anthropic/claude-opus-5:batch",
@@ -740,6 +756,22 @@
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "input_cache_write_1h": "0.000004"
+      },
+      "context_length": 1000000
+    }
+  },
+  {
+    "id": "anthropic/claude-sonnet-5.6:batch",
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.00000125",
+        "input_cache_write_1h": "0.000002"
       },
       "context_length": 1000000
     }
@@ -1067,8 +1099,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000079444",
-        "completion": "0.0000015581",
+        "prompt": "0.0000007843",
+        "completion": "0.0000015734",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -1321,7 +1353,7 @@
     "meta": {
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000134",
+        "completion": "0.000000147",
         "input_cache_read": "0.000000002"
       },
       "context_length": 1048576
@@ -2212,9 +2244,9 @@
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "context_length": 262144
     }
@@ -6290,12 +6322,12 @@
     }
   },
   {
-    "id": "scaledown/toolcall-fast:free",
-    "name": "ScaleDown: Toolcall Fast (free)",
-    "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+    "id": "scaledown/toolcall-fast",
+    "name": "ScaleDown: Toolcall Fast",
+    "url": "https://openrouter.ai/scaledown/toolcall-fast",
     "meta": {
       "pricing": {
-        "prompt": "0",
+        "prompt": "0.00000004",
         "completion": "0"
       },
       "context_length": 100000
