@@ -372615,6 +372615,102 @@
     ]
   },
   {
+    "key": "mistral5flashmax",
+    "name": "Mistral 5 Flash (max)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Mistral 5 Flash (max)",
+        "name": "Mistral 5 Flash (max)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-22T10:26:37.549Z",
+        "meta": {
+          "organization": "mistral",
+          "license": "Mistral Ecosystem Open-Weight 5",
+          "rating": 1403.3853222109913,
+          "ratingLower": 1391.6247947456077,
+          "ratingUpper": 1415.1458496763748,
+          "voteCount": 3501,
+          "rank": 161,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-20"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mistral5nanomax",
+    "name": "Mistral 5 Nano (max)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Mistral 5 Nano (max)",
+        "name": "Mistral 5 Nano (max)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-22T10:26:37.549Z",
+        "meta": {
+          "organization": "mistral",
+          "license": "Mistral Ecosystem Open-Weight 5",
+          "rating": 1364.064223040831,
+          "ratingLower": 1352.0717894598233,
+          "ratingUpper": 1376.0566566218388,
+          "voteCount": 3479,
+          "rank": 210,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-20"
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,

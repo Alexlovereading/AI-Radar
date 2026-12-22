@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:10:33.603Z",
+  "generatedAt": "2026-12-22T10:26:53.520Z",
   "shanghaiDate": "2026-12-22",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 12,
+      "count": 10,
       "note": ""
     },
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-debpalash-voicestudio",
-      "name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "stars": 133814,
-        "starsToday": 1640,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-22T10:10:27.914Z"
-    },
-    {
       "slug": "github-trending-fastrepl-anarlog",
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
@@ -123,11 +85,11 @@
       ],
       "meta": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 12879,
+        "stars": 12883,
         "starsToday": 793,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T10:10:27.915Z"
+      "detectedAt": "2026-12-22T10:26:51.031Z"
     },
     {
       "slug": "github-trending-leonxlnx-cinetic",
@@ -161,11 +123,11 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 9719,
+        "stars": 9731,
         "starsToday": 1926,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T10:10:27.874Z"
+      "detectedAt": "2026-12-22T10:26:51.033Z"
     },
     {
       "slug": "github-trending-openhackai-openhack",
@@ -199,11 +161,11 @@
       ],
       "meta": {
         "description": "The #1 Open Source Pentest Harness",
-        "stars": 4529,
+        "stars": 4538,
         "starsToday": 1134,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T10:10:27.911Z"
+      "detectedAt": "2026-12-22T10:26:51.029Z"
     },
     {
       "slug": "github-trending-1jehuang-jcode",
@@ -237,11 +199,49 @@
       ],
       "meta": {
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "stars": 23592,
+        "stars": 23595,
         "starsToday": 442,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T10:10:27.918Z"
+      "detectedAt": "2026-12-22T10:26:51.030Z"
+    },
+    {
+      "slug": "github-trending-deepseek-ai-3fs",
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "stars": 11872,
+        "starsToday": 396,
+        "language": "C++"
+      },
+      "detectedAt": "2026-12-22T10:26:50.986Z"
     }
   ]
 }
