@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:47:27.811Z",
+  "generatedAt": "2026-12-22T07:10:56.555Z",
   "shanghaiDate": "2026-12-22",
   "sources": [
     {
@@ -54,6 +54,45 @@
   ],
   "items": [
     {
+      "slug": "hackernews-51002442",
+      "name": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 83,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 23,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51002442",
+        "points": 141,
+        "comments": 31,
+        "num_comments": 31,
+        "created_at": "2026-12-22T06:05:14Z"
+      },
+      "detectedAt": "2026-12-22T07:10:54.728Z"
+    },
+    {
       "slug": "github-trending-debpalash-voicestudio",
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
@@ -85,11 +124,11 @@
       ],
       "meta": {
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "stars": 133573,
+        "stars": 133608,
         "starsToday": 1640,
         "language": "Python"
       },
-      "detectedAt": "2026-12-22T06:47:25.487Z"
+      "detectedAt": "2026-12-22T07:10:54.076Z"
     },
     {
       "slug": "github-trending-fastrepl-anarlog",
@@ -123,11 +162,11 @@
       ],
       "meta": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 12767,
+        "stars": 12783,
         "starsToday": 793,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T06:47:25.488Z"
+      "detectedAt": "2026-12-22T07:10:54.077Z"
     },
     {
       "slug": "github-trending-leonxlnx-cinetic",
@@ -161,11 +200,11 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 9402,
+        "stars": 9438,
         "starsToday": 1926,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T06:47:25.459Z"
+      "detectedAt": "2026-12-22T07:10:54.049Z"
     },
     {
       "slug": "github-trending-openhackai-openhack",
@@ -199,11 +238,11 @@
       ],
       "meta": {
         "description": "The #1 Open Source Pentest Harness",
-        "stars": 4363,
+        "stars": 4379,
         "starsToday": 1134,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T06:47:25.485Z"
+      "detectedAt": "2026-12-22T07:10:54.075Z"
     },
     {
       "slug": "hackernews-50996047",
@@ -237,51 +276,12 @@
       ],
       "meta": {
         "hnUrl": "https://news.ycombinator.com/item?id=50996047",
-        "points": 635,
+        "points": 644,
         "comments": 238,
         "num_comments": 238,
         "created_at": "2026-12-21T19:52:37Z"
       },
-      "detectedAt": "2026-12-22T06:47:26.043Z"
-    },
-    {
-      "slug": "hackernews-51002442",
-      "name": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 71,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 11,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=51002442",
-        "points": 71,
-        "comments": 11,
-        "num_comments": 11,
-        "created_at": "2026-12-22T06:05:14Z"
-      },
-      "detectedAt": "2026-12-22T06:47:26.041Z"
+      "detectedAt": "2026-12-22T07:10:54.730Z"
     },
     {
       "slug": "github-trending-1jehuang-jcode",
@@ -315,11 +315,11 @@
       ],
       "meta": {
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "stars": 23538,
+        "stars": 23539,
         "starsToday": 442,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T06:47:25.490Z"
+      "detectedAt": "2026-12-22T07:10:54.079Z"
     }
   ]
 }
