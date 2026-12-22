@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:09:16.572Z",
+  "generatedAt": "2026-12-22T23:25:04.905Z",
   "shanghaiDate": "2026-12-23",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 13226,
+        "stars": 13233,
         "starsToday": 803,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T23:09:14.197Z"
+      "detectedAt": "2026-12-22T23:25:01.614Z"
     },
     {
       "slug": "github-trending-leonxlnx-cinetic",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 10380,
+        "stars": 10387,
         "starsToday": 1932,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T23:09:14.199Z"
+      "detectedAt": "2026-12-22T23:25:01.615Z"
     },
     {
       "slug": "github-trending-openhackai-openhack",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "The #1 Open Source Pentest Harness",
-        "stars": 4926,
+        "stars": 4938,
         "starsToday": 1088,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-22T23:09:14.195Z"
+      "detectedAt": "2026-12-22T23:25:01.611Z"
     },
     {
       "slug": "github-trending-1jehuang-jcode",
@@ -199,11 +199,11 @@
       ],
       "meta": {
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "stars": 23724,
+        "stars": 23725,
         "starsToday": 336,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-22T23:09:14.196Z"
+      "detectedAt": "2026-12-22T23:25:01.612Z"
     },
     {
       "slug": "github-trending-deepseek-ai-3fs",
@@ -237,11 +237,50 @@
       ],
       "meta": {
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "stars": 12107,
+        "stars": 12110,
         "starsToday": 568,
         "language": "C++"
       },
-      "detectedAt": "2026-12-22T23:09:14.157Z"
+      "detectedAt": "2026-12-22T23:25:01.568Z"
+    },
+    {
+      "slug": "hackernews-51014479",
+      "name": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 66,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 6,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51014479",
+        "points": 40,
+        "comments": 3,
+        "num_comments": 3,
+        "created_at": "2026-12-22T22:02:33Z"
+      },
+      "detectedAt": "2026-12-22T23:25:03.006Z"
     }
   ]
 }
