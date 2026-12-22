@@ -380861,6 +380861,44 @@
     ]
   },
   {
+    "key": "generalreasoningrelicy2k20bchat",
+    "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
+    "score": 30,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+        "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
+        "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+        "detectedAt": "2026-12-22T00:24:24.534Z",
+        "meta": {
+          "pipeline_tag": "text-generation",
+          "downloads": 2119,
+          "likes": 378
+        }
+      }
+    ]
+  },
+  {
     "key": "manokaran1916llama323bfooddeliverygguf",
     "name": "manokaran1916/llama-3.2-3b-food-delivery-gguf",
     "score": 25,
@@ -753565,6 +753603,36 @@
         "name": "Updating Claude’s constitution",
         "url": "https://www.anthropic.com/news/updating-claudes-constitution",
         "detectedAt": "2026-12-21T18:12:16.445Z",
+        "meta": {}
+      }
+    ]
+  },
+  {
+    "key": "pilotingaspeedlimitonaiselfimprovement",
+    "name": "Piloting a speed limit on AI self-improvement",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "routine update from a major lab"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "anthropic",
+        "sourceLabel": "Anthropic",
+        "category": "official-source",
+        "id": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "name": "Piloting a speed limit on AI self-improvement",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "detectedAt": "2026-12-22T00:24:31.897Z",
         "meta": {}
       }
     ]
