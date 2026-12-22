@@ -83875,6 +83875,10 @@
       {
         "label": "fal.ai",
         "url": "https://fal.run/fal-ai/ltx-2.3-quality/audio-to-video"
+      },
+      {
+        "label": "fal.ai",
+        "url": "https://fal.run/fal-ai/ltx-2.3-quality/image-to-video"
       }
     ],
     "isRumor": true
@@ -155283,6 +155287,54 @@
       {
         "label": "OpenRouter",
         "url": "https://openrouter.ai/subquadratic/subq-savant-1.5"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "maivoice21",
+    "name": "MAI-Voice-2.1",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "microsoft/mai-voice-2.1/text-to-speech",
+    "score": 25,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "fal.ai",
+        "url": "https://fal.run/microsoft/mai-voice-2.1/text-to-speech"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "maivoice21flash",
+    "name": "MAI-Voice-2.1-Flash",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "microsoft/mai-voice-2.1/flash/text-to-speech",
+    "score": 25,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "fal.ai",
+        "url": "https://fal.run/microsoft/mai-voice-2.1/flash/text-to-speech"
+      }
+    ],
+    "isRumor": true
+  },
+  {
+    "slug": "maitranscribe2",
+    "name": "MAI-Transcribe-2",
+    "status": "public-preview",
+    "developer": "unknown",
+    "officialModelId": "microsoft/mai-transcribe-2/speech-to-text",
+    "score": 25,
+    "lastVerified": "2026-12-22",
+    "sources": [
+      {
+        "label": "fal.ai",
+        "url": "https://fal.run/microsoft/mai-transcribe-2/speech-to-text"
       }
     ],
     "isRumor": true
