@@ -687569,6 +687569,27 @@
           "date": "2026-08-04T03:26:17.415Z",
           "updatedAt": "2026-10-20T22:28:13.367Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3/keyframes-to-video/draft",
+        "name": "Flux 3 Keyframes To Video Draft",
+        "url": "https://fal.run/blackforestlabs/flux-3/keyframes-to-video/draft",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "FLUX.3 is Black Forest Labs' frontier audio/video model. Generate fast, low-cost draft previews pinned to your keyframe images, with a reusable draft cache for full-quality enhancement.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform",
+            "lipsync"
+          ],
+          "date": "2026-08-04T03:26:17.415Z",
+          "updatedAt": "2026-10-20T22:28:13.367Z"
+        }
       }
     ]
   },
@@ -719433,6 +719454,28 @@
           "date": "2026-11-16T19:40:06.066Z",
           "updatedAt": "2026-12-04T23:04:25.127Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "speridlabs/iris-z",
+        "name": "Iris-Z Depth Estimation",
+        "url": "https://fal.run/speridlabs/iris-z",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Estimates relative depth from a single image with Iris-Z, a FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+          "status": "active",
+          "tags": [
+            "depth estimation",
+            "depth map",
+            "monocular depth",
+            "image to depth"
+          ],
+          "date": "2026-11-16T19:40:06.066Z",
+          "updatedAt": "2026-12-04T23:04:25.127Z"
+        }
       }
     ]
   },
@@ -743676,6 +743719,29 @@
           "date": "2026-10-28T07:04:54.004Z",
           "updatedAt": "2026-11-19T00:11:14.409Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "veed/dubbing",
+        "name": "VEED Dubbing Standard",
+        "url": "https://fal.run/veed/dubbing",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Dubs videos up to 10 minutes into 86 languages with cloned voices and lip-sync, preserving each speaker’s tone and emotion.",
+          "status": "active",
+          "tags": [
+            "dubbing",
+            "video translation",
+            "lip sync",
+            "voice cloning",
+            "multilingual"
+          ],
+          "date": "2026-10-28T07:04:54.004Z",
+          "updatedAt": "2026-11-19T00:11:14.409Z"
+        }
       }
     ]
   },
@@ -748842,6 +748908,30 @@
         "name": "HeyGen Avatar 6 Turbo Reference Video to Video",
         "url": "https://fal.run/heygen/avatar-6/turbo/ref-video-to-video",
         "detectedAt": "2026-12-15T11:12:41.527Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, animates an animated or illustrated character from a reference video into a talking video lip-synced to a supplied speech track, with an optional reference photo of the same character. Videos of real people are not supported. Output is 1080p or 2K.",
+          "status": "active",
+          "tags": [
+            "heygen",
+            "avatar",
+            "talking-avatar",
+            "lip-sync",
+            "video-to-video",
+            "turbo"
+          ],
+          "date": "2026-11-16T19:51:35.142Z",
+          "updatedAt": "2026-11-25T03:23:38.726Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "heygen/avatar-6/turbo/ref-video-to-video",
+        "name": "HeyGen Avatar 6 Turbo Reference Video to Video",
+        "url": "https://fal.run/heygen/avatar-6/turbo/ref-video-to-video",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
         "meta": {
           "category": "video-to-video",
           "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, animates an animated or illustrated character from a reference video into a talking video lip-synced to a supplied speech track, with an optional reference photo of the same character. Videos of real people are not supported. Output is 1080p or 2K.",
@@ -754854,6 +754944,213 @@
     ]
   },
   {
+    "key": "ideogram46layerize",
+    "name": "Ideogram 4.6 Layerize",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "ideogram/v4.6/layerize",
+        "name": "Ideogram 4.6 Layerize",
+        "url": "https://fal.run/ideogram/v4.6/layerize",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and positioning data for recompositing the layers.",
+          "status": "active",
+          "tags": [
+            "image-to-image",
+            "layer-separation",
+            "ideogram"
+          ],
+          "date": "2026-12-22T09:05:32.315Z",
+          "updatedAt": "2026-12-22T17:43:23.897Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mirelosfx21texttoaudio",
+    "name": "Mirelo SFX 2.1 (Text to Audio)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/text-to-audio",
+        "name": "Mirelo SFX 2.1 (Text to Audio)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/text-to-audio",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generates stereo sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request. Mono at /mono.",
+          "status": "active",
+          "tags": [
+            "text-to-audio",
+            "sound-effects",
+            "ambience",
+            "stereo"
+          ],
+          "date": "2026-12-11T11:39:38.239Z",
+          "updatedAt": "2026-12-22T17:00:11.448Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mirelosfx21videotoaudio",
+    "name": "Mirelo SFX 2.1 (Video to Audio)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/video-to-audio",
+        "name": "Mirelo SFX 2.1 (Video to Audio)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/video-to-audio",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "video-to-audio",
+          "description": "Generates synchronized stereo sound effects for a video as audio files, placed left and right with what is on screen, with speech preserved or separated. Mono at /mono.",
+          "status": "active",
+          "tags": [
+            "video-to-audio",
+            "sound-effects",
+            "foley",
+            "stereo",
+            "speech-aware"
+          ],
+          "date": "2026-12-11T11:38:41.549Z",
+          "updatedAt": "2026-12-22T17:00:22.855Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "veedfabric20",
+    "name": "VEED Fabric 2.0",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "veed/fabric-2.0",
+        "name": "VEED Fabric 2.0",
+        "url": "https://fal.run/veed/fabric-2.0",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long.",
+          "status": "active",
+          "tags": [
+            "lipsync",
+            "avatar"
+          ],
+          "date": "2026-12-22T17:37:52.860Z",
+          "updatedAt": "2026-12-22T19:44:37.982Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mirelosfx21texttoaudiomono",
+    "name": "Mirelo SFX 2.1 (Text to Audio, Mono)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/text-to-audio/mono",
+        "name": "Mirelo SFX 2.1 (Text to Audio, Mono)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/text-to-audio/mono",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generates mono sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request.",
+          "status": "active",
+          "tags": [
+            "text-to-audio",
+            "sound-effects",
+            "ambience"
+          ],
+          "date": "2026-12-11T11:39:45.704Z",
+          "updatedAt": "2026-12-22T17:00:36.678Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -757387,6 +757684,23 @@
           "date": "2026-01-17T00:10:10.940Z",
           "updatedAt": "2026-11-12T03:23:20.470Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2-klein-9b-base-trainer",
+        "name": "FLUX 2 [klein] 9b Base Trainer",
+        "url": "https://fal.run/fal-ai/flux-2-klein-9b-base-trainer",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "training",
+          "description": "Fine-tune FLUX.2 [klein] 9B from Black Forest Labs with custom datasets. Create specialized LoRA adaptations for specific editing tasks.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-01-17T00:10:10.940Z",
+          "updatedAt": "2026-11-12T03:23:20.470Z"
+        }
       }
     ]
   },
@@ -757674,6 +757988,26 @@
           ],
           "date": "2025-11-25T19:50:48.195Z",
           "updatedAt": "2026-04-21T17:46:41.345Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2-lora-gallery/apartment-staging",
+        "name": "Flux 2 Lora Gallery",
+        "url": "https://fal.run/fal-ai/flux-2-lora-gallery/apartment-staging",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Virtually furnishes an empty apartment",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-11-25T19:29:04.658Z",
+          "updatedAt": "2026-11-19T00:23:34.330Z"
         }
       }
     ]
@@ -759801,6 +760135,25 @@
         "name": "V2.6",
         "url": "https://fal.run/wan/v2.6/reference-to-video/flash",
         "detectedAt": "2026-12-19T11:24:59.412Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Wan 2.6 reference-to-video flash model.",
+          "status": "active",
+          "tags": [
+            "reference-to-video"
+          ],
+          "date": "2026-02-06T18:01:37.773Z",
+          "updatedAt": "2026-10-20T22:40:58.009Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "wan/v2.6/reference-to-video/flash",
+        "name": "V2.6",
+        "url": "https://fal.run/wan/v2.6/reference-to-video/flash",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
         "meta": {
           "category": "video-to-video",
           "description": "Wan 2.6 reference-to-video flash model.",
@@ -770717,6 +771070,26 @@
           "date": "2025-04-09T19:56:33.112Z",
           "updatedAt": "2026-10-20T22:01:09.957Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/finegrain-eraser",
+        "name": "Finegrain Eraser",
+        "url": "https://fal.run/fal-ai/finegrain-eraser",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Finegrain Eraser removes objects—along with their shadows, reflections, and lighting artifacts—using only natural language, seamlessly filling the scene with contextually accurate content.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2025-04-09T19:56:33.112Z",
+          "updatedAt": "2026-10-20T22:01:09.957Z"
+        }
       }
     ]
   },
@@ -773519,6 +773892,26 @@
         "name": "Vidu",
         "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
         "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+          "status": "active",
+          "tags": [
+            "images-to-imag",
+            "reference-to-image"
+          ],
+          "date": "2025-12-02T15:15:16.476Z",
+          "updatedAt": "2026-10-20T22:22:16.477Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q2/reference-to-image",
+        "name": "Vidu",
+        "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
         "meta": {
           "category": "image-to-image",
           "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
@@ -787087,6 +787480,27 @@
           "date": "2025-02-21T00:00:00.000Z",
           "updatedAt": "2026-01-26T21:44:25.963Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nafnet/denoise",
+        "name": "NAFNet-denoise",
+        "url": "https://fal.run/fal-ai/nafnet/denoise",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
+          "status": "active",
+          "tags": [
+            "image-restoration",
+            "deblur",
+            "denoise"
+          ],
+          "date": "2025-02-21T00:00:00.000Z",
+          "updatedAt": "2026-01-26T21:44:25.963Z"
+        }
       }
     ]
   },
@@ -788335,6 +788749,26 @@
         "name": "Ideogram V2A Turbo",
         "url": "https://fal.run/fal-ai/ideogram/v2a/turbo",
         "detectedAt": "2026-12-21T11:25:16.229Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Accelerated image generation with Ideogram V2A Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
+          "status": "active",
+          "tags": [
+            "realism",
+            "typography"
+          ],
+          "date": "2025-02-27T00:00:00.000Z",
+          "updatedAt": "2026-06-24T11:35:45.159Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ideogram/v2a/turbo",
+        "name": "Ideogram V2A Turbo",
+        "url": "https://fal.run/fal-ai/ideogram/v2a/turbo",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
         "meta": {
           "category": "text-to-image",
           "description": "Accelerated image generation with Ideogram V2A Turbo. Create high-quality visuals, posters, and logos with enhanced speed while maintaining Ideogram's signature quality.",
@@ -793596,6 +794030,25 @@
           "date": "2026-01-26T17:16:21.492Z",
           "updatedAt": "2026-10-20T22:35:56.815Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v5.6/image-to-video",
+        "name": "PixVerse V5.6 Image To Video",
+        "url": "https://fal.run/fal-ai/pixverse/v5.6/image-to-video",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Use the latest pixverse v5.6 model to turn your texts and images into amazing videos.",
+          "status": "active",
+          "tags": [
+            "image-to-video"
+          ],
+          "date": "2026-01-26T17:16:21.492Z",
+          "updatedAt": "2026-12-09T22:36:22.915Z"
+        }
       }
     ]
   },
@@ -797482,6 +797935,26 @@
         "name": "Object Removal",
         "url": "https://fal.run/fal-ai/object-removal/bbox",
         "detectedAt": "2026-11-29T11:24:40.992Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Removes box-selected objects and their visual effects, seamlessly reconstructing the scene with contextually appropriate content.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2025-06-16T20:15:04.257Z",
+          "updatedAt": "2026-01-26T21:43:26.885Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/object-removal/bbox",
+        "name": "Object Removal",
+        "url": "https://fal.run/fal-ai/object-removal/bbox",
+        "detectedAt": "2026-12-23T11:44:35.678Z",
         "meta": {
           "category": "image-to-image",
           "description": "Removes box-selected objects and their visual effects, seamlessly reconstructing the scene with contextually appropriate content.",
