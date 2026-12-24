@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:45:01.063Z",
+  "generatedAt": "2026-12-24T11:09:33.664Z",
   "shanghaiDate": "2026-12-24",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "note": ""
     },
     {
@@ -54,6 +54,120 @@
   ],
   "items": [
     {
+      "slug": "github-trending-f-prompts-chat",
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 81,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 22,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "stars": 180748,
+        "starsToday": 146,
+        "language": "MDX"
+      },
+      "detectedAt": "2026-12-24T11:09:30.881Z"
+    },
+    {
+      "slug": "github-trending-fastrepl-anarlog",
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 75,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 26,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "stars": 13894,
+        "starsToday": 640,
+        "language": "Rust"
+      },
+      "detectedAt": "2026-12-24T11:09:30.883Z"
+    },
+    {
+      "slug": "github-trending-berriai-litellm",
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 71,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 12,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "stars": 65658,
+        "starsToday": 80,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-24T11:09:30.883Z"
+    },
+    {
       "slug": "github-trending-alibaba-open-code-review",
       "name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
@@ -85,11 +199,11 @@
       ],
       "meta": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 60618,
+        "stars": 60623,
         "starsToday": 414,
         "language": "Go"
       },
-      "detectedAt": "2026-12-24T10:44:58.747Z"
+      "detectedAt": "2026-12-24T11:09:30.882Z"
     },
     {
       "slug": "github-trending-earendil-works-pi",
@@ -123,125 +237,11 @@
       ],
       "meta": {
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "stars": 129154,
+        "stars": 129160,
         "starsToday": 526,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-24T10:44:58.747Z"
-    },
-    {
-      "slug": "github-trending-kalil0321-reverse-api-engineer",
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "stars": 9201,
-        "starsToday": 851,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-24T10:44:58.746Z"
-    },
-    {
-      "slug": "github-trending-appwrite-appwrite",
-      "name": "appwrite/appwrite",
-      "url": "https://github.com/appwrite/appwrite",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 50,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 5,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-        "stars": 59328,
-        "starsToday": 34,
-        "language": "TypeScript"
-      },
-      "detectedAt": "2026-12-24T10:44:58.747Z"
-    },
-    {
-      "slug": "github-trending-keycloak-keycloak",
-      "name": "keycloak/keycloak",
-      "url": "https://github.com/keycloak/keycloak",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 48,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 3,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Open Source Identity and Access Management For Modern Applications and Services",
-        "stars": 38718,
-        "starsToday": 23,
-        "language": "Java"
-      },
-      "detectedAt": "2026-12-24T10:44:58.746Z"
+      "detectedAt": "2026-12-24T11:09:30.879Z"
     }
   ]
 }
