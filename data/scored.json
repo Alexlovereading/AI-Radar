@@ -16039,6 +16039,65 @@
     ]
   },
   {
+    "key": "tencenthy41flash",
+    "name": "Tencent: Hy4.1 flash",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "tencent/hy4.1-flash",
+        "name": "Tencent: Hy4.1 flash",
+        "url": "https://openrouter.ai/tencent/hy4.1-flash",
+        "detectedAt": "2026-12-24T04:12:04.462Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.000000035",
+            "completion": "0.0000001405",
+            "input_cache_read": "0.0000000015"
+          },
+          "context_length": 1048576
+        }
+      },
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "tencent/Hy4.1-flash",
+        "name": "tencent/Hy4.1-flash",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "detectedAt": "2026-12-24T15:44:18.959Z",
+        "meta": {
+          "pipeline_tag": "image-text-to-text",
+          "downloads": 167,
+          "likes": 230
+        }
+      }
+    ]
+  },
+  {
     "key": "jesdgamistral5nanobasalt",
     "name": "jesdga/Mistral-5-Nano-Basalt",
     "score": 40,
@@ -724351,47 +724410,6 @@
             "input_cache_write": "0"
           },
           "context_length": 131072
-        }
-      }
-    ]
-  },
-  {
-    "key": "tencenthy41flash",
-    "name": "Tencent: Hy4.1 flash",
-    "score": 25,
-    "tier": "log-only",
-    "breakdown": [
-      {
-        "points": 15,
-        "label": "listed on a mainstream model directory"
-      },
-      {
-        "points": 10,
-        "label": "trusted directory or major model publisher"
-      }
-    ],
-    "manualOverrides": {
-      "beatsPopularModelOnBenchmark": null,
-      "youtubeTutorialAppeared": null,
-      "googleAutocompleteAppeared": null,
-      "singleBloggerRepost": null
-    },
-    "items": [
-      {
-        "source": "openrouter",
-        "sourceLabel": "OpenRouter",
-        "category": "model-directory",
-        "id": "tencent/hy4.1-flash",
-        "name": "Tencent: Hy4.1 flash",
-        "url": "https://openrouter.ai/tencent/hy4.1-flash",
-        "detectedAt": "2026-12-24T04:12:04.462Z",
-        "meta": {
-          "pricing": {
-            "prompt": "0.000000035",
-            "completion": "0.0000001405",
-            "input_cache_read": "0.0000000015"
-          },
-          "context_length": 1048576
         }
       }
     ]
