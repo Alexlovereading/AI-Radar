@@ -16039,6 +16039,48 @@
     ]
   },
   {
+    "key": "jesdgamistral5nanobasalt",
+    "name": "jesdga/Mistral-5-Nano-Basalt",
+    "score": 40,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 15,
+        "label": "strong measured adoption or engagement"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "jesdga/Mistral-5-Nano-Basalt",
+        "name": "jesdga/Mistral-5-Nano-Basalt",
+        "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+        "detectedAt": "2026-12-24T11:44:37.659Z",
+        "meta": {
+          "pipeline_tag": null,
+          "downloads": 800162,
+          "likes": 420
+        }
+      }
+    ]
+  },
+  {
     "key": "ling30flashfinfree",
     "name": "Ling 3.0 Flash Fin (free)",
     "score": 35,
@@ -748906,6 +748948,28 @@
           "date": "2026-11-17T10:02:04.997Z",
           "updatedAt": "2026-11-20T21:13:45.485Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4/long-image",
+        "name": "Kling Image V4 Long Image",
+        "url": "https://fal.run/kling/v4/long-image",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Generates long-form visual designs for webpages and ecommerce from a text prompt, with optional reference images and controls for length and resolution.",
+          "status": "active",
+          "tags": [
+            "text-to-image",
+            "long-image",
+            "webpage",
+            "ecommerce"
+          ],
+          "date": "2026-11-17T10:02:04.997Z",
+          "updatedAt": "2026-11-20T21:13:45.485Z"
+        }
       }
     ]
   },
@@ -749901,6 +749965,28 @@
           ],
           "date": "2026-11-18T17:56:03.839Z",
           "updatedAt": "2026-11-18T20:23:55.284Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "hyper3d/lowpoly/mesh-to-3d",
+        "name": "Hyper3D Low Poly Mesh to 3D",
+        "url": "https://fal.run/hyper3d/lowpoly/mesh-to-3d",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "3d-to-3d",
+          "description": "Hyper3D Low Poly converts existing high-poly models into low-poly meshes with triangle or quad topology, optionally projecting and baking the original textures onto the resulting mesh.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "low-poly",
+            "retopology",
+            "mesh-simplification"
+          ],
+          "date": "2026-11-18T17:56:03.839Z",
+          "updatedAt": "2026-11-24T03:23:38.429Z"
         }
       }
     ]
@@ -755374,6 +755460,170 @@
     ]
   },
   {
+    "key": "kling45previewreferencetovideo",
+    "name": "Kling 4.5 Preview Reference to Video",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4.5-preview/reference-to-video",
+        "name": "Kling 4.5 Preview Reference to Video",
+        "url": "https://fal.run/kling/v4.5-preview/reference-to-video",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Kling 4.5 Preview combines up to nine reference images into a composite first frame and generates 3 to 45 seconds of video at 1080p or in 480p Draft Mode.",
+          "status": "active",
+          "tags": [
+            "reference-to-video",
+            "image-to-video",
+            "draft-mode",
+            "kling"
+          ],
+          "date": "2026-12-21T16:28:54.628Z",
+          "updatedAt": "2026-12-23T19:34:55.386Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "comfytatamiimagetomaterial",
+    "name": "Comfy Tatami Image-to-Material",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "comfy-org/tatami/image-to-material",
+        "name": "Comfy Tatami Image-to-Material",
+        "url": "https://fal.run/comfy-org/tatami/image-to-material",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Predict PBR materials from images using Comfy's Tatami",
+          "status": "active",
+          "tags": [],
+          "date": "2026-12-23T01:46:59.978Z",
+          "updatedAt": "2026-12-23T02:58:39.389Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mirelosfx21videotovideo",
+    "name": "Mirelo SFX 2.1 (Video to Video)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/video-to-video",
+        "name": "Mirelo SFX 2.1 (Video to Video)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/video-to-video",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Adds synchronized stereo sound effects to a video, placed left and right with what is on screen, and returns the video with the sound mixed in. Mono at /mono.",
+          "status": "active",
+          "tags": [
+            "video-to-video",
+            "sound-effects",
+            "foley",
+            "stereo",
+            "speech-aware"
+          ],
+          "date": "2026-12-11T11:39:19.908Z",
+          "updatedAt": "2026-12-22T17:00:29.798Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mirelosfx21videotoaudiomono",
+    "name": "Mirelo SFX 2.1 (Video to Audio, Mono)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/video-to-audio/mono",
+        "name": "Mirelo SFX 2.1 (Video to Audio, Mono)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/video-to-audio/mono",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "video-to-audio",
+          "description": "Generates synchronized mono sound effects for a video as audio files, with speech preserved or separated.",
+          "status": "active",
+          "tags": [
+            "video-to-audio",
+            "sound-effects",
+            "foley",
+            "speech-aware"
+          ],
+          "date": "2026-12-11T11:39:02.565Z",
+          "updatedAt": "2026-12-22T17:00:44.073Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -759653,6 +759903,26 @@
         "name": "Qwen 3 TTS - Clone Voice [0.6B]",
         "url": "https://fal.run/fal-ai/qwen-3-tts/clone-voice/0.6b",
         "detectedAt": "2026-11-15T11:44:16.318Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Clone your voices using Qwen3-TTS Clone-Voice model with zero shot cloning capabilities and use it on text-to-speech models to create speeches of yours!",
+          "status": "active",
+          "tags": [
+            "clone-voice",
+            "voice-clone"
+          ],
+          "date": "2026-01-26T16:19:27.641Z",
+          "updatedAt": "2026-04-21T17:53:20.359Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/qwen-3-tts/clone-voice/0.6b",
+        "name": "Qwen 3 TTS - Clone Voice [0.6B]",
+        "url": "https://fal.run/fal-ai/qwen-3-tts/clone-voice/0.6b",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
         "meta": {
           "category": "audio-to-audio",
           "description": "Clone your voices using Qwen3-TTS Clone-Voice model with zero shot cloning capabilities and use it on text-to-speech models to create speeches of yours!",
@@ -766003,6 +766273,101 @@
           ],
           "date": "2025-05-06T16:11:12.334Z",
           "updatedAt": "2026-10-20T22:20:23.241Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "minimaximagesubjectreference",
+    "name": "Minimax Image Subject Reference",
+    "score": 5,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/minimax/image-01/subject-reference",
+        "name": "Minimax Image Subject Reference",
+        "url": "https://fal.run/fal-ai/minimax/image-01/subject-reference",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Generate images from text and a reference image using MiniMax Image-01 for consistent character appearance.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-05-06T16:14:51.517Z",
+          "updatedAt": "2026-04-21T17:52:06.465Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "minimaxhailuoaimusicv15",
+    "name": "MiniMax (Hailuo AI) Music v1.5",
+    "score": 5,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/minimax-music/v1.5",
+        "name": "MiniMax (Hailuo AI) Music v1.5",
+        "url": "https://fal.run/fal-ai/minimax-music/v1.5",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generate music from text prompts using the MiniMax model, which leverages advanced AI techniques to create high-quality, diverse musical compositions.",
+          "status": "active",
+          "tags": [
+            "music"
+          ],
+          "date": "2025-09-11T22:14:58.124Z",
+          "updatedAt": "2026-06-24T11:34:22.087Z"
         }
       }
     ]
@@ -774146,6 +774511,25 @@
           "date": "2025-12-02T15:15:16.476Z",
           "updatedAt": "2026-10-20T22:22:16.477Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q2/image-to-video/pro",
+        "name": "Vidu",
+        "url": "https://fal.run/fal-ai/vidu/q2/image-to-video/pro",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Use the latest Vidu Q2 models which much more better quality and control on your videos.",
+          "status": "active",
+          "tags": [
+            "image-to-video"
+          ],
+          "date": "2025-10-24T09:11:00.692Z",
+          "updatedAt": "2026-10-20T22:36:43.240Z"
+        }
       }
     ]
   },
@@ -775417,6 +775801,27 @@
             "style-transfer"
           ],
           "date": "2026-05-25T09:35:48.838Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/stable-audio-3/small/music/audio-to-audio",
+        "name": "Stable Audio 3",
+        "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-to-audio",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Stable Audio 3 Small Music audio-to-audio is a 459 million parameter latent diffusion model that transforms input music into new variations up to 2 minutes guided by text prompts.",
+          "status": "active",
+          "tags": [
+            "music",
+            "style-transfer",
+            "remix"
+          ],
+          "date": "2026-05-22T15:47:07.213Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
       }
@@ -794774,6 +795179,23 @@
           "date": "2025-11-28T16:14:11.401Z",
           "updatedAt": "2026-12-02T11:20:40.716Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "veed/video-background-removal/green-screen",
+        "name": "Video Background Removal",
+        "url": "https://fal.run/veed/video-background-removal/green-screen",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges.",
+          "status": "active",
+          "tags": [],
+          "date": "2025-11-28T16:14:11.401Z",
+          "updatedAt": "2026-12-02T11:20:40.716Z"
+        }
       }
     ]
   },
@@ -798760,6 +799182,23 @@
           "date": "2025-05-01T16:02:45.350Z",
           "updatedAt": "2026-10-20T22:04:14.072Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ideogram/v3/replace-background",
+        "name": "Ideogram Replace Background",
+        "url": "https://fal.run/fal-ai/ideogram/v3/replace-background",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Replace backgrounds existing images with Ideogram V3's replace background feature. Create variations and adaptations while preserving core elements and adding new creative directions through prompt guidance.",
+          "status": "active",
+          "tags": [],
+          "date": "2025-05-01T16:02:45.350Z",
+          "updatedAt": "2026-10-20T22:04:14.072Z"
+        }
       }
     ]
   },
@@ -800880,6 +801319,50 @@
           ],
           "date": "2026-04-16T10:33:09.225Z",
           "updatedAt": "2026-04-28T16:39:35.437Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "moondreamnext",
+    "name": "MoonDreamNext",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/moondream-next",
+        "name": "MoonDreamNext",
+        "url": "https://fal.run/fal-ai/moondream-next",
+        "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "vision",
+          "description": "MoonDreamNext is a multimodal vision-language model for captioning, gaze detection, bbox detection, point detection, and more.",
+          "status": "active",
+          "tags": [
+            "multimodal",
+            "vision"
+          ],
+          "date": "2025-01-09T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:52:20.169Z"
         }
       }
     ]
