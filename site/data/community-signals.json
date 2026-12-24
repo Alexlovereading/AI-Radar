@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:17:24.652Z",
+  "generatedAt": "2026-12-24T06:35:11.892Z",
   "shanghaiDate": "2026-12-24",
   "sources": [
     {
@@ -48,7 +48,7 @@
       "key": "google-trends",
       "label": "Google Trends",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     }
   ],
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 60517,
+        "stars": 60530,
         "starsToday": 414,
         "language": "Go"
       },
-      "detectedAt": "2026-12-24T06:17:19.524Z"
+      "detectedAt": "2026-12-24T06:35:09.289Z"
     },
     {
       "slug": "github-trending-earendil-works-pi",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "stars": 129076,
+        "stars": 129082,
         "starsToday": 526,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-24T06:17:19.523Z"
+      "detectedAt": "2026-12-24T06:35:09.288Z"
     },
     {
       "slug": "github-trending-kalil0321-reverse-api-engineer",
@@ -161,11 +161,53 @@
       ],
       "meta": {
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "stars": 8931,
+        "stars": 8952,
         "starsToday": 851,
         "language": "Python"
       },
-      "detectedAt": "2026-12-24T06:17:19.522Z"
+      "detectedAt": "2026-12-24T06:35:09.287Z"
+    },
+    {
+      "slug": "google-trends-anthropic-claude-opus-5-6",
+      "name": "anthropic claude opus 5.6",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends",
+      "score": 58,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 0,
+          "label": "当天热度"
+        },
+        {
+          "points": 8,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "approxTraffic": 500,
+        "approxTrafficRaw": "500+",
+        "pubDate": "Wed, 23 Dec 2026 21:30:00 -0800",
+        "relatedNews": [
+          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "Scoop: Anthropic's AI pause isn't actually slowing it down",
+          "Claude is refusing to do a ton of math now"
+        ]
+      },
+      "detectedAt": "2026-12-24T06:35:11.888Z"
     },
     {
       "slug": "github-trending-appwrite-appwrite",
@@ -199,11 +241,11 @@
       ],
       "meta": {
         "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-        "stars": 59288,
+        "stars": 59292,
         "starsToday": 34,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-24T06:17:19.524Z"
+      "detectedAt": "2026-12-24T06:35:09.288Z"
     },
     {
       "slug": "github-trending-keycloak-keycloak",
@@ -237,11 +279,11 @@
       ],
       "meta": {
         "description": "Open Source Identity and Access Management For Modern Applications and Services",
-        "stars": 38661,
+        "stars": 38667,
         "starsToday": 23,
         "language": "Java"
       },
-      "detectedAt": "2026-12-24T06:17:19.521Z"
+      "detectedAt": "2026-12-24T06:35:09.286Z"
     }
   ]
 }
