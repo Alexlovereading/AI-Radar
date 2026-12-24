@@ -1112,9 +1112,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "meta": {
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
+        "input_cache_read": "0.000000022",
         "overrides": [
           {
             "utc_days": [
@@ -3251,9 +3251,9 @@
     "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.000002",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000006"
       },
       "context_length": 262144
     }
@@ -6372,9 +6372,22 @@
     "url": "https://openrouter.ai/tencent/hy4-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.000000281",
-        "input_cache_read": "0.000000003"
+        "prompt": "0.000000035",
+        "completion": "0.0000001405",
+        "input_cache_read": "0.0000000015"
+      },
+      "context_length": 1048576
+    }
+  },
+  {
+    "id": "tencent/hy4.1-flash",
+    "name": "Tencent: Hy4.1 flash",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash",
+    "meta": {
+      "pricing": {
+        "prompt": "0.000000035",
+        "completion": "0.0000001405",
+        "input_cache_read": "0.0000000015"
       },
       "context_length": 1048576
     }
@@ -7211,9 +7224,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
+        "input_cache_read": "0.000000022",
         "overrides": [
           {
             "utc_days": [
