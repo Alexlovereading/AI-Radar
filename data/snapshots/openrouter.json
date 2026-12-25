@@ -1177,9 +1177,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
     "meta": {
       "pricing": {
-        "prompt": "0.000000013",
-        "completion": "0.00000021",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576
     }
@@ -6173,18 +6173,6 @@
     }
   },
   {
-    "id": "scaledown/toolcall-fast",
-    "name": "ScaleDown: Toolcall Fast",
-    "url": "https://openrouter.ai/scaledown/toolcall-fast",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0"
-      },
-      "context_length": 100000
-    }
-  },
-  {
     "id": "scaledown/toolcall:free",
     "name": "ScaleDown: Toolcall (free)",
     "url": "https://openrouter.ai/scaledown/toolcall:free",
@@ -7104,9 +7092,9 @@
     "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
     "meta": {
       "pricing": {
-        "prompt": "0.000000013",
-        "completion": "0.00000021",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576
     }
