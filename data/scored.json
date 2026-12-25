@@ -6226,6 +6226,110 @@
     ]
   },
   {
+    "key": "claudeopus56medium",
+    "name": "Claude Opus 5.6 (Medium)",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Claude Opus 5.6 (Medium)",
+        "name": "Claude Opus 5.6 (Medium)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-25T04:12:28.405Z",
+        "meta": {
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1467.8655967440927,
+          "ratingLower": 1456.2534186045543,
+          "ratingUpper": 1479.4777748836311,
+          "voteCount": 3081,
+          "rank": 40,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-24"
+        }
+      }
+    ]
+  },
+  {
+    "key": "claudesonnet56medium",
+    "name": "Claude Sonnet 5.6 (Medium)",
+    "score": 55,
+    "tier": "launch-today",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": 20,
+        "label": "strong LM Arena rank backed by substantial votes"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "lmarena",
+        "sourceLabel": "LM Arena",
+        "category": "model-directory",
+        "id": "Claude Sonnet 5.6 (Medium)",
+        "name": "Claude Sonnet 5.6 (Medium)",
+        "url": "https://lmarena.ai/leaderboard",
+        "detectedAt": "2026-12-25T04:12:28.406Z",
+        "meta": {
+          "organization": "anthropic",
+          "license": "Proprietary",
+          "rating": 1458.405820841722,
+          "ratingLower": 1446.6910418215327,
+          "ratingUpper": 1470.1205998619112,
+          "voteCount": 3078,
+          "rank": 49,
+          "category": "overall",
+          "leaderboardPublishDate": "2026-12-24"
+        }
+      }
+    ]
+  },
+  {
     "key": "deepseekaideepseekv4flash0731",
     "name": "deepseek-ai/DeepSeek-V4-Flash-0731",
     "score": 50,
