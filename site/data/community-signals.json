@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:10:31.209Z",
+  "generatedAt": "2026-12-25T10:24:57.706Z",
   "shanghaiDate": "2026-12-25",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 10,
+      "count": 7,
       "note": ""
     },
     {
@@ -54,82 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-f-prompts-chat",
-      "name": "f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 78,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 19,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 181439,
-        "starsToday": 127,
-        "language": "MDX"
-      },
-      "detectedAt": "2026-12-25T10:10:28.597Z"
-    },
-    {
-      "slug": "github-trending-fastrepl-anarlog",
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "stars": 14377,
-        "starsToday": 373,
-        "language": "Rust"
-      },
-      "detectedAt": "2026-12-25T10:10:28.599Z"
-    },
-    {
       "slug": "github-trending-berriai-litellm",
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
@@ -161,11 +85,11 @@
       ],
       "meta": {
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-        "stars": 65906,
+        "stars": 65908,
         "starsToday": 75,
         "language": "Python"
       },
-      "detectedAt": "2026-12-25T10:10:28.598Z"
+      "detectedAt": "2026-12-25T10:24:55.283Z"
     },
     {
       "slug": "github-trending-alibaba-open-code-review",
@@ -199,16 +123,16 @@
       ],
       "meta": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 61048,
+        "stars": 61051,
         "starsToday": 444,
         "language": "Go"
       },
-      "detectedAt": "2026-12-25T10:10:28.598Z"
+      "detectedAt": "2026-12-25T10:24:55.280Z"
     },
     {
-      "slug": "github-trending-earendil-works-pi",
-      "name": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
+      "slug": "github-trending-ccch1mneyyy-dsh-go",
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -236,12 +160,88 @@
         }
       ],
       "meta": {
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "stars": 129594,
-        "starsToday": 422,
-        "language": "TypeScript"
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "stars": 76266,
+        "starsToday": 2386,
+        "language": "Dart"
       },
-      "detectedAt": "2026-12-25T10:10:28.594Z"
+      "detectedAt": "2026-12-25T10:24:55.059Z"
+    },
+    {
+      "slug": "github-trending-google-gemini-demolab",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "stars": 9747,
+        "starsToday": 560,
+        "language": "JavaScript"
+      },
+      "detectedAt": "2026-12-25T10:24:55.279Z"
+    },
+    {
+      "slug": "github-trending-kalil0321-reverse-api-engineer",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "stars": 10696,
+        "starsToday": 986,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-25T10:24:55.282Z"
     }
   ]
 }
