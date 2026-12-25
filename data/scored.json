@@ -717703,6 +717703,27 @@
           "date": "2026-10-26T19:01:29.560Z",
           "updatedAt": "2026-11-19T00:13:49.663Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3/klein/base/trainer/edit",
+        "name": "FLUX 3 Klein Edit LoRA Trainer",
+        "url": "https://fal.run/blackforestlabs/flux-3/klein/base/trainer/edit",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "training",
+          "description": "Fine-tune FLUX 3 Image Klein on before/after image pairs to teach it a custom edit, with up to 10 input images per pair.",
+          "status": "active",
+          "tags": [
+            "flux",
+            "lora",
+            "fine-tuning"
+          ],
+          "date": "2026-10-26T19:01:29.560Z",
+          "updatedAt": "2026-11-19T00:13:49.663Z"
+        }
       }
     ]
   },
@@ -719714,6 +719735,28 @@
           ],
           "date": "2026-11-16T19:48:00.383Z",
           "updatedAt": "2026-11-16T20:41:38.617Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "speridlabs/iris-z/small",
+        "name": "Iris-Z Small Depth Estimation",
+        "url": "https://fal.run/speridlabs/iris-z/small",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Estimates relative depth from a single image with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+          "status": "active",
+          "tags": [
+            "depth estimation",
+            "depth map",
+            "monocular depth",
+            "image to depth"
+          ],
+          "date": "2026-11-16T19:48:00.383Z",
+          "updatedAt": "2026-12-04T23:04:25.127Z"
         }
       }
     ]
@@ -724584,6 +724627,92 @@
             "input_cache_write": "0"
           },
           "context_length": 131072
+        }
+      }
+    ]
+  },
+  {
+    "key": "maitranscribe2streamingrealtime",
+    "name": "MAI-Transcribe-2-Streaming Realtime",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "microsoft/mai-transcribe-2-streaming/realtime",
+        "name": "MAI-Transcribe-2-Streaming Realtime",
+        "url": "https://fal.run/microsoft/mai-transcribe-2-streaming/realtime",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "speech-to-text",
+          "description": "Stream live audio over a WebSocket to MAI-Transcribe-2-Streaming, Microsoft's streaming speech-to-text model for 60 languages.",
+          "status": "active",
+          "tags": [
+            "speech-to-text",
+            "transcription",
+            "real-time"
+          ],
+          "date": "2026-12-17T22:44:22.692Z",
+          "updatedAt": "2026-12-21T13:18:26.339Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "minimaxh3maximagetoloopingvideo",
+    "name": "MiniMax H3 Max Image to Looping Video",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3-max/image-to-video/loop",
+        "name": "MiniMax H3 Max Image to Looping Video",
+        "url": "https://fal.run/minimax/h3-max/image-to-video/loop",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Create perfectly looping videos from images with fal's H3 Max",
+          "status": "active",
+          "tags": [],
+          "date": "2026-10-19T23:35:04.539Z",
+          "updatedAt": "2026-12-24T17:46:13.350Z"
         }
       }
     ]
@@ -735029,6 +735158,34 @@
         "name": "Bria Product Holding (FIBO-Edit-1.5)",
         "url": "https://fal.run/bria/fibo-edit-1.5/product-holding",
         "detectedAt": "2026-12-21T11:25:16.229Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Bria Product Holding edits a person photo to show the subject holding or carrying a product, using one to three product reference images and optional text instructions. Built on FIBO-Edit-1.5, it preserves the source aspect ratio by default and supports a selectable output aspect ratio.",
+          "status": "active",
+          "tags": [
+            "product in hand",
+            "product placement",
+            "person holding product",
+            "product photography",
+            "e-commerce",
+            "marketing visuals",
+            "brand campaigns",
+            "UGC-style content",
+            "commercial use",
+            "licensed AI"
+          ],
+          "date": "2026-09-17T15:59:22.167Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/fibo-edit-1.5/product-holding",
+        "name": "Bria Product Holding (FIBO-Edit-1.5)",
+        "url": "https://fal.run/bria/fibo-edit-1.5/product-holding",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
         "meta": {
           "category": "image-to-image",
           "description": "Bria Product Holding edits a person photo to show the subject holding or carrying a product, using one to three product reference images and optional text instructions. Built on FIBO-Edit-1.5, it preserves the source aspect ratio by default and supports a selectable output aspect ratio.",
@@ -746563,6 +746720,28 @@
           "date": "2026-11-05T17:39:44.741Z",
           "updatedAt": "2026-11-05T22:29:53.044Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/n1/retexture",
+        "name": "Meshy N1 Retexture",
+        "url": "https://fal.run/meshy/n1/retexture",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "3d-to-3d",
+          "description": "Meshy N1 retexture applies new textures to an existing 3D model using native 3D texturing, producing 2K base color textures from reference images.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "3d-to-3d",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-11-05T17:39:44.741Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
+        }
       }
     ]
   },
@@ -746970,6 +747149,30 @@
         "name": "Meshy T2 Image to 3D",
         "url": "https://fal.run/meshy/t2/image-to-3d",
         "detectedAt": "2026-12-07T11:25:27.316Z",
+        "meta": {
+          "category": "image-to-3d",
+          "description": "Meshy T2 is Meshy's faster Smart Topology model. It converts a single image into a clean, triangle-only 3D mesh with natively separated parts, with a target polycount of up to 15,000 triangles (default 4,000). It generates faster than Meshy T2.5, which suits low-poly assets and speed-sensitive pipelines; optional textures, PBR maps and humanoid rigging are supported.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "image-to-3d",
+            "smart-topology",
+            "low-poly",
+            "textures",
+            "pbr"
+          ],
+          "date": "2026-11-06T20:53:32.416Z",
+          "updatedAt": "2026-11-23T20:26:04.845Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/t2/image-to-3d",
+        "name": "Meshy T2 Image to 3D",
+        "url": "https://fal.run/meshy/t2/image-to-3d",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
         "meta": {
           "category": "image-to-3d",
           "description": "Meshy T2 is Meshy's faster Smart Topology model. It converts a single image into a clean, triangle-only 3D mesh with natively separated parts, with a target polycount of up to 15,000 triangles (default 4,000). It generates faster than Meshy T2.5, which suits low-poly assets and speed-sensitive pipelines; optional textures, PBR maps and humanoid rigging are supported.",
@@ -755816,6 +756019,89 @@
     ]
   },
   {
+    "key": "mirelosfx21videotovideomono",
+    "name": "Mirelo SFX 2.1 (Video to Video, Mono)",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mirelo-ai/sfx2.1/video-to-video/mono",
+        "name": "Mirelo SFX 2.1 (Video to Video, Mono)",
+        "url": "https://fal.run/mirelo-ai/sfx2.1/video-to-video/mono",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Adds synchronized mono sound effects to a video and returns the video with the sound mixed in.",
+          "status": "active",
+          "tags": [
+            "video-to-video",
+            "sound-effects",
+            "foley",
+            "speech-aware"
+          ],
+          "date": "2026-12-11T11:39:28.642Z",
+          "updatedAt": "2026-12-22T17:00:51.735Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mureka8instrumentalgeneration",
+    "name": "Mureka 8 Instrumental Generation",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mureka/v8/generate/instrumental",
+        "name": "Mureka 8 Instrumental Generation",
+        "url": "https://fal.run/mureka/v8/generate/instrumental",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generates instrumental music from a text description or uploaded instrumental reference, with support for multiple variations.",
+          "status": "active",
+          "tags": [
+            "music",
+            "instrumental",
+            "music generation"
+          ],
+          "date": "2026-10-22T16:08:44.251Z",
+          "updatedAt": "2026-12-22T03:23:45.042Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -763719,6 +764005,26 @@
           ],
           "date": "2024-10-30T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:52:17.032Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/minimax/video-01-live/image-to-video",
+        "name": "MiniMax (Hailuo AI) Video 01",
+        "url": "https://fal.run/fal-ai/minimax/video-01-live/image-to-video",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Generate video clips from your images using MiniMax Video model",
+          "status": "active",
+          "tags": [
+            "motion",
+            "transformation"
+          ],
+          "date": "2024-12-16T00:00:00.000Z",
+          "updatedAt": "2026-04-21T23:40:51.997Z"
         }
       }
     ]
@@ -786564,6 +786870,23 @@
           "date": "2025-10-28T23:29:22.398Z",
           "updatedAt": "2026-01-26T21:42:31.218Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/longcat-video/distilled/text-to-video/480p",
+        "name": "LongCat Video Distilled",
+        "url": "https://fal.run/fal-ai/longcat-video/distilled/text-to-video/480p",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate long videos from text using LongCat Video Distilled",
+          "status": "active",
+          "tags": [],
+          "date": "2025-10-28T23:29:22.398Z",
+          "updatedAt": "2026-01-26T21:42:31.218Z"
+        }
       }
     ]
   },
@@ -797748,6 +798071,23 @@
           "date": "2025-12-15T09:39:25.599Z",
           "updatedAt": "2026-04-26T22:25:17.147Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kling-video/o1/standard/reference-to-video",
+        "name": "Kling O1 Reference Image to Video [Standard]",
+        "url": "https://fal.run/fal-ai/kling-video/o1/standard/reference-to-video",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
+          "status": "active",
+          "tags": [],
+          "date": "2025-12-15T09:39:25.599Z",
+          "updatedAt": "2026-04-26T22:25:17.147Z"
+        }
       }
     ]
   },
@@ -798170,6 +798510,23 @@
           "tags": [],
           "date": "2026-05-09T22:26:28.943Z",
           "updatedAt": "2026-08-20T22:05:26.795Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hidream-o1-image/dev/edit",
+        "name": "Hidream O1 Image",
+        "url": "https://fal.run/fal-ai/hidream-o1-image/dev/edit",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Unified image generation with HiDream-O1-Image. Create, edit, and personalize high-resolution images up to 2K—single native model handles text-to-image, editing, and custom subjects without external components.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-05-09T22:30:26.882Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
         }
       }
     ]
@@ -801555,6 +801912,50 @@
           ],
           "date": "2025-01-09T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:52:20.169Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "illusiondiffusion",
+    "name": "Illusion Diffusion",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/illusion-diffusion",
+        "name": "Illusion Diffusion",
+        "url": "https://fal.run/fal-ai/illusion-diffusion",
+        "detectedAt": "2026-12-25T11:45:43.830Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Create illusions conditioned on image.",
+          "status": "active",
+          "tags": [
+            "composition",
+            "stylized"
+          ],
+          "date": "2024-02-13T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:48:48.453Z"
         }
       }
     ]
