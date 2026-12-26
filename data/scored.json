@@ -724918,6 +724918,49 @@
     ]
   },
   {
+    "key": "minimaxh3maxtexttoloopingvideo",
+    "name": "MiniMax H3 Max Text to Looping Video",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3-max/text-to-video/loop",
+        "name": "MiniMax H3 Max Text to Looping Video",
+        "url": "https://fal.run/minimax/h3-max/text-to-video/loop",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Create perfectly looping videos from text with fal's H3 Max",
+          "status": "active",
+          "tags": [
+            "loop"
+          ],
+          "date": "2026-10-16T20:42:10.387Z",
+          "updatedAt": "2026-12-24T17:46:02.460Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
@@ -739856,6 +739899,25 @@
           "date": "2026-07-31T14:16:19.774Z",
           "updatedAt": "2026-10-18T16:10:38.336Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "hitem3d/hi3d/split",
+        "name": "Hi3D 3D Part Splitter",
+        "url": "https://fal.run/hitem3d/hi3d/split",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "3d-to-3d",
+          "description": "Split a 3D model into parts with Hi3D.",
+          "status": "active",
+          "tags": [
+            "3d-to-3d"
+          ],
+          "date": "2026-07-31T14:16:19.774Z",
+          "updatedAt": "2026-10-18T16:10:38.336Z"
+        }
       }
     ]
   },
@@ -750519,6 +750581,29 @@
           "date": "2026-11-18T17:54:36.245Z",
           "updatedAt": "2026-11-24T03:23:38.485Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "hyper3d/lowpoly/text-to-3d",
+        "name": "Hyper3D Low Poly Text to 3D",
+        "url": "https://fal.run/hyper3d/lowpoly/text-to-3d",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Hyper3D Low Poly generates low-poly 3D models from text prompts, with optional texture generation and support for triangle or quad topology.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "low-poly",
+            "text-to-3d",
+            "topology",
+            "textures"
+          ],
+          "date": "2026-11-18T17:54:36.245Z",
+          "updatedAt": "2026-11-24T03:23:38.485Z"
+        }
       }
     ]
   },
@@ -756968,6 +757053,23 @@
         "name": "FLUX.1 Krea [dev]",
         "url": "https://fal.run/fal-ai/flux/krea/image-to-image",
         "detectedAt": "2026-12-12T12:16:09.538Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "FLUX.1 Krea [dev] is a 12 billion parameter flow transformer that generates high-quality images from text with incredible aesthetics. It is suitable for personal and commercial use.\n",
+          "status": "active",
+          "tags": [],
+          "date": "2025-07-30T14:27:21.110Z",
+          "updatedAt": "2026-11-19T00:23:44.920Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux/krea/image-to-image",
+        "name": "FLUX.1 Krea [dev]",
+        "url": "https://fal.run/fal-ai/flux/krea/image-to-image",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
         "meta": {
           "category": "image-to-image",
           "description": "FLUX.1 Krea [dev] is a 12 billion parameter flow transformer that generates high-quality images from text with incredible aesthetics. It is suitable for personal and commercial use.\n",
@@ -772666,6 +772768,25 @@
           "date": "2025-02-14T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:50:39.734Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kokoro/japanese",
+        "name": "Kokoro TTS (Japanese)",
+        "url": "https://fal.run/fal-ai/kokoro/japanese",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
+          "status": "active",
+          "tags": [
+            "speech"
+          ],
+          "date": "2025-02-14T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:50:39.734Z"
+        }
       }
     ]
   },
@@ -775227,6 +775348,26 @@
           ],
           "date": "2025-10-24T09:11:00.692Z",
           "updatedAt": "2026-10-20T22:36:43.240Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q2/reference-to-image",
+        "name": "Vidu",
+        "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+          "status": "active",
+          "tags": [
+            "images-to-imag",
+            "reference-to-image"
+          ],
+          "date": "2025-12-02T15:15:16.476Z",
+          "updatedAt": "2026-10-20T22:22:16.477Z"
         }
       }
     ]
@@ -793115,6 +793256,27 @@
           "date": "2025-05-17T01:49:06.775Z",
           "updatedAt": "2026-10-20T22:34:20.078Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-video-13b-distilled",
+        "name": "LTX Video-0.9.7 13B Distilled",
+        "url": "https://fal.run/fal-ai/ltx-video-13b-distilled",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate videos from prompts using LTX Video-0.9.7 13B Distilled and custom LoRA",
+          "status": "active",
+          "tags": [
+            "video",
+            "ltx-video",
+            "text-to-video"
+          ],
+          "date": "2025-05-17T01:49:06.775Z",
+          "updatedAt": "2026-10-20T22:34:20.078Z"
+        }
       }
     ]
   },
@@ -796897,6 +797059,27 @@
         "name": "Stable Diffusion XL Lightning",
         "url": "https://fal.run/fal-ai/fast-lightning-sdxl/image-to-image",
         "detectedAt": "2026-11-05T11:44:21.282Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Run SDXL at the speed of light",
+          "status": "active",
+          "tags": [
+            "diffusion",
+            "lightning",
+            "editing"
+          ],
+          "date": "2024-02-21T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:45:27.021Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/fast-lightning-sdxl/image-to-image",
+        "name": "Stable Diffusion XL Lightning",
+        "url": "https://fal.run/fal-ai/fast-lightning-sdxl/image-to-image",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
         "meta": {
           "category": "image-to-image",
           "description": "Run SDXL at the speed of light",
@@ -802156,6 +802339,50 @@
           ],
           "date": "2024-02-13T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:48:48.453Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "agemodify",
+    "name": "Age Modify",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/age-modify",
+        "name": "Age Modify",
+        "url": "https://fal.run/fal-ai/image-apps-v2/age-modify",
+        "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Modify a face to look younger or older while keeping identity realistic.",
+          "status": "active",
+          "tags": [
+            "age-transformation",
+            "face-editing"
+          ],
+          "date": "2025-09-18T01:02:59.169Z",
+          "updatedAt": "2026-06-24T11:41:52.830Z"
         }
       }
     ]

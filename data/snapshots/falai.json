@@ -966,23 +966,6 @@
     }
   },
   {
-    "id": "blackforestlabs/flux-3/klein/base/trainer/edit",
-    "name": "FLUX 3 Klein Edit LoRA Trainer",
-    "url": "https://fal.run/blackforestlabs/flux-3/klein/base/trainer/edit",
-    "meta": {
-      "category": "training",
-      "description": "Fine-tune FLUX 3 Image Klein on before/after image pairs to teach it a custom edit, with up to 10 input images per pair.",
-      "status": "active",
-      "tags": [
-        "flux",
-        "lora",
-        "fine-tuning"
-      ],
-      "date": "2026-10-26T19:01:29.560Z",
-      "updatedAt": "2026-11-19T00:13:49.663Z"
-    }
-  },
-  {
     "id": "blackforestlabs/flux-3/klein/edit-image",
     "name": "FLUX.3 Klein Image Editing",
     "url": "https://fal.run/blackforestlabs/flux-3/klein/edit-image",
@@ -1424,22 +1407,6 @@
     }
   },
   {
-    "id": "bria/replace-background",
-    "name": "Replace Background",
-    "url": "https://fal.run/bria/replace-background",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Generate professional, eCommerce-ready product shots by replacing backgrounds with realistic lighting and accurate perspective from a simple text prompt. Trained exclusively on licensed data for safe commercial use.",
-      "status": "active",
-      "tags": [
-        "bria",
-        "replace-background"
-      ],
-      "date": "2026-01-27T11:10:25.377Z",
-      "updatedAt": "2026-11-19T00:30:10.326Z"
-    }
-  },
-  {
     "id": "bria/rmbg-3",
     "name": "RMBG-3.0",
     "url": "https://fal.run/bria/rmbg-3",
@@ -1513,19 +1480,6 @@
       ],
       "date": "2025-06-30T06:13:15.906Z",
       "updatedAt": "2026-12-02T11:20:35.212Z"
-    }
-  },
-  {
-    "id": "bria/video/background-removal/green-screen-despill",
-    "name": "Video",
-    "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
-      "status": "active",
-      "tags": [],
-      "date": "2026-08-27T10:30:42.384Z",
-      "updatedAt": "2026-11-10T00:39:01.235Z"
     }
   },
   {
@@ -3489,6 +3443,23 @@
     }
   },
   {
+    "id": "fal-ai/fast-lightning-sdxl/image-to-image",
+    "name": "Stable Diffusion XL Lightning",
+    "url": "https://fal.run/fal-ai/fast-lightning-sdxl/image-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Run SDXL at the speed of light",
+      "status": "active",
+      "tags": [
+        "diffusion",
+        "lightning",
+        "editing"
+      ],
+      "date": "2024-02-21T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:45:27.021Z"
+    }
+  },
+  {
     "id": "fal-ai/fast-sdxl",
     "name": "Stable Diffusion XL",
     "url": "https://fal.run/fal-ai/fast-sdxl",
@@ -3737,23 +3708,6 @@
       ],
       "date": "2024-06-22T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:45:46.615Z"
-    }
-  },
-  {
-    "id": "fal-ai/florence-2-large/detailed-caption",
-    "name": "Florence 2 Large Detailed Caption",
-    "url": "https://fal.run/fal-ai/florence-2-large/detailed-caption",
-    "meta": {
-      "category": "vision",
-      "description": "Florence-2 is an advanced vision foundation model that uses a prompt-based approach to handle a wide range of vision and vision-language tasks",
-      "status": "active",
-      "tags": [
-        "captioning",
-        "multimodal",
-        "vision"
-      ],
-      "date": "2024-06-22T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:47.687Z"
     }
   },
   {
@@ -4797,6 +4751,19 @@
     }
   },
   {
+    "id": "fal-ai/flux/krea/image-to-image",
+    "name": "FLUX.1 Krea [dev]",
+    "url": "https://fal.run/fal-ai/flux/krea/image-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX.1 Krea [dev] is a 12 billion parameter flow transformer that generates high-quality images from text with incredible aesthetics. It is suitable for personal and commercial use.\n",
+      "status": "active",
+      "tags": [],
+      "date": "2025-07-30T14:27:21.110Z",
+      "updatedAt": "2026-11-19T00:23:44.920Z"
+    }
+  },
+  {
     "id": "fal-ai/flux/schnell",
     "name": "FLUX.1 [schnell]",
     "url": "https://fal.run/fal-ai/flux/schnell",
@@ -5513,6 +5480,22 @@
     }
   },
   {
+    "id": "fal-ai/image-apps-v2/age-modify",
+    "name": "Age Modify",
+    "url": "https://fal.run/fal-ai/image-apps-v2/age-modify",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Modify a face to look younger or older while keeping identity realistic.",
+      "status": "active",
+      "tags": [
+        "age-transformation",
+        "face-editing"
+      ],
+      "date": "2025-09-18T01:02:59.169Z",
+      "updatedAt": "2026-06-24T11:41:52.830Z"
+    }
+  },
+  {
     "id": "fal-ai/image-apps-v2/outpaint",
     "name": "Image Outpaint",
     "url": "https://fal.run/fal-ai/image-apps-v2/outpaint",
@@ -5589,22 +5572,6 @@
       ],
       "date": "2025-05-29T20:28:46.061Z",
       "updatedAt": "2026-04-21T17:49:03.499Z"
-    }
-  },
-  {
-    "id": "fal-ai/image-editing/hair-change",
-    "name": "Image Editing Hair Change",
-    "url": "https://fal.run/fal-ai/image-editing/hair-change",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Experiment with different hairstyles, from bald to any style you can imagine, while maintaining natural lighting and realistic results.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-05-29T20:29:16.914Z",
-      "updatedAt": "2026-04-21T17:49:06.698Z"
     }
   },
   {
@@ -6045,19 +6012,6 @@
       "status": "active",
       "tags": [],
       "date": "2025-12-15T09:34:39.306Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/o1/standard/video-to-video/reference",
-    "name": "Kling O1 Reference Video to Video [Standard]",
-    "url": "https://fal.run/fal-ai/kling-video/o1/standard/video-to-video/reference",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Kling O1 Omni generates new shots guided by an input reference video, preserving cinematic language such as motion, and camera style to produce seamless scene continuity.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-12-15T09:36:27.690Z",
       "updatedAt": "2026-04-26T22:25:17.147Z"
     }
   },
@@ -6710,6 +6664,21 @@
     }
   },
   {
+    "id": "fal-ai/kokoro/japanese",
+    "name": "Kokoro TTS (Japanese)",
+    "url": "https://fal.run/fal-ai/kokoro/japanese",
+    "meta": {
+      "category": "text-to-audio",
+      "description": "A fast and natural-sounding Japanese text-to-speech model optimized for smooth pronunciation.",
+      "status": "active",
+      "tags": [
+        "speech"
+      ],
+      "date": "2025-02-14T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:50:39.734Z"
+    }
+  },
+  {
     "id": "fal-ai/kokoro/spanish",
     "name": "Kokoro TTS (Spanish)",
     "url": "https://fal.run/fal-ai/kokoro/spanish",
@@ -7229,6 +7198,23 @@
       "tags": [],
       "date": "2024-10-04T00:00:00.000Z",
       "updatedAt": "2026-10-19T14:56:33.867Z"
+    }
+  },
+  {
+    "id": "fal-ai/ltx-video-13b-distilled",
+    "name": "LTX Video-0.9.7 13B Distilled",
+    "url": "https://fal.run/fal-ai/ltx-video-13b-distilled",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate videos from prompts using LTX Video-0.9.7 13B Distilled and custom LoRA",
+      "status": "active",
+      "tags": [
+        "video",
+        "ltx-video",
+        "text-to-video"
+      ],
+      "date": "2025-05-17T01:49:06.775Z",
+      "updatedAt": "2026-10-20T22:34:20.078Z"
     }
   },
   {
@@ -10184,6 +10170,22 @@
     }
   },
   {
+    "id": "fal-ai/vidu/q2/reference-to-image",
+    "name": "Vidu",
+    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+      "status": "active",
+      "tags": [
+        "images-to-imag",
+        "reference-to-image"
+      ],
+      "date": "2025-12-02T15:15:16.476Z",
+      "updatedAt": "2026-10-20T22:22:16.477Z"
+    }
+  },
+  {
     "id": "fal-ai/vidu/q2/reference-to-video/pro",
     "name": "Vidu",
     "url": "https://fal.run/fal-ai/vidu/q2/reference-to-video/pro",
@@ -11541,6 +11543,21 @@
     }
   },
   {
+    "id": "hitem3d/hi3d/split",
+    "name": "Hi3D 3D Part Splitter",
+    "url": "https://fal.run/hitem3d/hi3d/split",
+    "meta": {
+      "category": "3d-to-3d",
+      "description": "Split a 3D model into parts with Hi3D.",
+      "status": "active",
+      "tags": [
+        "3d-to-3d"
+      ],
+      "date": "2026-07-31T14:16:19.774Z",
+      "updatedAt": "2026-10-18T16:10:38.336Z"
+    }
+  },
+  {
     "id": "hitem3d/hi3d/v3.0/image-to-3d",
     "name": "Hi3D Image to 3D",
     "url": "https://fal.run/hitem3d/hi3d/v3.0/image-to-3d",
@@ -11647,6 +11664,25 @@
       ],
       "date": "2026-11-18T17:56:03.839Z",
       "updatedAt": "2026-11-24T03:23:38.429Z"
+    }
+  },
+  {
+    "id": "hyper3d/lowpoly/text-to-3d",
+    "name": "Hyper3D Low Poly Text to 3D",
+    "url": "https://fal.run/hyper3d/lowpoly/text-to-3d",
+    "meta": {
+      "category": "text-to-3d",
+      "description": "Hyper3D Low Poly generates low-poly 3D models from text prompts, with optional texture generation and support for triangle or quad topology.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "low-poly",
+        "text-to-3d",
+        "topology",
+        "textures"
+      ],
+      "date": "2026-11-18T17:54:36.245Z",
+      "updatedAt": "2026-11-24T03:23:38.485Z"
     }
   },
   {
@@ -12808,27 +12844,6 @@
     }
   },
   {
-    "id": "meshy/t3-preview/text-to-3d",
-    "name": "Meshy T3 Preview Text to 3D",
-    "url": "https://fal.run/meshy/t3-preview/text-to-3d",
-    "meta": {
-      "category": "text-to-3d",
-      "description": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and humanoid rigging.",
-      "status": "active",
-      "tags": [
-        "3d",
-        "text-to-3d",
-        "smart-topology",
-        "quad-mesh",
-        "textures",
-        "pbr",
-        "rigging"
-      ],
-      "date": "2026-12-17T21:53:20.428Z",
-      "updatedAt": "2026-12-17T21:55:04.252Z"
-    }
-  },
-  {
     "id": "meshy/v7.1/image-to-3d",
     "name": "Meshy 7.1 Image to 3D",
     "url": "https://fal.run/meshy/v7.1/image-to-3d",
@@ -13606,6 +13621,21 @@
       ],
       "date": "2026-08-23T17:56:01.222Z",
       "updatedAt": "2026-12-22T03:23:44.146Z"
+    }
+  },
+  {
+    "id": "minimax/h3-max/text-to-video/loop",
+    "name": "MiniMax H3 Max Text to Looping Video",
+    "url": "https://fal.run/minimax/h3-max/text-to-video/loop",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Create perfectly looping videos from text with fal's H3 Max",
+      "status": "active",
+      "tags": [
+        "loop"
+      ],
+      "date": "2026-10-16T20:42:10.387Z",
+      "updatedAt": "2026-12-24T17:46:02.460Z"
     }
   },
   {
@@ -15130,24 +15160,6 @@
     }
   },
   {
-    "id": "speridlabs/iris-z/small",
-    "name": "Iris-Z Small Depth Estimation",
-    "url": "https://fal.run/speridlabs/iris-z/small",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Estimates relative depth from a single image with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
-      "status": "active",
-      "tags": [
-        "depth estimation",
-        "depth map",
-        "monocular depth",
-        "image to depth"
-      ],
-      "date": "2026-11-16T19:48:00.383Z",
-      "updatedAt": "2026-12-04T23:04:25.127Z"
-    }
-  },
-  {
     "id": "speridlabs/iris360-dev",
     "name": "Iris360 Dev",
     "url": "https://fal.run/speridlabs/iris360-dev",
@@ -15725,25 +15737,6 @@
       ],
       "date": "2026-09-21T17:55:32.721Z",
       "updatedAt": "2026-11-19T00:10:42.095Z"
-    }
-  },
-  {
-    "id": "veed/dubbing",
-    "name": "VEED Dubbing Standard",
-    "url": "https://fal.run/veed/dubbing",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Dubs videos up to 10 minutes into 86 languages with cloned voices and lip-sync, preserving each speaker’s tone and emotion.",
-      "status": "active",
-      "tags": [
-        "dubbing",
-        "video translation",
-        "lip sync",
-        "voice cloning",
-        "multilingual"
-      ],
-      "date": "2026-10-28T07:04:54.004Z",
-      "updatedAt": "2026-11-19T00:11:14.409Z"
     }
   },
   {
