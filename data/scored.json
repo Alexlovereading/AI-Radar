@@ -725047,6 +725047,88 @@
     ]
   },
   {
+    "key": "qwenqwen3vl30ba3binstructtee",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+        "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+        "url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct:tee",
+        "detectedAt": "2026-12-26T18:10:51.140Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000017",
+            "completion": "0.00000065",
+            "input_cache_read": "0.000000085"
+          },
+          "context_length": 262144
+        }
+      }
+    ]
+  },
+  {
+    "key": "mistralmistralnemotee",
+    "name": "Mistral: Mistral Nemo (TEE)",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "mistralai/mistral-nemo:tee",
+        "name": "Mistral: Mistral Nemo (TEE)",
+        "url": "https://openrouter.ai/mistralai/mistral-nemo:tee",
+        "detectedAt": "2026-12-26T18:10:51.140Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000003",
+            "input_cache_read": "0.000000015"
+          },
+          "context_length": 131072
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
