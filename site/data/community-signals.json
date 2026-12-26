@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:44:57.098Z",
+  "generatedAt": "2026-12-26T03:11:56.219Z",
   "shanghaiDate": "2026-12-26",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,50 @@
       ],
       "meta": {
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-        "stars": 66074,
+        "stars": 66078,
         "starsToday": 271,
         "language": "Python"
       },
-      "detectedAt": "2026-12-26T02:44:54.584Z"
+      "detectedAt": "2026-12-26T03:11:53.784Z"
+    },
+    {
+      "slug": "hackernews-51056347",
+      "name": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 72,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 12,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51056347",
+        "points": 48,
+        "comments": 44,
+        "num_comments": 44,
+        "created_at": "2026-12-26T01:55:21Z"
+      },
+      "detectedAt": "2026-12-26T03:11:54.434Z"
     },
     {
       "slug": "github-trending-alibaba-open-code-review",
@@ -123,11 +162,11 @@
       ],
       "meta": {
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 61299,
+        "stars": 61310,
         "starsToday": 469,
         "language": "Go"
       },
-      "detectedAt": "2026-12-26T02:44:54.581Z"
+      "detectedAt": "2026-12-26T03:11:53.781Z"
     },
     {
       "slug": "github-trending-ccch1mneyyy-dsh-go",
@@ -161,11 +200,11 @@
       ],
       "meta": {
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stars": 77846,
+        "stars": 77909,
         "starsToday": 2375,
         "language": "Dart"
       },
-      "detectedAt": "2026-12-26T02:44:54.546Z"
+      "detectedAt": "2026-12-26T03:11:52.914Z"
     },
     {
       "slug": "github-trending-google-gemini-demolab",
@@ -199,11 +238,11 @@
       ],
       "meta": {
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "stars": 10244,
+        "stars": 10250,
         "starsToday": 870,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-26T02:44:54.581Z"
+      "detectedAt": "2026-12-26T03:11:53.780Z"
     },
     {
       "slug": "github-trending-kalil0321-reverse-api-engineer",
@@ -237,11 +276,11 @@
       ],
       "meta": {
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "stars": 11642,
+        "stars": 11667,
         "starsToday": 1504,
         "language": "Python"
       },
-      "detectedAt": "2026-12-26T02:44:54.583Z"
+      "detectedAt": "2026-12-26T03:11:53.783Z"
     }
   ]
 }
