@@ -1190,8 +1190,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
     "meta": {
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.000000176",
+        "prompt": "0.000000031",
+        "completion": "0.000000184",
         "input_cache_read": "0.000000001"
       },
       "context_length": 1048576
@@ -5390,6 +5390,19 @@
     }
   },
   {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.00000032",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 262144
+    }
+  },
+  {
     "id": "qwen/qwen3-32b",
     "name": "Qwen: Qwen3 32B",
     "url": "https://openrouter.ai/qwen/qwen3-32b",
@@ -5465,6 +5478,19 @@
         "prompt": "0.00000012",
         "completion": "0.0000008",
         "input_cache_read": "0.00000007"
+      },
+      "context_length": 262144
+    }
+  },
+  {
+    "id": "qwen/qwen3-coder-next:tee",
+    "name": "Qwen: Qwen3 Coder Next (TEE)",
+    "url": "https://openrouter.ai/qwen/qwen3-coder-next:tee",
+    "meta": {
+      "pricing": {
+        "prompt": "0.00000011",
+        "completion": "0.0000008",
+        "input_cache_read": "0.0000000495"
       },
       "context_length": 262144
     }
