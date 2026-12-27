@@ -373364,6 +373364,51 @@
     ]
   },
   {
+    "key": "deepseekdeepseekv32tee",
+    "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+    "score": 35,
+    "tier": "reserve",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "openrouter",
+        "sourceLabel": "OpenRouter",
+        "category": "model-directory",
+        "id": "deepseek/deepseek-v3.2:tee",
+        "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+        "url": "https://openrouter.ai/deepseek/deepseek-v3.2:tee",
+        "detectedAt": "2026-12-27T00:27:07.808Z",
+        "meta": {
+          "pricing": {
+            "prompt": "0.00000026",
+            "completion": "0.00000042",
+            "input_cache_read": "0.00000013"
+          },
+          "context_length": 163840
+        }
+      }
+    ]
+  },
+  {
     "key": "alibabapaiminimaxh3funcontrolnetunion",
     "name": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union",
     "score": 30,
