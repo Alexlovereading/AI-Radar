@@ -725316,6 +725316,44 @@
     ]
   },
   {
+    "key": "microsoftmoge4d",
+    "name": "microsoft/MoGe-4D",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "microsoft/MoGe-4D",
+        "name": "microsoft/MoGe-4D",
+        "url": "https://huggingface.co/microsoft/MoGe-4D",
+        "detectedAt": "2026-12-27T14:44:52.841Z",
+        "meta": {
+          "pipeline_tag": "depth-estimation",
+          "downloads": 0,
+          "likes": 1
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
