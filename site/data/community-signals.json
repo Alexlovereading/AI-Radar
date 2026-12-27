@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:44:55.299Z",
+  "generatedAt": "2026-12-27T11:09:11.223Z",
   "shanghaiDate": "2026-12-27",
   "sources": [
     {
@@ -59,7 +59,7 @@
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
-      "score": 70,
+      "score": 89,
       "tier": "spotlight",
       "breakdown": [
         {
@@ -67,7 +67,7 @@
           "label": "主题与事件重要性"
         },
         {
-          "points": 11,
+          "points": 30,
           "label": "当天热度"
         },
         {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "stars": 7540,
-        "starsToday": 71,
+        "stars": 7560,
+        "starsToday": 679,
         "language": "Python"
       },
-      "detectedAt": "2026-12-27T10:44:52.753Z"
+      "detectedAt": "2026-12-27T11:09:08.739Z"
     },
     {
       "slug": "github-trending-google-gemini-demolab",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "stars": 10984,
-        "starsToday": 740,
+        "stars": 10990,
+        "starsToday": 505,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-27T10:44:52.755Z"
+      "detectedAt": "2026-12-27T11:09:08.740Z"
     },
     {
       "slug": "github-trending-nvidia-warp",
@@ -161,11 +161,49 @@
       ],
       "meta": {
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "stars": 7716,
+        "stars": 7729,
         "starsToday": 208,
         "language": "Python"
       },
-      "detectedAt": "2026-12-27T10:44:52.758Z"
+      "detectedAt": "2026-12-27T11:09:08.743Z"
+    },
+    {
+      "slug": "github-trending-opendatalab-mineru",
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "stars": 86705,
+        "starsToday": 962,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-27T11:09:08.740Z"
     },
     {
       "slug": "github-trending-panniantong-agent-reach",
@@ -199,49 +237,11 @@
       ],
       "meta": {
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 125666,
+        "stars": 125693,
         "starsToday": 1925,
         "language": "Python"
       },
-      "detectedAt": "2026-12-27T10:44:52.719Z"
-    },
-    {
-      "slug": "github-trending-openai-whisper",
-      "name": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 61,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 22,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-        "stars": 115859,
-        "starsToday": 148,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-27T10:44:52.756Z"
+      "detectedAt": "2026-12-27T11:09:08.699Z"
     }
   ]
 }
