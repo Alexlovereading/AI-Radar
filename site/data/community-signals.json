@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:25:01.829Z",
+  "generatedAt": "2026-12-27T10:44:55.299Z",
   "shanghaiDate": "2026-12-27",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 9,
+      "count": 7,
       "note": ""
     },
     {
@@ -54,82 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-future-agi-future-agi",
-      "name": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 75,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-        "stars": 6757,
-        "starsToday": 906,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-27T10:24:59.332Z"
-    },
-    {
-      "slug": "github-trending-meta-astryx",
-      "name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 72,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 26,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 27,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "An open source design system that's fully customizable and agent ready",
-        "stars": 37984,
-        "starsToday": 183,
-        "language": "TypeScript"
-      },
-      "detectedAt": "2026-12-27T10:24:59.333Z"
-    },
-    {
       "slug": "github-trending-sergebulaev-linkedin-skills",
       "name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
@@ -161,16 +85,16 @@
       ],
       "meta": {
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "stars": 7529,
+        "stars": 7540,
         "starsToday": 71,
         "language": "Python"
       },
-      "detectedAt": "2026-12-27T10:24:59.333Z"
+      "detectedAt": "2026-12-27T10:44:52.753Z"
     },
     {
-      "slug": "github-trending-alibaba-open-code-review",
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
+      "slug": "github-trending-google-gemini-demolab",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -198,17 +122,17 @@
         }
       ],
       "meta": {
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "stars": 62069,
-        "starsToday": 433,
-        "language": "Go"
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "stars": 10984,
+        "starsToday": 740,
+        "language": "JavaScript"
       },
-      "detectedAt": "2026-12-27T10:24:59.331Z"
+      "detectedAt": "2026-12-27T10:44:52.755Z"
     },
     {
-      "slug": "github-trending-anthropics-claude-code-action",
-      "name": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
+      "slug": "github-trending-nvidia-warp",
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -236,12 +160,88 @@
         }
       ],
       "meta": {
-        "description": null,
-        "stars": 11138,
-        "starsToday": 253,
-        "language": "TypeScript"
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "stars": 7716,
+        "starsToday": 208,
+        "language": "Python"
       },
-      "detectedAt": "2026-12-27T10:24:59.330Z"
+      "detectedAt": "2026-12-27T10:44:52.758Z"
+    },
+    {
+      "slug": "github-trending-panniantong-agent-reach",
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "stars": 125666,
+        "starsToday": 1925,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-27T10:44:52.719Z"
+    },
+    {
+      "slug": "github-trending-openai-whisper",
+      "name": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 61,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 22,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "stars": 115859,
+        "starsToday": 148,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-27T10:44:52.756Z"
     }
   ]
 }
