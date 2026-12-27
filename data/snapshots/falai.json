@@ -287,23 +287,6 @@
     }
   },
   {
-    "id": "alibaba/happy-wan/us/prime/extend-video",
-    "name": "HappyWan Prime US Extend Video",
-    "url": "https://fal.run/alibaba/happy-wan/us/prime/extend-video",
-    "meta": {
-      "category": "video-to-video",
-      "description": "HappyWan Prime US continues an existing video from a text prompt and optional reference videos. It returns the newly generated segment. Inference runs in the US region.",
-      "status": "active",
-      "tags": [
-        "video",
-        "extend-video",
-        "happy-wan"
-      ],
-      "date": "2026-12-08T20:05:30.584Z",
-      "updatedAt": "2026-12-22T00:20:05.247Z"
-    }
-  },
-  {
     "id": "alibaba/happy-wan/us/prime/image-to-video",
     "name": "HappyWan Prime US Image to Video",
     "url": "https://fal.run/alibaba/happy-wan/us/prime/image-to-video",
@@ -1404,6 +1387,22 @@
       ],
       "date": "2026-09-07T07:49:26.907Z",
       "updatedAt": "2026-11-19T00:27:46.834Z"
+    }
+  },
+  {
+    "id": "bria/replace-background",
+    "name": "Replace Background",
+    "url": "https://fal.run/bria/replace-background",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Generate professional, eCommerce-ready product shots by replacing backgrounds with realistic lighting and accurate perspective from a simple text prompt. Trained exclusively on licensed data for safe commercial use.",
+      "status": "active",
+      "tags": [
+        "bria",
+        "replace-background"
+      ],
+      "date": "2026-01-27T11:10:25.377Z",
+      "updatedAt": "2026-11-19T00:30:10.326Z"
     }
   },
   {
@@ -5334,22 +5333,6 @@
     }
   },
   {
-    "id": "fal-ai/ideogram/upscale",
-    "name": "Ideogram Upscale",
-    "url": "https://fal.run/fal-ai/ideogram/upscale",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Ideogram Upscale enhances the resolution of the reference image by up to 2X and might enhance the reference image too. Optionally refine outputs with a prompt for guided improvements.",
-      "status": "active",
-      "tags": [
-        "upscaling",
-        "high-res"
-      ],
-      "date": "2025-02-10T00:00:00.000Z",
-      "updatedAt": "2026-04-26T22:29:17.821Z"
-    }
-  },
-  {
     "id": "fal-ai/ideogram/v2",
     "name": "Ideogram V2",
     "url": "https://fal.run/fal-ai/ideogram/v2",
@@ -5477,22 +5460,6 @@
       ],
       "date": "2024-02-13T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:48:48.453Z"
-    }
-  },
-  {
-    "id": "fal-ai/image-apps-v2/age-modify",
-    "name": "Age Modify",
-    "url": "https://fal.run/fal-ai/image-apps-v2/age-modify",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Modify a face to look younger or older while keeping identity realistic.",
-      "status": "active",
-      "tags": [
-        "age-transformation",
-        "face-editing"
-      ],
-      "date": "2025-09-18T01:02:59.169Z",
-      "updatedAt": "2026-06-24T11:41:52.830Z"
     }
   },
   {
@@ -5990,19 +5957,6 @@
     }
   },
   {
-    "id": "fal-ai/kling-video/o1/standard/reference-to-video",
-    "name": "Kling O1 Reference Image to Video [Standard]",
-    "url": "https://fal.run/fal-ai/kling-video/o1/standard/reference-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Transform images, elements, and text into consistent, high-quality video scenes, ensuring stable character identity, object details, and environments.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-12-15T09:39:25.599Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
-    }
-  },
-  {
     "id": "fal-ai/kling-video/o1/standard/video-to-video/edit",
     "name": "Kling O1 Edit Video [Standard]",
     "url": "https://fal.run/fal-ai/kling-video/o1/standard/video-to-video/edit",
@@ -6012,6 +5966,19 @@
       "status": "active",
       "tags": [],
       "date": "2025-12-15T09:34:39.306Z",
+      "updatedAt": "2026-04-26T22:25:17.147Z"
+    }
+  },
+  {
+    "id": "fal-ai/kling-video/o1/standard/video-to-video/reference",
+    "name": "Kling O1 Reference Video to Video [Standard]",
+    "url": "https://fal.run/fal-ai/kling-video/o1/standard/video-to-video/reference",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Kling O1 Omni generates new shots guided by an input reference video, preserving cinematic language such as motion, and camera style to produce seamless scene continuity.",
+      "status": "active",
+      "tags": [],
+      "date": "2025-12-15T09:36:27.690Z",
       "updatedAt": "2026-04-26T22:25:17.147Z"
     }
   },
@@ -6664,6 +6631,21 @@
     }
   },
   {
+    "id": "fal-ai/kokoro/hindi",
+    "name": "Kokoro TTS (Hindi)",
+    "url": "https://fal.run/fal-ai/kokoro/hindi",
+    "meta": {
+      "category": "text-to-audio",
+      "description": "A fast and expressive Hindi text-to-speech model with clear pronunciation and accurate intonation.",
+      "status": "active",
+      "tags": [
+        "speech"
+      ],
+      "date": "2025-02-14T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:50:38.488Z"
+    }
+  },
+  {
     "id": "fal-ai/kokoro/japanese",
     "name": "Kokoro TTS (Japanese)",
     "url": "https://fal.run/fal-ai/kokoro/japanese",
@@ -6960,6 +6942,19 @@
       "tags": [],
       "date": "2026-03-14T01:53:40.952Z",
       "updatedAt": "2026-10-20T22:10:52.904Z"
+    }
+  },
+  {
+    "id": "fal-ai/ltx-2.3-22b/reference-video-to-video",
+    "name": "LTX-2.3 22B",
+    "url": "https://fal.run/fal-ai/ltx-2.3-22b/reference-video-to-video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Generate video with audio from reference video, text and images using LTX-2.3",
+      "status": "active",
+      "tags": [],
+      "date": "2026-04-14T21:51:07.870Z",
+      "updatedAt": "2026-10-20T22:10:58.650Z"
     }
   },
   {
@@ -7797,22 +7792,6 @@
     }
   },
   {
-    "id": "fal-ai/minimax/video-01/image-to-video",
-    "name": "MiniMax (Hailuo AI) Video 01",
-    "url": "https://fal.run/fal-ai/minimax/video-01/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate video clips from your images using MiniMax Video model",
-      "status": "active",
-      "tags": [
-        "motion",
-        "transformation"
-      ],
-      "date": "2024-10-30T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:52:17.032Z"
-    }
-  },
-  {
     "id": "fal-ai/minimax/voice-clone",
     "name": "MiniMax Voice Cloning",
     "url": "https://fal.run/fal-ai/minimax/voice-clone",
@@ -8135,6 +8114,23 @@
     }
   },
   {
+    "id": "fal-ai/nucleus-image",
+    "name": "Nucleus Image",
+    "url": "https://fal.run/fal-ai/nucleus-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "typography"
+      ],
+      "date": "2026-04-16T10:33:09.225Z",
+      "updatedAt": "2026-04-28T16:39:35.437Z"
+    }
+  },
+  {
     "id": "fal-ai/object-removal",
     "name": "Object Removal",
     "url": "https://fal.run/fal-ai/object-removal",
@@ -8148,22 +8144,6 @@
       ],
       "date": "2025-06-16T20:10:46.926Z",
       "updatedAt": "2026-01-26T21:43:27.143Z"
-    }
-  },
-  {
-    "id": "fal-ai/object-removal/bbox",
-    "name": "Object Removal",
-    "url": "https://fal.run/fal-ai/object-removal/bbox",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Removes box-selected objects and their visual effects, seamlessly reconstructing the scene with contextually appropriate content.",
-      "status": "active",
-      "tags": [
-        "utility",
-        "editing"
-      ],
-      "date": "2025-06-16T20:15:04.257Z",
-      "updatedAt": "2026-01-26T21:43:26.885Z"
     }
   },
   {
@@ -10167,22 +10147,6 @@
       ],
       "date": "2025-10-24T09:11:00.692Z",
       "updatedAt": "2026-10-20T22:36:43.240Z"
-    }
-  },
-  {
-    "id": "fal-ai/vidu/q2/reference-to-image",
-    "name": "Vidu",
-    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
-      "status": "active",
-      "tags": [
-        "images-to-imag",
-        "reference-to-image"
-      ],
-      "date": "2025-12-02T15:15:16.476Z",
-      "updatedAt": "2026-10-20T22:22:16.477Z"
     }
   },
   {
@@ -14570,6 +14534,22 @@
     }
   },
   {
+    "id": "perceptron/isaac-01",
+    "name": "Isaac 0.1",
+    "url": "https://fal.run/perceptron/isaac-01",
+    "meta": {
+      "category": "vision",
+      "description": "Isaac-01 is a multimodal vision-language model from Perceptron for various vision language tasks.",
+      "status": "active",
+      "tags": [
+        "multimodal",
+        "vision"
+      ],
+      "date": "2025-09-17T15:12:22.823Z",
+      "updatedAt": "2026-10-20T22:26:04.358Z"
+    }
+  },
+  {
     "id": "pixelcut/background-removal",
     "name": "Pixelcut Background Remover",
     "url": "https://fal.run/pixelcut/background-removal",
@@ -15156,6 +15136,24 @@
         "image to depth"
       ],
       "date": "2026-11-16T19:40:06.066Z",
+      "updatedAt": "2026-12-04T23:04:25.127Z"
+    }
+  },
+  {
+    "id": "speridlabs/iris-z/small",
+    "name": "Iris-Z Small Depth Estimation",
+    "url": "https://fal.run/speridlabs/iris-z/small",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Estimates relative depth from a single image with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+      "status": "active",
+      "tags": [
+        "depth estimation",
+        "depth map",
+        "monocular depth",
+        "image to depth"
+      ],
+      "date": "2026-11-16T19:48:00.383Z",
       "updatedAt": "2026-12-04T23:04:25.127Z"
     }
   },
