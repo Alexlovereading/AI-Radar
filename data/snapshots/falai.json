@@ -4664,6 +4664,21 @@
     }
   },
   {
+    "id": "fal-ai/flux-pro/v1.1/redux",
+    "name": "FLUX1.1 [pro] Redux",
+    "url": "https://fal.run/fal-ai/flux-pro/v1.1/redux",
+    "meta": {
+      "category": "image-to-image",
+      "description": "FLUX1.1 [pro] Redux is a high-performance endpoint for the FLUX1.1 [pro] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
+      "status": "active",
+      "tags": [
+        "style transfer"
+      ],
+      "date": "2024-11-21T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:47:26.349Z"
+    }
+  },
+  {
     "id": "fal-ai/flux-pro/v1/erase",
     "name": "Flux Pro Erase",
     "url": "https://fal.run/fal-ai/flux-pro/v1/erase",
@@ -5029,6 +5044,19 @@
       "status": "active",
       "tags": [],
       "date": "2026-05-09T22:28:20.145Z",
+      "updatedAt": "2026-07-01T04:56:00.169Z"
+    }
+  },
+  {
+    "id": "fal-ai/hidream-o1-image/dev/edit",
+    "name": "Hidream O1 Image",
+    "url": "https://fal.run/fal-ai/hidream-o1-image/dev/edit",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Unified image generation with HiDream-O1-Image. Create, edit, and personalize high-resolution images up to 2K—single native model handles text-to-image, editing, and custom subjects without external components.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-05-09T22:30:26.882Z",
       "updatedAt": "2026-07-01T04:56:00.169Z"
     }
   },
@@ -7203,6 +7231,23 @@
     }
   },
   {
+    "id": "fal-ai/ltx-video-13b-distilled",
+    "name": "LTX Video-0.9.7 13B Distilled",
+    "url": "https://fal.run/fal-ai/ltx-video-13b-distilled",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate videos from prompts using LTX Video-0.9.7 13B Distilled and custom LoRA",
+      "status": "active",
+      "tags": [
+        "video",
+        "ltx-video",
+        "text-to-video"
+      ],
+      "date": "2025-05-17T01:49:06.775Z",
+      "updatedAt": "2026-10-20T22:34:20.078Z"
+    }
+  },
+  {
     "id": "fal-ai/ltx-video-13b-distilled/image-to-video",
     "name": "LTX Video-0.9.7 13B Distilled",
     "url": "https://fal.run/fal-ai/ltx-video-13b-distilled/image-to-video",
@@ -8101,6 +8146,23 @@
       ],
       "date": "2025-08-19T22:16:18.949Z",
       "updatedAt": "2026-10-20T21:52:29.017Z"
+    }
+  },
+  {
+    "id": "fal-ai/nucleus-image",
+    "name": "Nucleus Image",
+    "url": "https://fal.run/fal-ai/nucleus-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
+      "status": "active",
+      "tags": [
+        "stylized",
+        "transform",
+        "typography"
+      ],
+      "date": "2026-04-16T10:33:09.225Z",
+      "updatedAt": "2026-04-28T16:39:35.437Z"
     }
   },
   {
@@ -10184,6 +10246,22 @@
       ],
       "date": "2025-10-24T09:11:00.692Z",
       "updatedAt": "2026-10-20T22:36:43.240Z"
+    }
+  },
+  {
+    "id": "fal-ai/vidu/q2/reference-to-image",
+    "name": "Vidu",
+    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+      "status": "active",
+      "tags": [
+        "images-to-imag",
+        "reference-to-image"
+      ],
+      "date": "2025-12-02T15:15:16.476Z",
+      "updatedAt": "2026-10-20T22:22:16.477Z"
     }
   },
   {
@@ -12598,141 +12676,6 @@
     }
   },
   {
-    "id": "luma/agent/ray/v3.2/image-to-video",
-    "name": "Luma Ray 3.2 Image to Video",
-    "url": "https://fal.run/luma/agent/ray/v3.2/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Luma Ray 3.2 animates a source image into cinematic motion guided by a text prompt, preserving the starting frame's look while controlling resolution, duration, and seamless looping.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-09T11:24:05.002Z",
-      "updatedAt": "2026-10-20T22:39:10.896Z"
-    }
-  },
-  {
-    "id": "luma/agent/ray/v3.2/reframe",
-    "name": "Luma Ray 3.2 Reframe",
-    "url": "https://fal.run/luma/agent/ray/v3.2/reframe",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Luma Ray 3.2 reframes an existing video into a new aspect ratio guided by a text prompt, preserving the original footage frame-for-frame while controlling resolution and outpainting the surrounding canvas.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-11T08:09:45.301Z",
-      "updatedAt": "2026-10-20T22:39:13.546Z"
-    }
-  },
-  {
-    "id": "luma/agent/ray/v3.2/text-to-video",
-    "name": "Luma Ray 3.2 Text to Video",
-    "url": "https://fal.run/luma/agent/ray/v3.2/text-to-video",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Luma Ray 3.2 generates cinematic video from a text prompt, with control over resolution, duration, and seamless looping, plus reference images to lock in subject and style.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-09T11:19:52.469Z",
-      "updatedAt": "2026-12-23T22:19:02.828Z"
-    }
-  },
-  {
-    "id": "luma/agent/ray/v3.2/video-to-video",
-    "name": "Luma Ray 3.2 Video to Video",
-    "url": "https://fal.run/luma/agent/ray/v3.2/video-to-video",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Luma Ray 3.2 re-renders an existing video into new cinematic motion guided by a text prompt, preserving the source's look and movement while controlling resolution, duration, and HDR.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform",
-        "lipsync"
-      ],
-      "date": "2026-06-11T07:05:04.335Z",
-      "updatedAt": "2026-11-10T03:23:43.845Z"
-    }
-  },
-  {
-    "id": "luma/agent/uni-1/v1/edit",
-    "name": "Luma Uni-1 Edit",
-    "url": "https://fal.run/luma/agent/uni-1/v1/edit",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Luma Uni-1 Edit reworks a source image from a text instruction, preserving the original composition while applying style changes and following optional reference images to steer the result.",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2026-06-09T11:26:54.492Z",
-      "updatedAt": "2026-10-20T22:53:44.339Z"
-    }
-  },
-  {
-    "id": "luma/agent/uni-1/v1/max",
-    "name": "Luma Uni-1 Text to Image Max",
-    "url": "https://fal.run/luma/agent/uni-1/v1/max",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Luma Uni-1 Max generates a single image at the model's highest fidelity, delivering richer detail and stronger prompt adherence than the base tier for hero-quality stills.",
-      "status": "active",
-      "tags": [
-        "realism",
-        "typography",
-        "stylized"
-      ],
-      "date": "2026-06-09T11:30:43.343Z",
-      "updatedAt": "2026-10-20T22:54:16.069Z"
-    }
-  },
-  {
-    "id": "luma/agent/uni-1/v1/max/edit",
-    "name": "Luma Uni-1 Edit Max",
-    "url": "https://fal.run/luma/agent/uni-1/v1/max/edit",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Luma Uni-1 Max Edit applies text-guided edits to a source image at maximum fidelity, holding the original structure while honoring reference images for precise, high-detail revisions.",
-      "status": "active",
-      "tags": [
-        "realism",
-        "typography",
-        "stylized"
-      ],
-      "date": "2026-06-09T11:33:46.473Z",
-      "updatedAt": "2026-10-20T22:54:16.693Z"
-    }
-  },
-  {
-    "id": "luma/agent/uni-1/v1/text-to-image",
-    "name": "Luma Uni-1 Text to Image",
-    "url": "https://fal.run/luma/agent/uni-1/v1/text-to-image",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Luma Uni-1 turns a text prompt into a single high-fidelity image, with control over aspect ratio and visual style, plus optional web-sourced and reference-image guidance for sharper grounding.",
-      "status": "active",
-      "tags": [
-        "realism",
-        "typography",
-        "stylized"
-      ],
-      "date": "2026-06-09T11:36:07.061Z",
-      "updatedAt": "2026-10-20T22:54:17.024Z"
-    }
-  },
-  {
     "id": "meshy/n1/retexture",
     "name": "Meshy N1 Retexture",
     "url": "https://fal.run/meshy/n1/retexture",
@@ -14220,6 +14163,32 @@
     }
   },
   {
+    "id": "nvidia/nemotron-3-nano-omni/video",
+    "name": "Nemotron 3 Nano Omni",
+    "url": "https://fal.run/nvidia/nemotron-3-nano-omni/video",
+    "meta": {
+      "category": "video-to-text",
+      "description": "Video reasoning variant of NVIDIA's Nemotron 3 Nano Omni. 30B A3B hybrid Transformer-Mamba MoE - accepts video plus a prompt and returns text.",
+      "status": "active",
+      "tags": [
+        "nemotron",
+        "nvidia",
+        "video-to-text",
+        "video-understanding",
+        "video-reasoning",
+        "reasoning",
+        "agentic",
+        "agents",
+        "open-weights",
+        "hybrid-moe",
+        "mamba",
+        "30b-a3b"
+      ],
+      "date": "2026-04-27T21:44:33.078Z",
+      "updatedAt": "2026-05-13T14:51:21.172Z"
+    }
+  },
+  {
     "id": "nvidia/nemotron-3-nano-omni/vision",
     "name": "Nemotron 3 Nano Omni",
     "url": "https://fal.run/nvidia/nemotron-3-nano-omni/vision",
@@ -14633,6 +14602,22 @@
       ],
       "date": "2026-09-29T13:50:56.366Z",
       "updatedAt": "2026-12-24T18:23:15.550Z"
+    }
+  },
+  {
+    "id": "pixelcut/product-photo",
+    "name": "Pixelcut Product Photo",
+    "url": "https://fal.run/pixelcut/product-photo",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Pixelcut's Background Remover produces fast, high-quality cutouts built for e-commerce product imagery",
+      "status": "active",
+      "tags": [
+        "utility",
+        "editing"
+      ],
+      "date": "2026-07-28T16:43:20.059Z",
+      "updatedAt": "2026-08-14T23:22:45.467Z"
     }
   },
   {
@@ -15152,6 +15137,24 @@
         "image to depth"
       ],
       "date": "2026-11-16T19:40:06.066Z",
+      "updatedAt": "2026-12-04T23:04:25.127Z"
+    }
+  },
+  {
+    "id": "speridlabs/iris-z/small",
+    "name": "Iris-Z Small Depth Estimation",
+    "url": "https://fal.run/speridlabs/iris-z/small",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Estimates relative depth from a single image with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+      "status": "active",
+      "tags": [
+        "depth estimation",
+        "depth map",
+        "monocular depth",
+        "image to depth"
+      ],
+      "date": "2026-11-16T19:48:00.383Z",
       "updatedAt": "2026-12-04T23:04:25.127Z"
     }
   },

@@ -720088,6 +720088,28 @@
           "date": "2026-11-16T19:48:00.383Z",
           "updatedAt": "2026-12-04T23:04:25.127Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "speridlabs/iris-z/small",
+        "name": "Iris-Z Small Depth Estimation",
+        "url": "https://fal.run/speridlabs/iris-z/small",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Estimates relative depth from a single image with Iris-Z Small, the lighter variant of the FLUX.2-based joint RGB and depth model, returning a colorized depth map and a float32 log-depth array at the input resolution. An optional multi-seed ensemble combines up to 10 predictions for higher accuracy.",
+          "status": "active",
+          "tags": [
+            "depth estimation",
+            "depth map",
+            "monocular depth",
+            "image to depth"
+          ],
+          "date": "2026-11-16T19:48:00.383Z",
+          "updatedAt": "2026-12-04T23:04:25.127Z"
+        }
       }
     ]
   },
@@ -743437,6 +743459,26 @@
           "date": "2026-07-28T16:43:20.059Z",
           "updatedAt": "2026-08-14T23:22:45.467Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "pixelcut/product-photo",
+        "name": "Pixelcut Product Photo",
+        "url": "https://fal.run/pixelcut/product-photo",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Pixelcut's Background Remover produces fast, high-quality cutouts built for e-commerce product imagery",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-07-28T16:43:20.059Z",
+          "updatedAt": "2026-08-14T23:22:45.467Z"
+        }
       }
     ]
   },
@@ -763449,6 +763491,25 @@
           "date": "2024-11-21T00:00:00.000Z",
           "updatedAt": "2026-04-21T17:47:26.349Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-pro/v1.1/redux",
+        "name": "FLUX1.1 [pro] Redux",
+        "url": "https://fal.run/fal-ai/flux-pro/v1.1/redux",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "FLUX1.1 [pro] Redux is a high-performance endpoint for the FLUX1.1 [pro] model that enables rapid transformation of existing images, delivering high-quality style transfers and image modifications with the core FLUX capabilities.",
+          "status": "active",
+          "tags": [
+            "style transfer"
+          ],
+          "date": "2024-11-21T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:47:26.349Z"
+        }
       }
     ]
   },
@@ -767079,6 +767140,36 @@
         "name": "Nemotron 3 Nano Omni",
         "url": "https://fal.run/nvidia/nemotron-3-nano-omni/video",
         "detectedAt": "2026-12-16T11:09:54.314Z",
+        "meta": {
+          "category": "video-to-text",
+          "description": "Video reasoning variant of NVIDIA's Nemotron 3 Nano Omni. 30B A3B hybrid Transformer-Mamba MoE - accepts video plus a prompt and returns text.",
+          "status": "active",
+          "tags": [
+            "nemotron",
+            "nvidia",
+            "video-to-text",
+            "video-understanding",
+            "video-reasoning",
+            "reasoning",
+            "agentic",
+            "agents",
+            "open-weights",
+            "hybrid-moe",
+            "mamba",
+            "30b-a3b"
+          ],
+          "date": "2026-04-27T21:44:33.078Z",
+          "updatedAt": "2026-05-13T14:51:21.172Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "nvidia/nemotron-3-nano-omni/video",
+        "name": "Nemotron 3 Nano Omni",
+        "url": "https://fal.run/nvidia/nemotron-3-nano-omni/video",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
         "meta": {
           "category": "video-to-text",
           "description": "Video reasoning variant of NVIDIA's Nemotron 3 Nano Omni. 30B A3B hybrid Transformer-Mamba MoE - accepts video plus a prompt and returns text.",
@@ -775968,6 +776059,26 @@
         "name": "Vidu",
         "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
         "detectedAt": "2026-12-26T11:44:53.696Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+          "status": "active",
+          "tags": [
+            "images-to-imag",
+            "reference-to-image"
+          ],
+          "date": "2025-12-02T15:15:16.476Z",
+          "updatedAt": "2026-10-20T22:22:16.477Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vidu/q2/reference-to-image",
+        "name": "Vidu",
+        "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
         "meta": {
           "category": "image-to-image",
           "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
@@ -793945,6 +794056,27 @@
           "date": "2025-05-17T01:49:06.775Z",
           "updatedAt": "2026-10-20T22:34:20.078Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-video-13b-distilled",
+        "name": "LTX Video-0.9.7 13B Distilled",
+        "url": "https://fal.run/fal-ai/ltx-video-13b-distilled",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate videos from prompts using LTX Video-0.9.7 13B Distilled and custom LoRA",
+          "status": "active",
+          "tags": [
+            "video",
+            "ltx-video",
+            "text-to-video"
+          ],
+          "date": "2025-05-17T01:49:06.775Z",
+          "updatedAt": "2026-10-20T22:34:20.078Z"
+        }
       }
     ]
   },
@@ -799651,6 +799783,23 @@
           "date": "2026-05-09T22:30:26.882Z",
           "updatedAt": "2026-07-01T04:56:00.169Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/hidream-o1-image/dev/edit",
+        "name": "Hidream O1 Image",
+        "url": "https://fal.run/fal-ai/hidream-o1-image/dev/edit",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Unified image generation with HiDream-O1-Image. Create, edit, and personalize high-resolution images up to 2K—single native model handles text-to-image, editing, and custom subjects without external components.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-05-09T22:30:26.882Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
       }
     ]
   },
@@ -803020,6 +803169,27 @@
         "name": "Nucleus Image",
         "url": "https://fal.run/fal-ai/nucleus-image",
         "detectedAt": "2026-12-27T12:13:56.518Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform",
+            "typography"
+          ],
+          "date": "2026-04-16T10:33:09.225Z",
+          "updatedAt": "2026-04-28T16:39:35.437Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/nucleus-image",
+        "name": "Nucleus Image",
+        "url": "https://fal.run/fal-ai/nucleus-image",
+        "detectedAt": "2026-12-28T23:45:22.732Z",
         "meta": {
           "category": "text-to-image",
           "description": "Nucleus-Image is a text-to-image generation model built on a sparse mixture-of-experts (MoE) diffusion transformer architecture.",
