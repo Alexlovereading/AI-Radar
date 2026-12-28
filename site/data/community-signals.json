@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:45:06.964Z",
+  "generatedAt": "2026-12-28T09:15:26.287Z",
   "shanghaiDate": "2026-12-28",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "note": ""
     },
     {
@@ -85,49 +85,11 @@
       ],
       "meta": {
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "stars": 8385,
+        "stars": 8402,
         "starsToday": 675,
         "language": "Python"
       },
-      "detectedAt": "2026-12-28T08:45:02.342Z"
-    },
-    {
-      "slug": "github-trending-yushui2022-moltskin-browser",
-      "name": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "stars": 1479,
-        "starsToday": 227,
-        "language": "Python"
-      },
-      "detectedAt": "2026-12-28T08:45:02.345Z"
+      "detectedAt": "2026-12-28T09:15:22.504Z"
     },
     {
       "slug": "github-trending-agegr-pi-web",
@@ -161,11 +123,11 @@
       ],
       "meta": {
         "description": "Web UI for the pi coding agent",
-        "stars": 9673,
+        "stars": 9679,
         "starsToday": 200,
         "language": "TypeScript"
       },
-      "detectedAt": "2026-12-28T08:45:02.346Z"
+      "detectedAt": "2026-12-28T09:15:22.507Z"
     },
     {
       "slug": "github-trending-google-gemini-demolab",
@@ -199,11 +161,11 @@
       ],
       "meta": {
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "stars": 11512,
+        "stars": 11526,
         "starsToday": 504,
         "language": "JavaScript"
       },
-      "detectedAt": "2026-12-28T08:45:02.344Z"
+      "detectedAt": "2026-12-28T09:15:22.505Z"
     },
     {
       "slug": "github-trending-nvidia-warp",
@@ -237,11 +199,49 @@
       ],
       "meta": {
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "stars": 8362,
+        "stars": 8375,
         "starsToday": 230,
         "language": "Python"
       },
-      "detectedAt": "2026-12-28T08:45:02.348Z"
+      "detectedAt": "2026-12-28T09:15:22.509Z"
+    },
+    {
+      "slug": "github-trending-openai-whisper",
+      "name": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "stars": 116567,
+        "starsToday": 204,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-28T09:15:22.506Z"
     }
   ]
 }
