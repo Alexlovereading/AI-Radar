@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:25:15.588Z",
+  "generatedAt": "2026-12-28T10:45:00.668Z",
   "shanghaiDate": "2026-12-28",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 8,
+      "count": 6,
       "note": ""
     },
     {
@@ -85,23 +85,23 @@
       ],
       "meta": {
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "stars": 8436,
+        "stars": 8446,
         "starsToday": 675,
         "language": "Python"
       },
-      "detectedAt": "2026-12-28T10:25:12.585Z"
+      "detectedAt": "2026-12-28T10:44:58.036Z"
     },
     {
-      "slug": "github-trending-agegr-pi-web",
-      "name": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
+      "slug": "github-trending-thisnick-agent-wechat",
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
+      "score": 75,
+      "tier": "spotlight",
       "breakdown": [
         {
-          "points": 20,
+          "points": 26,
           "label": "主题与事件重要性"
         },
         {
@@ -122,50 +122,12 @@
         }
       ],
       "meta": {
-        "description": "Web UI for the pi coding agent",
-        "stars": 9692,
-        "starsToday": 200,
-        "language": "TypeScript"
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "stars": 2788,
+        "starsToday": 1183,
+        "language": "Rust"
       },
-      "detectedAt": "2026-12-28T10:25:12.587Z"
-    },
-    {
-      "slug": "github-trending-google-gemini-demolab",
-      "name": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 69,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "stars": 11552,
-        "starsToday": 504,
-        "language": "JavaScript"
-      },
-      "detectedAt": "2026-12-28T10:25:12.586Z"
+      "detectedAt": "2026-12-28T10:44:57.650Z"
     },
     {
       "slug": "github-trending-nvidia-warp",
@@ -199,16 +161,16 @@
       ],
       "meta": {
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "stars": 8393,
+        "stars": 8394,
         "starsToday": 230,
         "language": "Python"
       },
-      "detectedAt": "2026-12-28T10:25:12.589Z"
+      "detectedAt": "2026-12-28T10:44:58.034Z"
     },
     {
-      "slug": "github-trending-openai-whisper",
-      "name": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
+      "slug": "github-trending-opendatalab-mineru",
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -236,12 +198,50 @@
         }
       ],
       "meta": {
-        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-        "stars": 116591,
-        "starsToday": 204,
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "stars": 87728,
+        "starsToday": 963,
         "language": "Python"
       },
-      "detectedAt": "2026-12-28T10:25:12.587Z"
+      "detectedAt": "2026-12-28T10:44:58.036Z"
+    },
+    {
+      "slug": "github-trending-panniantong-agent-reach",
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "stars": 127827,
+        "starsToday": 1913,
+        "language": "Python"
+      },
+      "detectedAt": "2026-12-28T10:44:58.035Z"
     }
   ]
 }
