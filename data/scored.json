@@ -718011,6 +718011,27 @@
           "date": "2026-10-26T19:01:29.560Z",
           "updatedAt": "2026-11-19T00:13:49.663Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "blackforestlabs/flux-3/klein/base/trainer/edit",
+        "name": "FLUX 3 Klein Edit LoRA Trainer",
+        "url": "https://fal.run/blackforestlabs/flux-3/klein/base/trainer/edit",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "training",
+          "description": "Fine-tune FLUX 3 Image Klein on before/after image pairs to teach it a custom edit, with up to 10 input images per pair.",
+          "status": "active",
+          "tags": [
+            "flux",
+            "lora",
+            "fine-tuning"
+          ],
+          "date": "2026-10-26T19:01:29.560Z",
+          "updatedAt": "2026-11-19T00:13:49.663Z"
+        }
       }
     ]
   },
@@ -729793,6 +729814,23 @@
         "name": "Video",
         "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
         "detectedAt": "2026-12-20T11:25:02.944Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
+          "status": "active",
+          "tags": [],
+          "date": "2026-08-27T10:30:42.384Z",
+          "updatedAt": "2026-11-10T00:39:01.235Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/video/background-removal/green-screen-despill",
+        "name": "Video",
+        "url": "https://fal.run/bria/video/background-removal/green-screen-despill",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
         "meta": {
           "category": "video-to-video",
           "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges. ",
@@ -755825,6 +755863,31 @@
           "date": "2026-12-17T21:53:20.428Z",
           "updatedAt": "2026-12-17T21:55:04.252Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "meshy/t3-preview/text-to-3d",
+        "name": "Meshy T3 Preview Text to 3D",
+        "url": "https://fal.run/meshy/t3-preview/text-to-3d",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "text-to-3d",
+          "description": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and humanoid rigging.",
+          "status": "active",
+          "tags": [
+            "3d",
+            "text-to-3d",
+            "smart-topology",
+            "quad-mesh",
+            "textures",
+            "pbr",
+            "rigging"
+          ],
+          "date": "2026-12-17T21:53:20.428Z",
+          "updatedAt": "2026-12-17T21:55:04.252Z"
+        }
       }
     ]
   },
@@ -767651,6 +767714,55 @@
     ]
   },
   {
+    "key": "qwenimageedit2509",
+    "name": "Qwen Image Edit 2509",
+    "score": 5,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/qwen-image-edit-2509",
+        "name": "Qwen Image Edit 2509",
+        "url": "https://fal.run/fal-ai/qwen-image-edit-2509",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Endpoint for Qwen's Image Editing Plus model also known as Qwen-Image-Edit-2509. Has superior text editing capabilities and multi-image support.",
+          "status": "active",
+          "tags": [
+            "image-editing",
+            "image-to-image",
+            "high-quality-text"
+          ],
+          "date": "2025-12-15T21:06:45.628Z",
+          "updatedAt": "2026-01-26T21:41:57.412Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "wanvace14b",
     "name": "Wan VACE 14B",
     "score": 0,
@@ -777149,6 +777261,27 @@
         "name": "Stable Audio 3",
         "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-to-audio",
         "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Stable Audio 3 Small Music audio-to-audio is a 459 million parameter latent diffusion model that transforms input music into new variations up to 2 minutes guided by text prompts.",
+          "status": "active",
+          "tags": [
+            "music",
+            "style-transfer",
+            "remix"
+          ],
+          "date": "2026-05-22T15:47:07.213Z",
+          "updatedAt": "2026-07-01T04:56:00.169Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/stable-audio-3/small/music/audio-to-audio",
+        "name": "Stable Audio 3",
+        "url": "https://fal.run/fal-ai/stable-audio-3/small/music/audio-to-audio",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
         "meta": {
           "category": "audio-to-audio",
           "description": "Stable Audio 3 Small Music audio-to-audio is a 459 million parameter latent diffusion model that transforms input music into new variations up to 2 minutes guided by text prompts.",
@@ -796608,6 +796741,23 @@
           "date": "2025-11-28T16:14:11.401Z",
           "updatedAt": "2026-12-02T11:20:40.716Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "veed/video-background-removal/green-screen",
+        "name": "Video Background Removal",
+        "url": "https://fal.run/veed/video-background-removal/green-screen",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges.",
+          "status": "active",
+          "tags": [],
+          "date": "2025-11-28T16:14:11.401Z",
+          "updatedAt": "2026-12-02T11:20:40.716Z"
+        }
       }
     ]
   },
@@ -798775,6 +798925,23 @@
           "date": "2026-04-16T14:17:14.120Z",
           "updatedAt": "2026-04-26T23:11:58.879Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/heygen/v3/video-agent",
+        "name": "Heygen Video Agent",
+        "url": "https://fal.run/fal-ai/heygen/v3/video-agent",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate videos with a single prompt. Describe what you want in plain text, and the agent handles avatar selection, scripting, scene composition - all in one. \n",
+          "status": "active",
+          "tags": [],
+          "date": "2026-04-16T14:17:14.120Z",
+          "updatedAt": "2026-04-26T23:11:58.879Z"
+        }
       }
     ]
   },
@@ -799331,6 +799498,25 @@
           ],
           "date": "2025-08-23T10:55:07.548Z",
           "updatedAt": "2026-10-20T22:13:52.623Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v5/effects",
+        "name": "PixVerse V5 Effects",
+        "url": "https://fal.run/fal-ai/pixverse/v5/effects",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Generate high quality video clips with different effects using PixVerse v5",
+          "status": "active",
+          "tags": [
+            "image-to-video"
+          ],
+          "date": "2025-08-23T10:55:07.548Z",
+          "updatedAt": "2026-11-19T01:53:03.003Z"
         }
       }
     ]
@@ -802761,6 +802947,25 @@
           "date": "2025-12-01T16:59:49.183Z",
           "updatedAt": "2026-12-09T22:31:16.307Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/pixverse/v5.5/text-to-video",
+        "name": "PixVerse V5.5 Text To Video",
+        "url": "https://fal.run/fal-ai/pixverse/v5.5/text-to-video",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "Generate high quality video clips from text and image prompts using PixVerse v5.5",
+          "status": "active",
+          "tags": [
+            "text-to-video"
+          ],
+          "date": "2025-12-01T16:59:49.183Z",
+          "updatedAt": "2026-12-09T22:31:16.307Z"
+        }
       }
     ]
   },
@@ -802958,6 +803163,115 @@
           ],
           "date": "2025-09-18T01:02:59.169Z",
           "updatedAt": "2026-06-24T11:41:52.830Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/image-apps-v2/age-modify",
+        "name": "Age Modify",
+        "url": "https://fal.run/fal-ai/image-apps-v2/age-modify",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Modify a face to look younger or older while keeping identity realistic.",
+          "status": "active",
+          "tags": [
+            "age-transformation",
+            "face-editing"
+          ],
+          "date": "2025-09-18T01:02:59.169Z",
+          "updatedAt": "2026-06-24T11:41:52.830Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "ideogramupscale",
+    "name": "Ideogram Upscale",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ideogram/upscale",
+        "name": "Ideogram Upscale",
+        "url": "https://fal.run/fal-ai/ideogram/upscale",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Ideogram Upscale enhances the resolution of the reference image by up to 2X and might enhance the reference image too. Optionally refine outputs with a prompt for guided improvements.",
+          "status": "active",
+          "tags": [
+            "upscaling",
+            "high-res"
+          ],
+          "date": "2025-02-10T00:00:00.000Z",
+          "updatedAt": "2026-04-26T22:29:17.821Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "florence2largedetailedcaption",
+    "name": "Florence 2 Large Detailed Caption",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/florence-2-large/detailed-caption",
+        "name": "Florence 2 Large Detailed Caption",
+        "url": "https://fal.run/fal-ai/florence-2-large/detailed-caption",
+        "detectedAt": "2026-12-28T11:10:14.301Z",
+        "meta": {
+          "category": "vision",
+          "description": "Florence-2 is an advanced vision foundation model that uses a prompt-based approach to handle a wide range of vision and vision-language tasks",
+          "status": "active",
+          "tags": [
+            "captioning",
+            "multimodal",
+            "vision"
+          ],
+          "date": "2024-06-22T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:45:47.687Z"
         }
       }
     ]
