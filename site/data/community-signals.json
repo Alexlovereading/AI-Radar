@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:44:42.244Z",
+  "generatedAt": "2026-12-29T21:09:18.116Z",
   "shanghaiDate": "2026-12-30",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "stars": 5059,
+        "stars": 5063,
         "starsToday": 1875,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T20:44:39.352Z"
+      "detectedAt": "2026-12-29T21:09:15.372Z"
     },
     {
       "slug": "github-trending-infiniflow-ragflow",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "stars": 96595,
+        "stars": 96600,
         "starsToday": 273,
         "language": "Go"
       },
-      "detectedAt": "2026-12-29T20:44:39.381Z"
+      "detectedAt": "2026-12-29T21:09:15.402Z"
     },
     {
       "slug": "github-trending-panniantong-agent-reach",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 130093,
+        "stars": 130106,
         "starsToday": 1682,
         "language": "Python"
       },
-      "detectedAt": "2026-12-29T20:44:39.382Z"
+      "detectedAt": "2026-12-29T21:09:15.403Z"
     },
     {
       "slug": "github-trending-pbakaus-impeccable",
@@ -199,11 +199,50 @@
       ],
       "meta": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 132876,
+        "stars": 132887,
         "starsToday": 528,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T20:44:39.383Z"
+      "detectedAt": "2026-12-29T21:09:15.404Z"
+    },
+    {
+      "slug": "hackernews-51109643",
+      "name": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 66,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 6,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51109643",
+        "points": 29,
+        "comments": 15,
+        "num_comments": 15,
+        "created_at": "2026-12-29T20:40:52Z"
+      },
+      "detectedAt": "2026-12-29T21:09:16.391Z"
     }
   ]
 }
