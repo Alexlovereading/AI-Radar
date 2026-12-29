@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:10:55.597Z",
+  "generatedAt": "2026-12-29T14:25:53.345Z",
   "shanghaiDate": "2026-12-29",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "stars": 4872,
+        "stars": 4883,
         "starsToday": 1875,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T14:10:52.654Z"
+      "detectedAt": "2026-12-29T14:25:50.761Z"
     },
     {
       "slug": "github-trending-infiniflow-ragflow",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "stars": 96448,
+        "stars": 96452,
         "starsToday": 273,
         "language": "Go"
       },
-      "detectedAt": "2026-12-29T14:10:52.696Z"
+      "detectedAt": "2026-12-29T14:25:50.808Z"
     },
     {
       "slug": "github-trending-panniantong-agent-reach",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 129707,
+        "stars": 129723,
         "starsToday": 1682,
         "language": "Python"
       },
-      "detectedAt": "2026-12-29T14:10:52.696Z"
+      "detectedAt": "2026-12-29T14:25:50.809Z"
     },
     {
       "slug": "github-trending-pbakaus-impeccable",
@@ -199,11 +199,50 @@
       ],
       "meta": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 132576,
+        "stars": 132592,
         "starsToday": 528,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T14:10:52.697Z"
+      "detectedAt": "2026-12-29T14:25:50.810Z"
+    },
+    {
+      "slug": "hackernews-51104011",
+      "name": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 65,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 5,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51104011",
+        "points": 31,
+        "comments": 5,
+        "num_comments": 5,
+        "created_at": "2026-12-29T14:16:35Z"
+      },
+      "detectedAt": "2026-12-29T14:25:51.453Z"
     }
   ]
 }
