@@ -731777,6 +731777,26 @@
           "date": "2026-08-31T18:18:32.678Z",
           "updatedAt": "2026-09-01T21:51:13.659Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kling-video/o3/4k/video-to-video/reference",
+        "name": "Kling Video 4K Video to Video",
+        "url": "https://fal.run/fal-ai/kling-video/o3/4k/video-to-video/reference",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Kling's Native 4K is a video generation model that directly outputs professional-grade 4K video in one step, eliminating the need for post-production upscaling",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2026-08-31T18:18:32.678Z",
+          "updatedAt": "2026-09-01T21:51:13.659Z"
+        }
       }
     ]
   },
@@ -732873,6 +732893,25 @@
           "tags": [],
           "date": "2026-12-04T18:40:56.087Z",
           "updatedAt": "2026-12-04T18:40:56.087Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/rife",
+        "name": "RIFE",
+        "url": "https://fal.run/fal-ai/rife",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Interpolate images with RIFE - Real-Time Intermediate Flow Estimation",
+          "status": "active",
+          "tags": [
+            "interpolation"
+          ],
+          "date": "2025-07-22T20:22:14.996Z",
+          "updatedAt": "2026-06-24T16:20:56.785Z"
         }
       }
     ]
@@ -751328,6 +751367,28 @@
           "date": "2026-11-17T10:02:04.997Z",
           "updatedAt": "2026-11-20T21:13:45.485Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "kling/v4/long-image",
+        "name": "Kling Image V4 Long Image",
+        "url": "https://fal.run/kling/v4/long-image",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "text-to-image",
+          "description": "Generates long-form visual designs for webpages and ecommerce from a text prompt, with optional reference images and controls for length and resolution.",
+          "status": "active",
+          "tags": [
+            "text-to-image",
+            "long-image",
+            "webpage",
+            "ecommerce"
+          ],
+          "date": "2026-11-17T10:02:04.997Z",
+          "updatedAt": "2026-11-20T21:13:45.485Z"
+        }
       }
     ]
   },
@@ -751747,6 +751808,30 @@
         "name": "HeyGen Avatar 6 Turbo Identity to Video",
         "url": "https://fal.run/heygen/avatar-6/turbo/identity-to-video",
         "detectedAt": "2026-12-22T11:44:49.683Z",
+        "meta": {
+          "category": "text-to-video",
+          "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
+          "status": "active",
+          "tags": [
+            "heygen",
+            "avatar",
+            "talking-avatar",
+            "lip-sync",
+            "text-to-video",
+            "turbo"
+          ],
+          "date": "2026-11-16T19:51:38.770Z",
+          "updatedAt": "2026-11-25T03:23:38.627Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "heygen/avatar-6/turbo/identity-to-video",
+        "name": "HeyGen Avatar 6 Turbo Identity to Video",
+        "url": "https://fal.run/heygen/avatar-6/turbo/identity-to-video",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
         "meta": {
           "category": "text-to-video",
           "description": "HeyGen Avatar 6 Turbo, the lower-cost tier, generates a talking video of a stock HeyGen avatar speaking a text script in a selected HeyGen voice, or lip-synced to an uploaded audio file. Output is 1080p or 2K in 16:9, 9:16, 1:1, 4:5 or 5:4.",
@@ -758712,6 +758797,129 @@
     ]
   },
   {
+    "key": "mureka96songgeneration",
+    "name": "Mureka 9.6 Song Generation",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mureka/v9.6/generate/song",
+        "name": "Mureka 9.6 Song Generation",
+        "url": "https://fal.run/mureka/v9.6/generate/song",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generates up to three song variations from a text prompt or supplied lyrics, with controls for musical style, vocals, reference audio, melody and target duration.",
+          "status": "active",
+          "tags": [
+            "music",
+            "vocals",
+            "song generation"
+          ],
+          "date": "2026-12-24T12:01:09.790Z",
+          "updatedAt": "2026-12-29T03:23:48.974Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mureka96instrumentalgeneration",
+    "name": "Mureka 9.6 Instrumental Generation",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mureka/v9.6/generate/instrumental",
+        "name": "Mureka 9.6 Instrumental Generation",
+        "url": "https://fal.run/mureka/v9.6/generate/instrumental",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Generates up to three instrumental variations without vocals from a text description or a previously uploaded instrumental reference.",
+          "status": "active",
+          "tags": [
+            "music",
+            "instrumental",
+            "music generation"
+          ],
+          "date": "2026-12-24T12:01:48.673Z",
+          "updatedAt": "2026-12-28T12:19:53.495Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mureka96songstreaming",
+    "name": "Mureka 9.6 Song Streaming",
+    "score": 15,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "mureka/v9.6/generate/song/stream",
+        "name": "Mureka 9.6 Song Streaming",
+        "url": "https://fal.run/mureka/v9.6/generate/song/stream",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "Streams a song from a text prompt or supplied lyrics as the audio becomes available, with controls for musical style, vocals, reference audio, melody and target duration.",
+          "status": "active",
+          "tags": [
+            "music",
+            "vocals",
+            "streaming"
+          ],
+          "date": "2026-12-24T12:01:47.472Z",
+          "updatedAt": "2026-12-29T03:23:48.970Z"
+        }
+      }
+    ]
+  },
+  {
     "key": "flux1kreadevinpaintingwithloras",
     "name": "FLUX.1 Krea [dev] Inpainting with LoRAs",
     "score": 5,
@@ -761732,6 +761940,26 @@
           "date": "2025-11-25T19:41:48.103Z",
           "updatedAt": "2026-11-19T00:22:35.220Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/flux-2-lora-gallery/apartment-staging",
+        "name": "Flux 2 Lora Gallery",
+        "url": "https://fal.run/fal-ai/flux-2-lora-gallery/apartment-staging",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Virtually furnishes an empty apartment",
+          "status": "active",
+          "tags": [
+            "stylized",
+            "transform"
+          ],
+          "date": "2025-11-25T19:29:04.658Z",
+          "updatedAt": "2026-11-19T00:23:34.330Z"
+        }
       }
     ]
   },
@@ -763192,6 +763420,26 @@
         "name": "Qwen 3 TTS - Clone Voice [0.6B]",
         "url": "https://fal.run/fal-ai/qwen-3-tts/clone-voice/0.6b",
         "detectedAt": "2026-12-24T11:44:41.204Z",
+        "meta": {
+          "category": "audio-to-audio",
+          "description": "Clone your voices using Qwen3-TTS Clone-Voice model with zero shot cloning capabilities and use it on text-to-speech models to create speeches of yours!",
+          "status": "active",
+          "tags": [
+            "clone-voice",
+            "voice-clone"
+          ],
+          "date": "2026-01-26T16:19:27.641Z",
+          "updatedAt": "2026-04-21T17:53:20.359Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/qwen-3-tts/clone-voice/0.6b",
+        "name": "Qwen 3 TTS - Clone Voice [0.6B]",
+        "url": "https://fal.run/fal-ai/qwen-3-tts/clone-voice/0.6b",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
         "meta": {
           "category": "audio-to-audio",
           "description": "Clone your voices using Qwen3-TTS Clone-Voice model with zero shot cloning capabilities and use it on text-to-speech models to create speeches of yours!",
@@ -764831,6 +765079,23 @@
           "tags": [],
           "date": "2026-03-14T01:55:22.809Z",
           "updatedAt": "2026-10-20T22:09:31.100Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/ltx-2.3-22b/reference-video-to-video",
+        "name": "LTX-2.3 22B",
+        "url": "https://fal.run/fal-ai/ltx-2.3-22b/reference-video-to-video",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Generate video with audio from reference video, text and images using LTX-2.3",
+          "status": "active",
+          "tags": [],
+          "date": "2026-04-14T21:51:07.870Z",
+          "updatedAt": "2026-10-20T22:10:58.650Z"
         }
       }
     ]
@@ -766979,6 +767244,26 @@
           ],
           "date": "2024-12-16T00:00:00.000Z",
           "updatedAt": "2026-04-21T23:40:51.997Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/minimax/video-01/image-to-video",
+        "name": "MiniMax (Hailuo AI) Video 01",
+        "url": "https://fal.run/fal-ai/minimax/video-01/image-to-video",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "image-to-video",
+          "description": "Generate video clips from your images using MiniMax Video model",
+          "status": "active",
+          "tags": [
+            "motion",
+            "transformation"
+          ],
+          "date": "2024-10-30T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:52:17.032Z"
         }
       }
     ]
@@ -776675,6 +776960,26 @@
         "name": "Finegrain Eraser",
         "url": "https://fal.run/fal-ai/finegrain-eraser",
         "detectedAt": "2026-12-23T11:44:35.678Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Finegrain Eraser removes objects—along with their shadows, reflections, and lighting artifacts—using only natural language, seamlessly filling the scene with contextually accurate content.",
+          "status": "active",
+          "tags": [
+            "utility",
+            "editing"
+          ],
+          "date": "2025-04-09T19:56:33.112Z",
+          "updatedAt": "2026-10-20T22:01:09.957Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/finegrain-eraser",
+        "name": "Finegrain Eraser",
+        "url": "https://fal.run/fal-ai/finegrain-eraser",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
         "meta": {
           "category": "image-to-image",
           "description": "Finegrain Eraser removes objects—along with their shadows, reflections, and lighting artifacts—using only natural language, seamlessly filling the scene with contextually accurate content.",
@@ -789145,6 +789450,25 @@
         "name": "Kokoro TTS (French)",
         "url": "https://fal.run/fal-ai/kokoro/french",
         "detectedAt": "2026-09-06T10:13:47.687Z",
+        "meta": {
+          "category": "text-to-audio",
+          "description": "An expressive and natural French text-to-speech model for both European and Canadian French.",
+          "status": "active",
+          "tags": [
+            "speech"
+          ],
+          "date": "2025-02-14T00:00:00.000Z",
+          "updatedAt": "2026-04-21T17:50:37.708Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/kokoro/french",
+        "name": "Kokoro TTS (French)",
+        "url": "https://fal.run/fal-ai/kokoro/french",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
         "meta": {
           "category": "text-to-audio",
           "description": "An expressive and natural French text-to-speech model for both European and Canadian French.",
@@ -804041,6 +804365,23 @@
           "date": "2026-06-18T00:02:46.287Z",
           "updatedAt": "2026-12-19T03:23:17.544Z"
         }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/boogu-image/edit",
+        "name": "Boogu Image",
+        "url": "https://fal.run/fal-ai/boogu-image/edit",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "Image To Image Model using Boogu-Image",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-18T00:07:26.592Z",
+          "updatedAt": "2026-12-19T03:23:17.557Z"
+        }
       }
     ]
   },
@@ -807276,6 +807617,27 @@
         "name": "VibeVoice 1.5B",
         "url": "https://fal.run/fal-ai/vibevoice",
         "detectedAt": "2026-12-22T11:44:49.683Z",
+        "meta": {
+          "category": "text-to-speech",
+          "description": "Generate long, expressive multi-voice speech using Microsoft's powerful TTS",
+          "status": "active",
+          "tags": [
+            "text-to-speech",
+            "multi-speaker",
+            "podcast"
+          ],
+          "date": "2025-08-27T14:33:10.717Z",
+          "updatedAt": "2026-10-20T22:54:19.167Z"
+        }
+      },
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "fal-ai/vibevoice",
+        "name": "VibeVoice 1.5B",
+        "url": "https://fal.run/fal-ai/vibevoice",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
         "meta": {
           "category": "text-to-speech",
           "description": "Generate long, expressive multi-voice speech using Microsoft's powerful TTS",
@@ -811739,6 +812101,92 @@
           ],
           "date": "2026-02-23T11:28:54.474Z",
           "updatedAt": "2026-05-20T14:06:27.948Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "h3maxinsertvideo",
+    "name": "H3 Max Insert Video",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "minimax/h3-max/insert-video",
+        "name": "H3 Max Insert Video",
+        "url": "https://fal.run/minimax/h3-max/insert-video",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "video-to-video",
+          "description": "Insert a new scene into an existing video with H3 Max. Guide the scene with a prompt, reference images, or reference videos, then return to the original footage.",
+          "status": "active",
+          "tags": [
+            "video-to-video",
+            "video-editing",
+            "scene-insertion"
+          ],
+          "date": "2026-09-28T23:44:04.870Z",
+          "updatedAt": "2026-12-10T22:52:34.966Z"
+        }
+      }
+    ]
+  },
+  {
+    "key": "genfill",
+    "name": "Genfill",
+    "score": 0,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": -20,
+        "label": "directory entry predates detection by more than 90 days"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "falai",
+        "sourceLabel": "fal.ai",
+        "category": "model-directory",
+        "id": "bria/genfill/v2",
+        "name": "Genfill",
+        "url": "https://fal.run/bria/genfill/v2",
+        "detectedAt": "2026-12-29T11:09:14.213Z",
+        "meta": {
+          "category": "image-to-image",
+          "description": "The GenFill Route enables the generation of objects by prompt in a specific region of an image.\nYou can define the area for object generation by using a mask that outlines the region where the object will be created. Our model is optimized to work seamlessly with blob-shaped masks.",
+          "status": "active",
+          "tags": [],
+          "date": "2026-06-08T16:59:30.074Z",
+          "updatedAt": "2026-07-07T04:56:56.828Z"
         }
       }
     ]
