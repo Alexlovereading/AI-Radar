@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:30:48.225Z",
+  "generatedAt": "2026-12-29T12:44:40.129Z",
   "shanghaiDate": "2026-12-29",
   "sources": [
     {
@@ -48,11 +48,50 @@
       "key": "google-trends",
       "label": "Google Trends",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "note": ""
     }
   ],
   "items": [
+    {
+      "slug": "hackernews-51101985",
+      "name": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 76,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 16,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51101985",
+        "points": 88,
+        "comments": 37,
+        "num_comments": 37,
+        "created_at": "2026-12-29T11:12:53Z"
+      },
+      "detectedAt": "2026-12-29T12:44:38.269Z"
+    },
     {
       "slug": "github-trending-thisnick-agent-wechat",
       "name": "thisnick/agent-wechat",
@@ -85,50 +124,11 @@
       ],
       "meta": {
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "stars": 4751,
+        "stars": 4769,
         "starsToday": 1875,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T12:30:38.376Z"
-    },
-    {
-      "slug": "hackernews-51101985",
-      "name": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 72,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 12,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=51101985",
-        "points": 66,
-        "comments": 25,
-        "num_comments": 25,
-        "created_at": "2026-12-29T11:12:53Z"
-      },
-      "detectedAt": "2026-12-29T12:30:46.395Z"
+      "detectedAt": "2026-12-29T12:44:37.579Z"
     },
     {
       "slug": "github-trending-infiniflow-ragflow",
@@ -162,11 +162,11 @@
       ],
       "meta": {
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "stars": 96400,
+        "stars": 96407,
         "starsToday": 273,
         "language": "Go"
       },
-      "detectedAt": "2026-12-29T12:30:38.656Z"
+      "detectedAt": "2026-12-29T12:44:37.609Z"
     },
     {
       "slug": "github-trending-panniantong-agent-reach",
@@ -200,11 +200,11 @@
       ],
       "meta": {
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 129584,
+        "stars": 129596,
         "starsToday": 1682,
         "language": "Python"
       },
-      "detectedAt": "2026-12-29T12:30:38.657Z"
+      "detectedAt": "2026-12-29T12:44:37.609Z"
     },
     {
       "slug": "github-trending-pbakaus-impeccable",
@@ -238,11 +238,11 @@
       ],
       "meta": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 132495,
+        "stars": 132507,
         "starsToday": 528,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T12:30:38.658Z"
+      "detectedAt": "2026-12-29T12:44:37.610Z"
     }
   ]
 }
