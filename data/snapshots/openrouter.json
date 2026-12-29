@@ -1096,8 +1096,8 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
     "meta": {
       "pricing": {
-        "prompt": "0.00000085866",
-        "completion": "0.0000015217",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -2050,8 +2050,9 @@
     "url": "https://openrouter.ai/google/gemma-4-31b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004"
+        "prompt": "0.00000008",
+        "completion": "0.000000133",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 262144
     }
@@ -2512,6 +2513,7 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576
@@ -5298,9 +5300,8 @@
     "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
     "meta": {
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.0000008",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.00000009",
+        "completion": "0.00000055"
       },
       "context_length": 262144
     }
