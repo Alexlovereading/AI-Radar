@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:09:07.931Z",
+  "generatedAt": "2026-12-29T19:25:27.145Z",
   "shanghaiDate": "2026-12-30",
   "sources": [
     {
@@ -54,6 +54,45 @@
   ],
   "items": [
     {
+      "slug": "hackernews-51107845",
+      "name": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 78,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 18,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51107845",
+        "points": 95,
+        "comments": 45,
+        "num_comments": 45,
+        "created_at": "2026-12-29T18:35:08Z"
+      },
+      "detectedAt": "2026-12-29T19:25:25.363Z"
+    },
+    {
       "slug": "github-trending-thisnick-agent-wechat",
       "name": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
@@ -85,50 +124,11 @@
       ],
       "meta": {
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "stars": 5042,
+        "stars": 5044,
         "starsToday": 1875,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T19:09:04.147Z"
-    },
-    {
-      "slug": "hackernews-51107845",
-      "name": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 71,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 11,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=51107845",
-        "points": 58,
-        "comments": 24,
-        "num_comments": 24,
-        "created_at": "2026-12-29T18:35:08Z"
-      },
-      "detectedAt": "2026-12-29T19:09:06.054Z"
+      "detectedAt": "2026-12-29T19:25:21.542Z"
     },
     {
       "slug": "github-trending-infiniflow-ragflow",
@@ -162,11 +162,11 @@
       ],
       "meta": {
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "stars": 96560,
+        "stars": 96564,
         "starsToday": 273,
         "language": "Go"
       },
-      "detectedAt": "2026-12-29T19:09:04.173Z"
+      "detectedAt": "2026-12-29T19:25:21.899Z"
     },
     {
       "slug": "github-trending-panniantong-agent-reach",
@@ -200,11 +200,11 @@
       ],
       "meta": {
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 130029,
+        "stars": 130039,
         "starsToday": 1682,
         "language": "Python"
       },
-      "detectedAt": "2026-12-29T19:09:04.174Z"
+      "detectedAt": "2026-12-29T19:25:21.899Z"
     },
     {
       "slug": "github-trending-pbakaus-impeccable",
@@ -238,11 +238,11 @@
       ],
       "meta": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "stars": 132809,
+        "stars": 132821,
         "starsToday": 528,
         "language": "Rust"
       },
-      "detectedAt": "2026-12-29T19:09:04.175Z"
+      "detectedAt": "2026-12-29T19:25:21.900Z"
     }
   ]
 }
