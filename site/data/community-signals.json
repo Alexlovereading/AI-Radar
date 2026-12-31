@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:25:48.794Z",
+  "generatedAt": "2026-12-31T15:45:07.272Z",
   "shanghaiDate": "2026-12-31",
   "sources": [
     {
@@ -54,6 +54,45 @@
   ],
   "items": [
     {
+      "slug": "hackernews-51133672",
+      "name": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 89,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 29,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51133672",
+        "points": 179,
+        "comments": 68,
+        "num_comments": 68,
+        "created_at": "2026-12-31T15:01:25Z"
+      },
+      "detectedAt": "2026-12-31T15:45:05.136Z"
+    },
+    {
       "slug": "github-trending-bytedance-deer-flow",
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
@@ -85,50 +124,11 @@
       ],
       "meta": {
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "stars": 88092,
-        "starsToday": 329,
+        "stars": 88099,
+        "starsToday": 403,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T15:25:46.167Z"
-    },
-    {
-      "slug": "hackernews-51133672",
-      "name": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 74,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 14,
-          "label": "当天热度"
-        },
-        {
-          "points": 10,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "hnUrl": "https://news.ycombinator.com/item?id=51133672",
-        "points": 78,
-        "comments": 25,
-        "num_comments": 25,
-        "created_at": "2026-12-31T15:01:25Z"
-      },
-      "detectedAt": "2026-12-31T15:25:46.954Z"
+      "detectedAt": "2026-12-31T15:45:02.935Z"
     },
     {
       "slug": "github-trending-opendatalab-mineru",
@@ -162,11 +162,11 @@
       ],
       "meta": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 90329,
+        "stars": 90334,
         "starsToday": 971,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T15:25:46.140Z"
+      "detectedAt": "2026-12-31T15:45:02.890Z"
     }
   ]
 }
