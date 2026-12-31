@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:09:19.226Z",
+  "generatedAt": "2026-12-31T21:24:41.375Z",
   "shanghaiDate": "2027-01-01",
   "sources": [
     {
@@ -48,7 +48,7 @@
       "key": "google-trends",
       "label": "Google Trends",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     }
   ],
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "stars": 88208,
+        "stars": 88218,
         "starsToday": 403,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T21:09:16.543Z"
+      "detectedAt": "2026-12-31T21:24:38.627Z"
     },
     {
       "slug": "github-trending-opendatalab-mineru",
@@ -123,11 +123,53 @@
       ],
       "meta": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 90485,
+        "stars": 90493,
         "starsToday": 971,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T21:09:16.518Z"
+      "detectedAt": "2026-12-31T21:24:38.349Z"
+    },
+    {
+      "slug": "google-trends-grok-5",
+      "name": "grok 5",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends",
+      "score": 58,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 0,
+          "label": "当天热度"
+        },
+        {
+          "points": 8,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "approxTraffic": 500,
+        "approxTrafficRaw": "500+",
+        "pubDate": "Thu, 31 Dec 2026 13:10:00 -0800",
+        "relatedNews": [
+          "Introducing Grok 5",
+          "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+          "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits"
+        ]
+      },
+      "detectedAt": "2026-12-31T21:24:41.373Z"
     }
   ]
 }
