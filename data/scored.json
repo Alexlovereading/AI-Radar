@@ -61,6 +61,67 @@
     ]
   },
   {
+    "key": "kimik32flash",
+    "name": "Kimi K3.2 Flash",
+    "score": 80,
+    "tier": "full-site",
+    "breakdown": [
+      {
+        "points": 55,
+        "label": "major lab announced a named or versioned model"
+      },
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "name looks like a distinct model/version release"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "kimi",
+        "sourceLabel": "Moonshot AI (Kimi)",
+        "category": "official-source",
+        "id": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "name": "Kimi K3.2 Flash",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "detectedAt": "2026-12-22T02:13:50.640Z",
+        "meta": {
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "source": "ollama",
+        "sourceLabel": "Ollama",
+        "category": "model-directory",
+        "id": "kimi-k3.2-flash",
+        "name": "kimi-k3.2-flash",
+        "url": "https://ollama.com/library/kimi-k3.2-flash",
+        "detectedAt": "2026-12-31T17:44:30.347Z",
+        "meta": {
+          "description": null,
+          "capabilities": [
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "pulls": null,
+          "tags": null,
+          "updatedRelative": null,
+          "updatedAt": null
+        }
+      }
+    ]
+  },
+  {
     "key": "buildmorenaturalvoiceexperienceswithgptlive1intheapi",
     "name": "Build more natural voice experiences with GPT‑Live‑1 in the API",
     "score": 60,
@@ -6153,38 +6214,6 @@
             "Startup"
           ],
           "contentSnippet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
-        }
-      }
-    ]
-  },
-  {
-    "key": "kimik32flash",
-    "name": "Kimi K3.2 Flash",
-    "score": 55,
-    "tier": "launch-today",
-    "breakdown": [
-      {
-        "points": 55,
-        "label": "major lab announced a named or versioned model"
-      }
-    ],
-    "manualOverrides": {
-      "beatsPopularModelOnBenchmark": null,
-      "youtubeTutorialAppeared": null,
-      "googleAutocompleteAppeared": null,
-      "singleBloggerRepost": null
-    },
-    "items": [
-      {
-        "source": "kimi",
-        "sourceLabel": "Moonshot AI (Kimi)",
-        "category": "official-source",
-        "id": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "name": "Kimi K3.2 Flash",
-        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "detectedAt": "2026-12-22T02:13:50.640Z",
-        "meta": {
-          "date": "2026-12-21"
         }
       }
     ]
