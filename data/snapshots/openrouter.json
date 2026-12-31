@@ -2602,18 +2602,6 @@
     }
   },
   {
-    "id": "microsoft/phi-4",
-    "name": "Microsoft: Phi 4",
-    "url": "https://openrouter.ai/microsoft/phi-4",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000014"
-      },
-      "context_length": 16384
-    }
-  },
-  {
     "id": "minimax/minimax-m2.5",
     "name": "MiniMax: MiniMax M2.5",
     "url": "https://openrouter.ai/minimax/minimax-m2.5",
@@ -2704,32 +2692,6 @@
         "input_cache_read": "0.00000005"
       },
       "context_length": 1048576
-    }
-  },
-  {
-    "id": "mistralai/codestral-2508",
-    "name": "Mistral: Codestral 2508",
-    "url": "https://openrouter.ai/mistralai/codestral-2508",
-    "meta": {
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000009",
-        "input_cache_read": "0.00000003"
-      },
-      "context_length": 256000
-    }
-  },
-  {
-    "id": "mistralai/codestral-2508:batch",
-    "name": "Mistral: Codestral 2508 (batch)",
-    "url": "https://openrouter.ai/mistralai/codestral-2508:batch",
-    "meta": {
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000045",
-        "input_cache_read": "0.000000015"
-      },
-      "context_length": 256000
     }
   },
   {

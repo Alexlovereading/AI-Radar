@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:45:20.746Z",
+  "generatedAt": "2026-12-31T13:09:55.424Z",
   "shanghaiDate": "2026-12-31",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "stars": 88026,
+        "stars": 88038,
         "starsToday": 329,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T12:45:11.039Z"
+      "detectedAt": "2026-12-31T13:09:52.796Z"
     },
     {
       "slug": "github-trending-opendatalab-mineru",
@@ -123,11 +123,50 @@
       ],
       "meta": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 90237,
+        "stars": 90247,
         "starsToday": 971,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T12:45:10.772Z"
+      "detectedAt": "2026-12-31T13:09:52.604Z"
+    },
+    {
+      "slug": "hackernews-51130664",
+      "name": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 63,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 5,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 8,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51130664",
+        "points": 25,
+        "comments": 8,
+        "num_comments": 8,
+        "created_at": "2026-12-31T09:58:59Z"
+      },
+      "detectedAt": "2026-12-31T13:09:53.542Z"
     }
   ]
 }
