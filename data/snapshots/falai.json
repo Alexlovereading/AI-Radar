@@ -100,23 +100,6 @@
     }
   },
   {
-    "id": "alibaba/happy-horse/video-edit",
-    "name": "Happy Horse Video Edit",
-    "url": "https://fal.run/alibaba/happy-horse/video-edit",
-    "meta": {
-      "category": "video-to-video",
-      "description": "HappyHorse video editing supports advanced video editing through natural language instructions. It allows for local or global editing of video elements using up to 5 reference images.",
-      "status": "active",
-      "tags": [
-        "happy-horse",
-        "video-editing",
-        "video-to-video"
-      ],
-      "date": "2026-04-27T11:41:55.310Z",
-      "updatedAt": "2026-10-20T22:08:18.060Z"
-    }
-  },
-  {
     "id": "alibaba/happy-wan/edit-video",
     "name": "HappyWan Edit Video",
     "url": "https://fal.run/alibaba/happy-wan/edit-video",
@@ -182,23 +165,6 @@
       ],
       "date": "2026-12-07T16:50:23.966Z",
       "updatedAt": "2026-12-17T03:23:13.172Z"
-    }
-  },
-  {
-    "id": "alibaba/happy-wan/prime/extend-video",
-    "name": "HappyWan Prime Extend Video",
-    "url": "https://fal.run/alibaba/happy-wan/prime/extend-video",
-    "meta": {
-      "category": "video-to-video",
-      "description": "HappyWan Prime extends a video using a text prompt and optional reference videos. It returns only the new segment, with output options including 4K and 4K HDR.",
-      "status": "active",
-      "tags": [
-        "video",
-        "extend-video",
-        "happy-wan"
-      ],
-      "date": "2026-12-07T16:50:32.887Z",
-      "updatedAt": "2026-12-22T00:19:17.775Z"
     }
   },
   {
@@ -1003,6 +969,23 @@
     }
   },
   {
+    "id": "blackforestlabs/flux-3/klein/edit-image/lora",
+    "name": "FLUX 3 Klein Edit LoRA",
+    "url": "https://fal.run/blackforestlabs/flux-3/klein/edit-image/lora",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Edit images fast with distilled FLUX 3 Image Klein and up to 3 custom LoRAs.",
+      "status": "active",
+      "tags": [
+        "flux",
+        "lora",
+        "editing"
+      ],
+      "date": "2026-10-26T19:19:54.998Z",
+      "updatedAt": "2026-12-10T19:23:18.213Z"
+    }
+  },
+  {
     "id": "blackforestlabs/flux-3/klein/text-to-image",
     "name": "FLUX.3 Klein",
     "url": "https://fal.run/blackforestlabs/flux-3/klein/text-to-image",
@@ -1261,6 +1244,27 @@
         "licensed AI"
       ],
       "date": "2026-09-17T15:59:22.167Z",
+      "updatedAt": "2026-11-10T00:39:01.235Z"
+    }
+  },
+  {
+    "id": "bria/fibo-edit-1.5/virtual-try-on",
+    "name": "Bria Virtual Try-On (FIBO-Edit-1.5)",
+    "url": "https://fal.run/bria/fibo-edit-1.5/virtual-try-on",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Bria Virtual Try-On edits a person photo to show the subject wearing garments or accessories from one to three reference images, guided by optional text instructions. Built on FIBO-Edit-1.5, it supports multi-garment changes and preserves the source aspect ratio by default.",
+      "status": "active",
+      "tags": [
+        "virtual try-on",
+        "fashion tech",
+        "apparel",
+        "e-commerce",
+        "garment visualization",
+        "fitting room",
+        "image editing"
+      ],
+      "date": "2026-09-17T15:59:36.855Z",
       "updatedAt": "2026-11-10T00:39:01.235Z"
     }
   },
@@ -1946,6 +1950,19 @@
     }
   },
   {
+    "id": "bytedance/seedance-2.5/us/draft/complete",
+    "name": "Seedance 2.5 US Draft Complete",
+    "url": "https://fal.run/bytedance/seedance-2.5/us/draft/complete",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Draft completion endpoint for Seedance 2.5 US - submit a draft id to regenerate the task at 1080p or 4K.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-10-30T16:12:34.390Z",
+      "updatedAt": "2026-11-23T03:23:15.891Z"
+    }
+  },
+  {
     "id": "bytedance/seedance-2.5/us/image-to-video",
     "name": "Seedance 2.5 US Image to Video",
     "url": "https://fal.run/bytedance/seedance-2.5/us/image-to-video",
@@ -2393,6 +2410,24 @@
       "tags": [],
       "date": "2026-12-23T01:46:59.978Z",
       "updatedAt": "2026-12-23T02:58:39.389Z"
+    }
+  },
+  {
+    "id": "descript/lipsync/v2.5",
+    "name": "Descript Lip Sync v2.5",
+    "url": "https://fal.run/descript/lipsync/v2.5",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Synchronizes the mouth movements of a single visible speaker in a video to replacement speech audio, with configurable handling for mismatched audio and video lengths.",
+      "status": "active",
+      "tags": [
+        "video",
+        "lip sync",
+        "dubbing",
+        "video editing"
+      ],
+      "date": "2026-12-08T21:59:21.391Z",
+      "updatedAt": "2026-12-16T18:20:57.561Z"
     }
   },
   {
@@ -3647,21 +3682,6 @@
     }
   },
   {
-    "id": "fal-ai/ffmpeg-api/waveform",
-    "name": "FFmpeg API Waveform",
-    "url": "https://fal.run/fal-ai/ffmpeg-api/waveform",
-    "meta": {
-      "category": "json",
-      "description": "Get waveform data from audio files using FFmpeg API.",
-      "status": "active",
-      "tags": [
-        "ffmpeg"
-      ],
-      "date": "2025-01-22T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:40.055Z"
-    }
-  },
-  {
     "id": "fal-ai/film",
     "name": "FILM",
     "url": "https://fal.run/fal-ai/film",
@@ -3774,23 +3794,6 @@
     }
   },
   {
-    "id": "fal-ai/florence-2-large/object-detection",
-    "name": "Florence-2 Large",
-    "url": "https://fal.run/fal-ai/florence-2-large/object-detection",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Florence-2 is an advanced vision foundation model that uses a prompt-based approach to handle a wide range of vision and vision-language tasks",
-      "status": "active",
-      "tags": [
-        "detection",
-        "multimodal",
-        "vision"
-      ],
-      "date": "2024-06-22T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:48.930Z"
-    }
-  },
-  {
     "id": "fal-ai/florence-2-large/ocr",
     "name": "Florence 2 Large OCR",
     "url": "https://fal.run/fal-ai/florence-2-large/ocr",
@@ -3822,23 +3825,6 @@
       ],
       "date": "2024-06-22T00:00:00.000Z",
       "updatedAt": "2026-04-21T17:45:50.553Z"
-    }
-  },
-  {
-    "id": "fal-ai/florence-2-large/open-vocabulary-detection",
-    "name": "Florence-2 Large",
-    "url": "https://fal.run/fal-ai/florence-2-large/open-vocabulary-detection",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Florence-2 is an advanced vision foundation model that uses a prompt-based approach to handle a wide range of vision and vision-language tasks",
-      "status": "active",
-      "tags": [
-        "multimodal",
-        "vision",
-        "detection"
-      ],
-      "date": "2024-06-22T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:45:51.092Z"
     }
   },
   {
@@ -4397,22 +4383,6 @@
     }
   },
   {
-    "id": "fal-ai/flux-kontext-lora",
-    "name": "Flux Kontext Lora",
-    "url": "https://fal.run/fal-ai/flux-kontext-lora",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Fast endpoint for the FLUX.1 Kontext [dev] model with LoRA support, enabling rapid and high-quality image editing using pre-trained LoRA adaptations for specific styles, brand identities, and product-specific outputs.",
-      "status": "active",
-      "tags": [
-        "image-editing",
-        "image-to-image"
-      ],
-      "date": "2025-06-25T21:13:19.794Z",
-      "updatedAt": "2026-04-21T17:46:58.539Z"
-    }
-  },
-  {
     "id": "fal-ai/flux-kontext-lora/inpaint",
     "name": "Flux Kontext Lora",
     "url": "https://fal.run/fal-ai/flux-kontext-lora/inpaint",
@@ -4522,22 +4492,6 @@
       ],
       "date": "2024-11-07T00:00:00.000Z",
       "updatedAt": "2026-12-09T03:23:22.054Z"
-    }
-  },
-  {
-    "id": "fal-ai/flux-lora/image-to-image",
-    "name": "FLUX.1 [dev] with LoRAs",
-    "url": "https://fal.run/fal-ai/flux-lora/image-to-image",
-    "meta": {
-      "category": "image-to-image",
-      "description": "FLUX LoRA Image-to-Image is a high-performance endpoint that transforms existing images using FLUX models, leveraging LoRA adaptations to enable rapid and precise image style transfer, modifications, and artistic variations.",
-      "status": "active",
-      "tags": [
-        "lora",
-        "style transfer"
-      ],
-      "date": "2024-08-13T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:47:15.288Z"
     }
   },
   {
@@ -5218,6 +5172,22 @@
     }
   },
   {
+    "id": "fal-ai/hyper3d/rodin/v2",
+    "name": "Hyper3d",
+    "url": "https://fal.run/fal-ai/hyper3d/rodin/v2",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Rodin by Hyper3D generates realistic and production ready 3D models from text or images.",
+      "status": "active",
+      "tags": [
+        "image-to-3d",
+        "text-to-3d"
+      ],
+      "date": "2025-09-26T19:59:28.021Z",
+      "updatedAt": "2026-11-20T03:23:23.139Z"
+    }
+  },
+  {
     "id": "fal-ai/hyper3d/rodin/v2.5",
     "name": "Hyper3D - Rodin V2.5 - Image to 3D",
     "url": "https://fal.run/fal-ai/hyper3d/rodin/v2.5",
@@ -5787,22 +5757,6 @@
     }
   },
   {
-    "id": "fal-ai/imageutils/depth",
-    "name": "Midas Depth Estimation",
-    "url": "https://fal.run/fal-ai/imageutils/depth",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Create depth maps using Midas depth estimation.",
-      "status": "active",
-      "tags": [
-        "depth",
-        "utility"
-      ],
-      "date": "2024-02-13T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:49:30.255Z"
-    }
-  },
-  {
     "id": "fal-ai/imageutils/marigold-depth",
     "name": "Marigold Depth Estimation",
     "url": "https://fal.run/fal-ai/imageutils/marigold-depth",
@@ -6250,6 +6204,21 @@
     }
   },
   {
+    "id": "fal-ai/kling-video/o3/pro/text-to-video",
+    "name": "Kling O3 Text to Video [Pro]",
+    "url": "https://fal.run/fal-ai/kling-video/o3/pro/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate realistic videos using Kling O3 from Kling Team!",
+      "status": "active",
+      "tags": [
+        "text-to-video"
+      ],
+      "date": "2026-02-04T15:48:44.935Z",
+      "updatedAt": "2026-12-19T03:23:25.696Z"
+    }
+  },
+  {
     "id": "fal-ai/kling-video/o3/pro/video-to-video/edit",
     "name": "Kling O3 Edit Video [Pro]",
     "url": "https://fal.run/fal-ai/kling-video/o3/pro/video-to-video/edit",
@@ -6369,22 +6338,6 @@
       ],
       "date": "2025-09-13T07:23:01.405Z",
       "updatedAt": "2026-06-24T11:28:26.613Z"
-    }
-  },
-  {
-    "id": "fal-ai/kling-video/v1/standard/ai-avatar",
-    "name": "Kling AI Avatar",
-    "url": "https://fal.run/fal-ai/kling-video/v1/standard/ai-avatar",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Kling AI Avatar Standard:  Endpoint for creating avatar videos with realistic humans, animals, cartoons, or stylized characters",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-09-13T07:34:07.280Z",
-      "updatedAt": "2026-04-26T22:25:17.147Z"
     }
   },
   {
@@ -6919,19 +6872,6 @@
     }
   },
   {
-    "id": "fal-ai/longcat-video/distilled/image-to-video/720p",
-    "name": "LongCat Video Distilled",
-    "url": "https://fal.run/fal-ai/longcat-video/distilled/image-to-video/720p",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Generate long videos in 720p/30fps from images using LongCat Video Distilled",
-      "status": "active",
-      "tags": [],
-      "date": "2025-10-30T14:43:43.650Z",
-      "updatedAt": "2026-01-26T21:42:29.721Z"
-    }
-  },
-  {
     "id": "fal-ai/longcat-video/distilled/text-to-video/720p",
     "name": "LongCat Video Distilled",
     "url": "https://fal.run/fal-ai/longcat-video/distilled/text-to-video/720p",
@@ -6990,6 +6930,19 @@
       "tags": [],
       "date": "2026-03-14T01:55:22.809Z",
       "updatedAt": "2026-10-20T22:09:31.100Z"
+    }
+  },
+  {
+    "id": "fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+    "name": "LTX-2.3 22B Distilled",
+    "url": "https://fal.run/fal-ai/ltx-2.3-22b/distilled/audio-to-video",
+    "meta": {
+      "category": "audio-to-video",
+      "description": "Generate video with audio from audio, text and images using LTX-2 Distilled",
+      "status": "active",
+      "tags": [],
+      "date": "2026-03-14T02:11:27.459Z",
+      "updatedAt": "2026-10-20T22:09:37.747Z"
     }
   },
   {
@@ -7473,6 +7426,21 @@
     }
   },
   {
+    "id": "fal-ai/meshy/v6/image-to-3d",
+    "name": "Meshy 6",
+    "url": "https://fal.run/fal-ai/meshy/v6/image-to-3d",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Meshy 6 generates 3D models from a single image. It is an earlier standard model from Meshy; Meshy 7.1 is the latest standard model.",
+      "status": "active",
+      "tags": [
+        "image-to-3d"
+      ],
+      "date": "2026-02-09T19:31:09.486Z",
+      "updatedAt": "2026-12-27T03:23:32.551Z"
+    }
+  },
+  {
     "id": "fal-ai/meshy/v6/text-to-3d",
     "name": "Meshy 6",
     "url": "https://fal.run/fal-ai/meshy/v6/text-to-3d",
@@ -7680,21 +7648,6 @@
       ],
       "date": "2025-10-27T13:05:46.983Z",
       "updatedAt": "2026-04-21T17:52:04.297Z"
-    }
-  },
-  {
-    "id": "fal-ai/minimax/hailuo-2.3/standard/image-to-video",
-    "name": "MiniMax Hailuo 2.3 [Standard] (Image to Video)",
-    "url": "https://fal.run/fal-ai/minimax/hailuo-2.3/standard/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "MiniMax Hailuo-2.3 Image To Video API (Standard, 768p): Advanced image-to-video generation model with 768p resolution",
-      "status": "active",
-      "tags": [
-        "image-to-video"
-      ],
-      "date": "2025-10-27T13:11:19.864Z",
-      "updatedAt": "2026-10-20T22:12:09.629Z"
     }
   },
   {
@@ -10986,23 +10939,6 @@
     }
   },
   {
-    "id": "google/gemini-omni-flash/v1.1/edit",
-    "name": "Gemini Omni Flash 1.1 Edit",
-    "url": "https://fal.run/google/gemini-omni-flash/v1.1/edit",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Gemini Omni Flash 1.1 is Google's multimodal video model. This endpoint edits video through natural-language instruction, applying the requested change while preserving the parts of the scene you want kept, and carrying character and scene consistency across successive edits.",
-      "status": "active",
-      "tags": [
-        "utility",
-        "editing",
-        "transform"
-      ],
-      "date": "2026-08-25T23:18:17.931Z",
-      "updatedAt": "2026-10-20T22:38:58.246Z"
-    }
-  },
-  {
     "id": "google/gemini-omni-flash/v1.1/image-to-video",
     "name": "Gemini Omni Flash 1.1 Image to Video",
     "url": "https://fal.run/google/gemini-omni-flash/v1.1/image-to-video",
@@ -11725,6 +11661,25 @@
     }
   },
   {
+    "id": "hunyuan-3d/v3.6/text-to-3d",
+    "name": "Hy 3D v3.6 Text to 3D",
+    "url": "https://fal.run/hunyuan-3d/v3.6/text-to-3d",
+    "meta": {
+      "category": "text-to-3d",
+      "description": "Hy 3D v3.6 generates 3D models from text descriptions, supporting geometry-only output or textured meshes with optional PBR materials.",
+      "status": "active",
+      "tags": [
+        "hunyuan-3d",
+        "text-to-3d",
+        "3d-generation",
+        "geometry",
+        "textures"
+      ],
+      "date": "2026-11-25T19:28:45.406Z",
+      "updatedAt": "2026-12-23T15:44:55.306Z"
+    }
+  },
+  {
     "id": "hyper3d/lowpoly/image-to-3d",
     "name": "Hyper3D Low Poly Image to 3D",
     "url": "https://fal.run/hyper3d/lowpoly/image-to-3d",
@@ -12348,6 +12303,25 @@
     }
   },
   {
+    "id": "krea/v2/large/image-to-image",
+    "name": "Krea 2 Large Image to Image",
+    "url": "https://fal.run/krea/v2/large/image-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Transform a starting image with a text prompt using Krea 2 Large, with adjustable strength, aspect ratio, creativity, seed controls, and optional style references.",
+      "status": "active",
+      "tags": [
+        "image-to-image",
+        "image-editing",
+        "style-reference",
+        "krea",
+        "krea-2"
+      ],
+      "date": "2026-12-29T00:36:46.545Z",
+      "updatedAt": "2026-12-29T00:52:28.471Z"
+    }
+  },
+  {
     "id": "krea/v2/large/text-to-image",
     "name": "Krea 2 Large",
     "url": "https://fal.run/krea/v2/large/text-to-image",
@@ -12364,63 +12338,6 @@
       ],
       "date": "2026-05-27T08:04:43.864Z",
       "updatedAt": "2026-12-22T03:23:41.893Z"
-    }
-  },
-  {
-    "id": "krea/v2/medium/image-to-image",
-    "name": "Krea 2 Medium Image to Image",
-    "url": "https://fal.run/krea/v2/medium/image-to-image",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Transform a starting image with a text prompt using Krea 2 Medium, with adjustable strength, aspect ratio, creativity, seed controls, and optional style references.",
-      "status": "active",
-      "tags": [
-        "image-to-image",
-        "image-editing",
-        "style-reference",
-        "krea",
-        "krea-2"
-      ],
-      "date": "2026-12-29T00:37:36.518Z",
-      "updatedAt": "2026-12-29T00:53:30.925Z"
-    }
-  },
-  {
-    "id": "krea/v2/medium/text-to-image",
-    "name": "Krea 2 Medium",
-    "url": "https://fal.run/krea/v2/medium/text-to-image",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Generate high-quality images from text with Krea 2 Medium, supporting aspect ratio, creativity controls, seeds, and optional style references.",
-      "status": "active",
-      "tags": [
-        "text-to-image",
-        "image-generation",
-        "style-reference",
-        "krea",
-        "krea-2"
-      ],
-      "date": "2026-05-27T08:10:52.341Z",
-      "updatedAt": "2026-12-22T03:23:41.910Z"
-    }
-  },
-  {
-    "id": "krea/v2/medium/turbo/image-to-image",
-    "name": "Krea 2 Medium Turbo Image to Image",
-    "url": "https://fal.run/krea/v2/medium/turbo/image-to-image",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Transform a starting image with a text prompt extremely fast using Krea 2 Medium Turbo, with adjustable strength, aspect ratio, creativity, seed controls, and optional style references.",
-      "status": "active",
-      "tags": [
-        "image-to-image",
-        "image-editing",
-        "style-reference",
-        "krea",
-        "krea-2"
-      ],
-      "date": "2026-12-29T00:38:25.010Z",
-      "updatedAt": "2026-12-29T00:54:28.948Z"
     }
   },
   {
@@ -12622,22 +12539,20 @@
     }
   },
   {
-    "id": "lightricks/ltx-2.5/layout-to-render",
-    "name": "LTX 2.5 Layout to Render",
-    "url": "https://fal.run/lightricks/ltx-2.5/layout-to-render",
+    "id": "lightricks/ltx-2.5/image-to-video/pro",
+    "name": "LTX 2.5 Image to Video Pro",
+    "url": "https://fal.run/lightricks/ltx-2.5/image-to-video/pro",
     "meta": {
-      "category": "video-to-video",
-      "description": "Renders a 3D layout video in the style of a reference image, preserving camera motion and framing. A text prompt and up to three optional keyframes guide the render.",
+      "category": "image-to-video",
+      "description": "LTX-2.5 is Lightricks' open-source audio-video model. This endpoint animates a still image into video with synchronized audio in a single pass, in a quality-optimized mode for high-fidelity final output.",
       "status": "active",
       "tags": [
-        "3d-layout",
-        "rendering",
-        "video-to-video",
-        "vfx",
-        "keyframes"
+        "stylized",
+        "transform",
+        "lip-sync"
       ],
-      "date": "2026-12-15T17:47:04.961Z",
-      "updatedAt": "2026-12-15T18:09:08.744Z"
+      "date": "2026-08-11T14:36:55.563Z",
+      "updatedAt": "2026-08-14T23:11:35.262Z"
     }
   },
   {
@@ -14793,6 +14708,24 @@
     }
   },
   {
+    "id": "recraft/v4.1/flash/text-to-image",
+    "name": "Recraft V4.1 Flash Text to Image",
+    "url": "https://fal.run/recraft/v4.1/flash/text-to-image",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Recraft V4.1 Flash generates raster images from text prompts, including photography, illustrations, and mixed-media compositions, with controls for image size, color palette, and background color.",
+      "status": "active",
+      "tags": [
+        "photography",
+        "editorial",
+        "illustration",
+        "mixed media"
+      ],
+      "date": "2026-09-20T07:35:26.565Z",
+      "updatedAt": "2026-10-18T16:18:44.556Z"
+    }
+  },
+  {
     "id": "recraft/v4.1/flash/v2/text-to-image",
     "name": "Recraft V4.1 Flash V2 Text to Image",
     "url": "https://fal.run/recraft/v4.1/flash/v2/text-to-image",
@@ -15044,6 +14977,24 @@
     }
   },
   {
+    "id": "sonilo/v1.1/video-to-sound-effects",
+    "name": "V1.1 Video to Sound Effects",
+    "url": "https://fal.run/sonilo/v1.1/video-to-sound-effects",
+    "meta": {
+      "category": "video-to-audio",
+      "description": "Analyzes a video and generates synchronized, royalty-free sound effects timed to visible actions. Returns the generated sound-effects audio track for commercial use.",
+      "status": "active",
+      "tags": [
+        "sfx",
+        "audio",
+        "effects",
+        ""
+      ],
+      "date": "2026-07-20T21:28:40.971Z",
+      "updatedAt": "2026-10-18T16:11:56.003Z"
+    }
+  },
+  {
     "id": "sonilo/v1.1/video-to-video-music",
     "name": "V1.1 Video to Video Music",
     "url": "https://fal.run/sonilo/v1.1/video-to-video-music",
@@ -15225,6 +15176,25 @@
     }
   },
   {
+    "id": "speridlabs/mundus-dev",
+    "name": "Mundus Dev",
+    "url": "https://fal.run/speridlabs/mundus-dev",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Generate a 3D Gaussian splat world from a prompt, up to four photos, or both. Pair a panorama with a prompt to fill in hidden areas. Export as SOG or PLY.",
+      "status": "active",
+      "tags": [
+        "3d world",
+        "gaussian splatting",
+        "panorama",
+        "text-to-3d",
+        "image-to-3d"
+      ],
+      "date": "2026-12-29T07:13:07.282Z",
+      "updatedAt": "2026-12-29T17:42:48.634Z"
+    }
+  },
+  {
     "id": "speridlabs/mundus-dev/fast",
     "name": "Mundus Dev Fast",
     "url": "https://fal.run/speridlabs/mundus-dev/fast",
@@ -15241,6 +15211,44 @@
       ],
       "date": "2026-12-29T07:13:14.919Z",
       "updatedAt": "2026-12-29T17:42:48.578Z"
+    }
+  },
+  {
+    "id": "speridlabs/mundus-dev/fast",
+    "name": "Mundus Dev Fast",
+    "url": "https://fal.run/speridlabs/mundus-dev/fast",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Build a 3D world from text, up to four photos, or a 360° panorama. Fast reconstructs only what the starting camera sees. Export the Gaussian splat as SOG or PLY.",
+      "status": "active",
+      "tags": [
+        "3d world",
+        "gaussian splatting",
+        "panorama",
+        "text-to-3d",
+        "image-to-3d"
+      ],
+      "date": "2026-12-29T07:13:14.919Z",
+      "updatedAt": "2026-12-29T17:42:48.578Z"
+    }
+  },
+  {
+    "id": "speridlabs/mundus-pro",
+    "name": "Mundus Pro",
+    "url": "https://fal.run/speridlabs/mundus-pro",
+    "meta": {
+      "category": "image-to-3d",
+      "description": "Turn text, up to ten photos, or both into a 3D world. You can also use a 360° panorama on its own. Get SOG and PLY files plus a panorama.",
+      "status": "active",
+      "tags": [
+        "3d world",
+        "gaussian splatting",
+        "panorama",
+        "text-to-3d",
+        "image-to-3d"
+      ],
+      "date": "2026-12-29T07:13:15.072Z",
+      "updatedAt": "2026-12-30T19:44:31.536Z"
     }
   },
   {
