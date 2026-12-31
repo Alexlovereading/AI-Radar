@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:09:56.999Z",
+  "generatedAt": "2026-12-31T15:25:48.794Z",
   "shanghaiDate": "2026-12-31",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "note": ""
     },
     {
@@ -85,11 +85,50 @@
       ],
       "meta": {
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "stars": 88085,
+        "stars": 88092,
         "starsToday": 329,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T15:09:54.171Z"
+      "detectedAt": "2026-12-31T15:25:46.167Z"
+    },
+    {
+      "slug": "hackernews-51133672",
+      "name": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 74,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 14,
+          "label": "当天热度"
+        },
+        {
+          "points": 10,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "hnUrl": "https://news.ycombinator.com/item?id=51133672",
+        "points": 78,
+        "comments": 25,
+        "num_comments": 25,
+        "created_at": "2026-12-31T15:01:25Z"
+      },
+      "detectedAt": "2026-12-31T15:25:46.954Z"
     },
     {
       "slug": "github-trending-opendatalab-mineru",
@@ -123,11 +162,11 @@
       ],
       "meta": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 90318,
+        "stars": 90329,
         "starsToday": 971,
         "language": "Python"
       },
-      "detectedAt": "2026-12-31T15:09:54.126Z"
+      "detectedAt": "2026-12-31T15:25:46.140Z"
     }
   ]
 }
