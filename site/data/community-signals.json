@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:09:39.751Z",
+  "generatedAt": "2027-01-01T11:25:29.572Z",
   "shanghaiDate": "2027-01-01",
   "sources": [
     {
@@ -85,11 +85,11 @@
       ],
       "meta": {
         "description": "Build voice agents with open-source models",
-        "stars": 14437,
+        "stars": 14441,
         "starsToday": 258,
         "language": "Python"
       },
-      "detectedAt": "2027-01-01T11:09:37.248Z"
+      "detectedAt": "2027-01-01T11:25:27.071Z"
     },
     {
       "slug": "github-trending-unslothai-unsloth",
@@ -123,11 +123,11 @@
       ],
       "meta": {
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-        "stars": 86328,
+        "stars": 86332,
         "starsToday": 336,
         "language": "Python"
       },
-      "detectedAt": "2027-01-01T11:09:37.247Z"
+      "detectedAt": "2027-01-01T11:25:27.070Z"
     },
     {
       "slug": "hackernews-51140488",
@@ -161,12 +161,12 @@
       ],
       "meta": {
         "hnUrl": "https://news.ycombinator.com/item?id=51140488",
-        "points": 136,
+        "points": 137,
         "comments": 128,
         "num_comments": 128,
         "created_at": "2026-12-31T23:58:38Z"
       },
-      "detectedAt": "2027-01-01T11:09:37.893Z"
+      "detectedAt": "2027-01-01T11:25:27.687Z"
     },
     {
       "slug": "github-trending-davidhdev-react-bits",
@@ -200,11 +200,49 @@
       ],
       "meta": {
         "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-        "stars": 56087,
+        "stars": 56100,
         "starsToday": 374,
         "language": "JavaScript"
       },
-      "detectedAt": "2027-01-01T11:09:37.250Z"
+      "detectedAt": "2027-01-01T11:25:27.073Z"
+    },
+    {
+      "slug": "github-trending-hatchet-dev-hatchet",
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 69,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "stars": 8892,
+        "starsToday": 313,
+        "language": "Go"
+      },
+      "detectedAt": "2027-01-01T11:25:27.071Z"
     },
     {
       "slug": "github-trending-t8y2-motty",
@@ -238,49 +276,11 @@
       ],
       "meta": {
         "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-        "stars": 6565,
+        "stars": 6572,
         "starsToday": 271,
         "language": "Go"
       },
-      "detectedAt": "2027-01-01T11:09:37.211Z"
-    },
-    {
-      "slug": "github-trending-nvidia-skillevaluator",
-      "name": "NVIDIA/SkillEvaluator",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 62,
-      "tier": "watch",
-      "breakdown": [
-        {
-          "points": 20,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 23,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-        "stars": 5393,
-        "starsToday": 153,
-        "language": "Python"
-      },
-      "detectedAt": "2027-01-01T11:09:37.250Z"
+      "detectedAt": "2027-01-01T11:25:27.022Z"
     }
   ]
 }
