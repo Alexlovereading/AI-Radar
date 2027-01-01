@@ -1122,9 +1122,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
     "meta": {
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000024"
       },
       "context_length": 1048576
     }
@@ -2081,8 +2081,9 @@
     "url": "https://openrouter.ai/google/gemma-3-4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
+        "input_cache_read": "0.00000002"
       },
       "context_length": 131072
     }
@@ -2093,9 +2094,9 @@
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000031",
-        "completion": "0.000000113",
-        "input_cache_read": "0.000000016"
+        "prompt": "0.0000000455",
+        "completion": "0.000000221",
+        "input_cache_read": "0.00000002275"
       },
       "context_length": 262144
     }
@@ -2131,9 +2132,9 @@
     "url": "https://openrouter.ai/google/gemma-4-31b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "context_length": 262144
     }
@@ -2386,8 +2387,9 @@
     "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
     "meta": {
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025"
       },
       "context_length": 131072
     }
@@ -5681,9 +5683,8 @@
     "url": "https://openrouter.ai/qwen/qwen3.6-27b",
     "meta": {
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000032",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000032",
+        "completion": "0.0000032"
       },
       "context_length": 262144
     }
