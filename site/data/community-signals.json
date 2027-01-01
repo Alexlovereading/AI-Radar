@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:10:13.474Z",
+  "generatedAt": "2027-01-01T10:25:22.397Z",
   "shanghaiDate": "2027-01-01",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 3,
+      "count": 6,
       "note": ""
     },
     {
@@ -54,12 +54,12 @@
   ],
   "items": [
     {
-      "slug": "hackernews-51140488",
-      "name": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "hackernews",
-      "sourceLabel": "Hacker News",
-      "score": 83,
+      "slug": "github-trending-huggingface-speech-to-speech",
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 89,
       "tier": "spotlight",
       "breakdown": [
         {
@@ -67,7 +67,83 @@
           "label": "主题与事件重要性"
         },
         {
-          "points": 27,
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Build voice agents with open-source models",
+        "stars": 14424,
+        "starsToday": 258,
+        "language": "Python"
+      },
+      "detectedAt": "2027-01-01T10:25:19.956Z"
+    },
+    {
+      "slug": "github-trending-unslothai-unsloth",
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 89,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 30,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "stars": 86317,
+        "starsToday": 336,
+        "language": "Python"
+      },
+      "detectedAt": "2027-01-01T10:25:19.955Z"
+    },
+    {
+      "slug": "hackernews-51140488",
+      "name": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "hackernews",
+      "sourceLabel": "Hacker News",
+      "score": 84,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 28,
           "label": "当天热度"
         },
         {
@@ -85,17 +161,17 @@
       ],
       "meta": {
         "hnUrl": "https://news.ycombinator.com/item?id=51140488",
-        "points": 132,
+        "points": 135,
         "comments": 128,
         "num_comments": 128,
         "created_at": "2026-12-31T23:58:38Z"
       },
-      "detectedAt": "2027-01-01T10:10:11.650Z"
+      "detectedAt": "2027-01-01T10:25:20.623Z"
     },
     {
-      "slug": "github-trending-bytedance-deer-flow",
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
+      "slug": "github-trending-davidhdev-react-bits",
+      "name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 75,
@@ -123,17 +199,17 @@
         }
       ],
       "meta": {
-        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "stars": 88470,
-        "starsToday": 376,
-        "language": "Python"
+        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "stars": 56064,
+        "starsToday": 374,
+        "language": "JavaScript"
       },
-      "detectedAt": "2027-01-01T10:10:10.034Z"
+      "detectedAt": "2027-01-01T10:25:19.958Z"
     },
     {
-      "slug": "github-trending-opendatalab-mineru",
-      "name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
+      "slug": "github-trending-t8y2-motty",
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 69,
@@ -161,12 +237,50 @@
         }
       ],
       "meta": {
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 90840,
-        "starsToday": 968,
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "stars": 6550,
+        "starsToday": 271,
+        "language": "Go"
+      },
+      "detectedAt": "2027-01-01T10:25:19.917Z"
+    },
+    {
+      "slug": "github-trending-nvidia-skillevaluator",
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 62,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 23,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "stars": 5372,
+        "starsToday": 153,
         "language": "Python"
       },
-      "detectedAt": "2027-01-01T10:10:09.987Z"
+      "detectedAt": "2027-01-01T10:25:19.958Z"
     }
   ]
 }
