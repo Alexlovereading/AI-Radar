@@ -729437,6 +729437,44 @@
     ]
   },
   {
+    "key": "nvidiagr00t2robodojo",
+    "name": "nvidia/gr00t2-robodojo",
+    "score": 25,
+    "tier": "log-only",
+    "breakdown": [
+      {
+        "points": 15,
+        "label": "listed on a mainstream model directory"
+      },
+      {
+        "points": 10,
+        "label": "trusted directory or major model publisher"
+      }
+    ],
+    "manualOverrides": {
+      "beatsPopularModelOnBenchmark": null,
+      "youtubeTutorialAppeared": null,
+      "googleAutocompleteAppeared": null,
+      "singleBloggerRepost": null
+    },
+    "items": [
+      {
+        "source": "huggingface",
+        "sourceLabel": "Hugging Face",
+        "category": "model-directory",
+        "id": "nvidia/gr00t2-robodojo",
+        "name": "nvidia/gr00t2-robodojo",
+        "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+        "detectedAt": "2027-01-02T04:11:31.558Z",
+        "meta": {
+          "pipeline_tag": "robotics",
+          "downloads": 0,
+          "likes": 1
+        }
+      }
+    ]
+  },
+  {
     "key": "sensenovasensenovaloop9b",
     "name": "sensenova/SenseNova-Loop-9B",
     "score": 23,
