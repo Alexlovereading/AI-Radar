@@ -2094,9 +2094,9 @@
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000032878",
-        "completion": "0.000000120553",
-        "input_cache_read": "0.000000009225"
+        "prompt": "0.000000024",
+        "completion": "0.000000086",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 262144
     }
@@ -2132,9 +2132,9 @@
     "url": "https://openrouter.ai/google/gemma-4-31b-it",
     "meta": {
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "context_length": 262144
     }
@@ -2387,8 +2387,9 @@
     "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
     "meta": {
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025"
       },
       "context_length": 131072
     }
@@ -2779,7 +2780,8 @@
     "meta": {
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.0000015"
+        "completion": "0.0000015",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 262144
     }
@@ -5422,8 +5424,8 @@
     "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
     "meta": {
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000028"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       },
       "context_length": 262144
     }
@@ -6906,9 +6908,9 @@
     "url": "https://openrouter.ai/z-ai/glm-5.1",
     "meta": {
       "pricing": {
-        "prompt": "0.00000195",
-        "completion": "0.0000062",
-        "input_cache_read": "0.000000312"
+        "prompt": "0.00000119",
+        "completion": "0.00000374",
+        "input_cache_read": "0.0000006"
       },
       "context_length": 204800
     }

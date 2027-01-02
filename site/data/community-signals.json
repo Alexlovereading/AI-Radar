@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:45:17.065Z",
+  "generatedAt": "2027-01-02T00:23:32.318Z",
   "shanghaiDate": "2027-01-02",
   "sources": [
     {
@@ -54,44 +54,6 @@
   ],
   "items": [
     {
-      "slug": "github-trending-huggingface-speech-to-speech",
-      "name": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 89,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 30,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Build voice agents with open-source models",
-        "stars": 14741,
-        "starsToday": 225,
-        "language": "Python"
-      },
-      "detectedAt": "2027-01-01T23:45:07.319Z"
-    },
-    {
       "slug": "github-trending-unslothai-unsloth",
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
@@ -123,11 +85,49 @@
       ],
       "meta": {
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-        "stars": 86583,
-        "starsToday": 244,
+        "stars": 86595,
+        "starsToday": 200,
         "language": "Python"
       },
-      "detectedAt": "2027-01-01T23:45:07.318Z"
+      "detectedAt": "2027-01-02T00:23:28.908Z"
+    },
+    {
+      "slug": "github-trending-huggingface-speech-to-speech",
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 88,
+      "tier": "spotlight",
+      "breakdown": [
+        {
+          "points": 40,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 29,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "Build voice agents with open-source models",
+        "stars": 14750,
+        "starsToday": 195,
+        "language": "Python"
+      },
+      "detectedAt": "2027-01-02T00:23:28.909Z"
     },
     {
       "slug": "github-trending-davidhdev-react-bits",
@@ -161,11 +161,11 @@
       ],
       "meta": {
         "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-        "stars": 56662,
-        "starsToday": 374,
+        "stars": 56681,
+        "starsToday": 397,
         "language": "JavaScript"
       },
-      "detectedAt": "2027-01-01T23:45:07.322Z"
+      "detectedAt": "2027-01-02T00:23:28.910Z"
     },
     {
       "slug": "github-trending-hatchet-dev-hatchet",
@@ -199,19 +199,19 @@
       ],
       "meta": {
         "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-        "stars": 9123,
-        "starsToday": 313,
+        "stars": 9130,
+        "starsToday": 309,
         "language": "Go"
       },
-      "detectedAt": "2027-01-01T23:45:07.320Z"
+      "detectedAt": "2027-01-02T00:23:28.909Z"
     },
     {
-      "slug": "github-trending-t8y2-motty",
-      "name": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
+      "slug": "github-trending-nvidia-skillevaluator",
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
-      "score": 63,
+      "score": 66,
       "tier": "watch",
       "breakdown": [
         {
@@ -219,7 +219,7 @@
           "label": "主题与事件重要性"
         },
         {
-          "points": 24,
+          "points": 27,
           "label": "当天热度"
         },
         {
@@ -236,12 +236,12 @@
         }
       ],
       "meta": {
-        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-        "stars": 6888,
-        "starsToday": 160,
-        "language": "Go"
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "stars": 5861,
+        "starsToday": 177,
+        "language": "Python"
       },
-      "detectedAt": "2027-01-01T23:45:07.276Z"
+      "detectedAt": "2027-01-02T00:23:28.910Z"
     }
   ]
 }
