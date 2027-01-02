@@ -3103,22 +3103,6 @@
     }
   },
   {
-    "id": "fal-ai/dwpose",
-    "name": "DWPose Pose Prediction",
-    "url": "https://fal.run/fal-ai/dwpose",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Predict poses from images.",
-      "status": "active",
-      "tags": [
-        "pose",
-        "utility"
-      ],
-      "date": "2024-06-01T00:00:00.000Z",
-      "updatedAt": "2026-10-20T22:19:08.409Z"
-    }
-  },
-  {
     "id": "fal-ai/dwpose/video",
     "name": "DWPose Pose Prediction",
     "url": "https://fal.run/fal-ai/dwpose/video",
@@ -3832,19 +3816,6 @@
     }
   },
   {
-    "id": "fal-ai/flux-1/krea",
-    "name": "FLUX.1 Krea [dev]",
-    "url": "https://fal.run/fal-ai/flux-1/krea",
-    "meta": {
-      "category": "text-to-image",
-      "description": "FLUX.1 Krea [dev] is a 12 billion parameter flow transformer that generates high-quality images from text with incredible aesthetics. It is suitable for personal and commercial use.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-07-30T13:15:37.175Z",
-      "updatedAt": "2026-04-21T17:45:57.074Z"
-    }
-  },
-  {
     "id": "fal-ai/flux-1/schnell",
     "name": "FLUX.1 [schnell]",
     "url": "https://fal.run/fal-ai/flux-1/schnell",
@@ -4018,19 +3989,6 @@
       ],
       "date": "2026-05-14T23:53:33.754Z",
       "updatedAt": "2026-10-20T22:19:39.707Z"
-    }
-  },
-  {
-    "id": "fal-ai/flux-2-trainer",
-    "name": "FLUX 2 Trainer",
-    "url": "https://fal.run/fal-ai/flux-2-trainer",
-    "meta": {
-      "category": "training",
-      "description": "Fine-tune FLUX.2 [dev] from Black Forest Labs with custom datasets. Create specialized LoRA adaptations for specific styles and domains.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-11-25T04:33:24.920Z",
-      "updatedAt": "2026-11-12T03:23:20.830Z"
     }
   },
   {
@@ -4446,24 +4404,6 @@
       ],
       "date": "2024-08-01T00:00:00.000Z",
       "updatedAt": "2026-06-24T10:31:43.297Z"
-    }
-  },
-  {
-    "id": "fal-ai/flux-lora-depth",
-    "name": "FLUX.1 [dev] Depth with LoRAs",
-    "url": "https://fal.run/fal-ai/flux-lora-depth",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Generate high-quality images from depth maps using Flux.1 [dev] depth estimation model. The model produces accurate depth representations for scene understanding and 3D visualization.",
-      "status": "active",
-      "tags": [
-        "depth",
-        "lora",
-        "utility",
-        "composition"
-      ],
-      "date": "2024-11-21T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:47:11.372Z"
     }
   },
   {
@@ -5028,6 +4968,19 @@
     }
   },
   {
+    "id": "fal-ai/hidream-o1-image/dev",
+    "name": "Hidream O1 Image",
+    "url": "https://fal.run/fal-ai/hidream-o1-image/dev",
+    "meta": {
+      "category": "text-to-image",
+      "description": "Unified image generation with HiDream-O1-Image. Create, edit, and personalize high-resolution images up to 2K—single native model handles text-to-image, editing, and custom subjects without external components.",
+      "status": "active",
+      "tags": [],
+      "date": "2026-05-09T22:26:28.943Z",
+      "updatedAt": "2026-08-20T22:05:26.795Z"
+    }
+  },
+  {
     "id": "fal-ai/hidream-o1-image/dev/edit",
     "name": "Hidream O1 Image",
     "url": "https://fal.run/fal-ai/hidream-o1-image/dev/edit",
@@ -5487,6 +5440,22 @@
       ],
       "date": "2025-09-18T01:02:59.169Z",
       "updatedAt": "2026-06-24T11:41:52.830Z"
+    }
+  },
+  {
+    "id": "fal-ai/image-apps-v2/hair-change",
+    "name": "Hair Change",
+    "url": "https://fal.run/fal-ai/image-apps-v2/hair-change",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Change hairstyles and hair colors in photos realistically.",
+      "status": "active",
+      "tags": [
+        "hair-edit",
+        "style-change"
+      ],
+      "date": "2025-09-18T01:21:48.130Z",
+      "updatedAt": "2026-06-24T11:33:42.056Z"
     }
   },
   {
@@ -6131,22 +6100,6 @@
     }
   },
   {
-    "id": "fal-ai/kling-video/o3/4k/video-to-video/reference",
-    "name": "Kling Video 4K Video to Video",
-    "url": "https://fal.run/fal-ai/kling-video/o3/4k/video-to-video/reference",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Kling's Native 4K is a video generation model that directly outputs professional-grade 4K video in one step, eliminating the need for post-production upscaling",
-      "status": "active",
-      "tags": [
-        "utility",
-        "editing"
-      ],
-      "date": "2026-08-31T18:18:32.678Z",
-      "updatedAt": "2026-09-01T21:51:13.659Z"
-    }
-  },
-  {
     "id": "fal-ai/kling-video/o3/pro/image-to-video",
     "name": "Kling O3 Image to Video [Pro]",
     "url": "https://fal.run/fal-ai/kling-video/o3/pro/image-to-video",
@@ -6702,21 +6655,6 @@
     }
   },
   {
-    "id": "fal-ai/kokoro/hindi",
-    "name": "Kokoro TTS (Hindi)",
-    "url": "https://fal.run/fal-ai/kokoro/hindi",
-    "meta": {
-      "category": "text-to-audio",
-      "description": "A fast and expressive Hindi text-to-speech model with clear pronunciation and accurate intonation.",
-      "status": "active",
-      "tags": [
-        "speech"
-      ],
-      "date": "2025-02-14T00:00:00.000Z",
-      "updatedAt": "2026-04-21T17:50:38.488Z"
-    }
-  },
-  {
     "id": "fal-ai/kokoro/spanish",
     "name": "Kokoro TTS (Spanish)",
     "url": "https://fal.run/fal-ai/kokoro/spanish",
@@ -7014,6 +6952,19 @@
     }
   },
   {
+    "id": "fal-ai/ltx-2.3-22b/text-to-video",
+    "name": "LTX-2.3 22B",
+    "url": "https://fal.run/fal-ai/ltx-2.3-22b/text-to-video",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate video with audio from text using LTX-2.3",
+      "status": "active",
+      "tags": [],
+      "date": "2026-03-14T01:49:44.949Z",
+      "updatedAt": "2026-10-20T22:11:36.602Z"
+    }
+  },
+  {
     "id": "fal-ai/ltx-2.3-quality/audio-to-video",
     "name": "Ltx 2.3 Quality",
     "url": "https://fal.run/fal-ai/ltx-2.3-quality/audio-to-video",
@@ -7299,23 +7250,6 @@
     }
   },
   {
-    "id": "fal-ai/ltxv-13b-098-distilled",
-    "name": "LTX-Video 13B 0.9.8 Distilled",
-    "url": "https://fal.run/fal-ai/ltxv-13b-098-distilled",
-    "meta": {
-      "category": "text-to-video",
-      "description": "Generate long videos from prompts using LTX Video-0.9.8 13B Distilled and custom LoRA",
-      "status": "active",
-      "tags": [
-        "video",
-        "ltx-video",
-        "text-to-video"
-      ],
-      "date": "2025-07-17T03:01:15.578Z",
-      "updatedAt": "2026-07-13T19:05:24.786Z"
-    }
-  },
-  {
     "id": "fal-ai/ltxv-13b-098-distilled/image-to-video",
     "name": "LTX-Video 13B 0.9.8 Distilled",
     "url": "https://fal.run/fal-ai/ltxv-13b-098-distilled/image-to-video",
@@ -7473,6 +7407,21 @@
       ],
       "date": "2024-12-17T00:00:00.000Z",
       "updatedAt": "2026-06-24T11:27:47.551Z"
+    }
+  },
+  {
+    "id": "fal-ai/minimax-music/v1.5",
+    "name": "MiniMax (Hailuo AI) Music v1.5",
+    "url": "https://fal.run/fal-ai/minimax-music/v1.5",
+    "meta": {
+      "category": "text-to-audio",
+      "description": "Generate music from text prompts using the MiniMax model, which leverages advanced AI techniques to create high-quality, diverse musical compositions.",
+      "status": "active",
+      "tags": [
+        "music"
+      ],
+      "date": "2025-09-11T22:14:58.124Z",
+      "updatedAt": "2026-06-24T11:34:22.087Z"
     }
   },
   {
@@ -7821,6 +7770,22 @@
     }
   },
   {
+    "id": "fal-ai/minimax/video-01-live",
+    "name": "MiniMax (Hailuo AI) Video 01 Live",
+    "url": "https://fal.run/fal-ai/minimax/video-01-live",
+    "meta": {
+      "category": "text-to-video",
+      "description": "Generate video clips from your prompts using MiniMax model",
+      "status": "active",
+      "tags": [
+        "motion",
+        "transformation"
+      ],
+      "date": "2024-12-16T00:00:00.000Z",
+      "updatedAt": "2026-04-21T17:52:15.277Z"
+    }
+  },
+  {
     "id": "fal-ai/minimax/video-01-live/image-to-video",
     "name": "MiniMax (Hailuo AI) Video 01",
     "url": "https://fal.run/fal-ai/minimax/video-01-live/image-to-video",
@@ -8067,23 +8032,6 @@
       ],
       "date": "2025-02-21T00:00:00.000Z",
       "updatedAt": "2026-01-26T21:44:25.839Z"
-    }
-  },
-  {
-    "id": "fal-ai/nafnet/denoise",
-    "name": "NAFNet-denoise",
-    "url": "https://fal.run/fal-ai/nafnet/denoise",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Use NAFNet to fix issues like blurriness and noise in your images. This model specializes in image restoration and can help enhance the overall quality of your photography.",
-      "status": "active",
-      "tags": [
-        "image-restoration",
-        "deblur",
-        "denoise"
-      ],
-      "date": "2025-02-21T00:00:00.000Z",
-      "updatedAt": "2026-01-26T21:44:25.963Z"
     }
   },
   {
@@ -8544,21 +8492,6 @@
     }
   },
   {
-    "id": "fal-ai/pixverse/v5.6/image-to-video",
-    "name": "PixVerse V5.6 Image To Video",
-    "url": "https://fal.run/fal-ai/pixverse/v5.6/image-to-video",
-    "meta": {
-      "category": "image-to-video",
-      "description": "Use the latest pixverse v5.6 model to turn your texts and images into amazing videos.",
-      "status": "active",
-      "tags": [
-        "image-to-video"
-      ],
-      "date": "2026-01-26T17:16:21.492Z",
-      "updatedAt": "2026-12-09T22:36:22.915Z"
-    }
-  },
-  {
     "id": "fal-ai/pixverse/v5/effects",
     "name": "PixVerse V5 Effects",
     "url": "https://fal.run/fal-ai/pixverse/v5/effects",
@@ -8908,22 +8841,6 @@
       ],
       "date": "2025-11-11T20:40:36.367Z",
       "updatedAt": "2026-04-21T17:53:34.789Z"
-    }
-  },
-  {
-    "id": "fal-ai/qwen-image-edit-plus-lora-gallery/remove-element",
-    "name": "Qwen Image Edit Plus Lora Gallery",
-    "url": "https://fal.run/fal-ai/qwen-image-edit-plus-lora-gallery/remove-element",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Remove unwanted elements (objects, people, text) while maintaining image consistency",
-      "status": "active",
-      "tags": [
-        "stylized",
-        "transform"
-      ],
-      "date": "2025-11-11T20:32:00.206Z",
-      "updatedAt": "2026-04-21T17:53:42.329Z"
     }
   },
   {
@@ -9728,6 +9645,23 @@
     }
   },
   {
+    "id": "fal-ai/stable-audio-3/small/sfx/audio-to-audio",
+    "name": "Stable Audio 3",
+    "url": "https://fal.run/fal-ai/stable-audio-3/small/sfx/audio-to-audio",
+    "meta": {
+      "category": "audio-to-audio",
+      "description": "Stable Audio 3 Small SFX audio-to-audio is a 459 million parameter latent diffusion model that transforms input audio into new sound-effect variations guided by text prompts.",
+      "status": "active",
+      "tags": [
+        "sfx",
+        "sound-effects",
+        "style-transfer"
+      ],
+      "date": "2026-05-25T09:35:48.838Z",
+      "updatedAt": "2026-07-01T04:56:00.169Z"
+    }
+  },
+  {
     "id": "fal-ai/stable-audio-3/small/sfx/text-to-audio",
     "name": "Stable Audio 3 Small SFX Text to Audio",
     "url": "https://fal.run/fal-ai/stable-audio-3/small/sfx/text-to-audio",
@@ -9889,6 +9823,21 @@
       ],
       "date": "2025-12-17T21:49:28.133Z",
       "updatedAt": "2026-11-25T18:54:08.305Z"
+    }
+  },
+  {
+    "id": "fal-ai/trellis-2/retexture",
+    "name": "Trellis 2",
+    "url": "https://fal.run/fal-ai/trellis-2/retexture",
+    "meta": {
+      "category": "3d-to-3d",
+      "description": "Retexture existing 3D models using images with Trellis 2",
+      "status": "active",
+      "tags": [
+        "3D-to-3D"
+      ],
+      "date": "2026-03-02T05:51:42.196Z",
+      "updatedAt": "2026-10-28T21:57:24.592Z"
     }
   },
   {
@@ -10208,18 +10157,35 @@
     }
   },
   {
-    "id": "fal-ai/vidu/q2/image-to-video/turbo",
-    "name": "Vidu",
-    "url": "https://fal.run/fal-ai/vidu/q2/image-to-video/turbo",
+    "id": "fal-ai/vidu/q1/image-to-video",
+    "name": "Vidu Image to Video",
+    "url": "https://fal.run/fal-ai/vidu/q1/image-to-video",
     "meta": {
       "category": "image-to-video",
-      "description": "Use the latest Vidu Q2 models which much more better quality and control on your videos.",
+      "description": "Vidu Q1 Image to Video generates high-quality 1080p videos with exceptional visual quality and motion diversity from a single image",
       "status": "active",
       "tags": [
-        "image-to-video"
+        "stylized",
+        "transform"
       ],
-      "date": "2025-10-24T09:28:39.019Z",
-      "updatedAt": "2026-10-20T22:36:46.429Z"
+      "date": "2025-05-09T03:08:30.159Z",
+      "updatedAt": "2026-04-27T03:35:06.506Z"
+    }
+  },
+  {
+    "id": "fal-ai/vidu/q2/reference-to-image",
+    "name": "Vidu",
+    "url": "https://fal.run/fal-ai/vidu/q2/reference-to-image",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Vidu Reference-to-Image creates images by using a reference images and combining them with a prompt.",
+      "status": "active",
+      "tags": [
+        "images-to-imag",
+        "reference-to-image"
+      ],
+      "date": "2025-12-02T15:15:16.476Z",
+      "updatedAt": "2026-10-20T22:22:16.477Z"
     }
   },
   {
@@ -10726,6 +10692,24 @@
       "tags": [],
       "date": "2025-12-07T20:51:56.573Z",
       "updatedAt": "2026-04-21T17:56:50.577Z"
+    }
+  },
+  {
+    "id": "fal-ai/z-image/turbo/controlnet/lora",
+    "name": "Z Image Turbo Controlnet Lora",
+    "url": "https://fal.run/fal-ai/z-image/turbo/controlnet/lora",
+    "meta": {
+      "category": "image-to-image",
+      "description": "Generate images from text and edge, depth or pose images using custom LoRA and Z-Image Turbo, Tongyi-MAI's super-fast 6B model.",
+      "status": "active",
+      "tags": [
+        "turbo",
+        "z-image",
+        "fast",
+        "lora"
+      ],
+      "date": "2025-12-07T20:55:46.527Z",
+      "updatedAt": "2026-04-26T22:46:56.987Z"
     }
   },
   {
@@ -12485,25 +12469,6 @@
     }
   },
   {
-    "id": "krea/v3/trainer",
-    "name": "Krea 3 Trainer",
-    "url": "https://fal.run/krea/v3/trainer",
-    "meta": {
-      "category": "training",
-      "description": "Train a Krea 3 text-to-image LoRA on your own images.",
-      "status": "active",
-      "tags": [
-        "lora",
-        "training",
-        "text-to-image",
-        "krea",
-        "krea-3"
-      ],
-      "date": "2026-11-24T22:55:57.727Z",
-      "updatedAt": "2026-11-26T03:23:40.367Z"
-    }
-  },
-  {
     "id": "lightricks/ltx-2.5/alpha-gen",
     "name": "LTX 2.5 AlphaGen V2",
     "url": "https://fal.run/lightricks/ltx-2.5/alpha-gen",
@@ -12786,6 +12751,27 @@
       ],
       "date": "2026-12-17T21:53:25.456Z",
       "updatedAt": "2026-12-17T21:55:03.932Z"
+    }
+  },
+  {
+    "id": "meshy/t3-preview/text-to-3d",
+    "name": "Meshy T3 Preview Text to 3D",
+    "url": "https://fal.run/meshy/t3-preview/text-to-3d",
+    "meta": {
+      "category": "text-to-3d",
+      "description": "Meshy T3 Preview generates a 3D mesh from a text prompt of up to 800 characters. It defaults to mostly four-sided faces and also supports triangle meshes, optional textures and humanoid rigging.",
+      "status": "active",
+      "tags": [
+        "3d",
+        "text-to-3d",
+        "smart-topology",
+        "quad-mesh",
+        "textures",
+        "pbr",
+        "rigging"
+      ],
+      "date": "2026-12-17T21:53:20.428Z",
+      "updatedAt": "2026-12-17T21:55:04.252Z"
     }
   },
   {
@@ -13996,6 +13982,23 @@
     }
   },
   {
+    "id": "mureka/v8/song/extend",
+    "name": "Mureka 8 Song Extension",
+    "url": "https://fal.run/mureka/v8/song/extend",
+    "meta": {
+      "category": "audio-to-audio",
+      "description": "Extends a generated song or uploaded audio from a specified timestamp using supplied lyrics, with head or tail extension depending on the selected model.",
+      "status": "active",
+      "tags": [
+        "music",
+        "audio extension",
+        "lyrics"
+      ],
+      "date": "2026-10-23T17:45:48.931Z",
+      "updatedAt": "2026-12-22T03:23:45.126Z"
+    }
+  },
+  {
     "id": "mureka/v9.5/generate/instrumental",
     "name": "Mureka 9.5 Instrumental Generation",
     "url": "https://fal.run/mureka/v9.5/generate/instrumental",
@@ -14576,22 +14579,6 @@
     }
   },
   {
-    "id": "pixelcut/product-photo",
-    "name": "Pixelcut Product Photo",
-    "url": "https://fal.run/pixelcut/product-photo",
-    "meta": {
-      "category": "image-to-image",
-      "description": "Pixelcut's Background Remover produces fast, high-quality cutouts built for e-commerce product imagery",
-      "status": "active",
-      "tags": [
-        "utility",
-        "editing"
-      ],
-      "date": "2026-07-28T16:43:20.059Z",
-      "updatedAt": "2026-08-14T23:22:45.467Z"
-    }
-  },
-  {
     "id": "pixelcut/video-background-removal",
     "name": "Pixelcut Video Background Removal",
     "url": "https://fal.run/pixelcut/video-background-removal",
@@ -14624,6 +14611,21 @@
       ],
       "date": "2026-09-17T12:35:02.123Z",
       "updatedAt": "2026-10-20T22:39:52.177Z"
+    }
+  },
+  {
+    "id": "pixverse/v6/max/image-to-video",
+    "name": "PixVerse V6 Max Image To Video",
+    "url": "https://fal.run/pixverse/v6/max/image-to-video",
+    "meta": {
+      "category": "image-to-video",
+      "description": "Generate videos from images with PixVerse V6 Max, with optional audio and multi-clip generation.",
+      "status": "active",
+      "tags": [
+        "image-to-video"
+      ],
+      "date": "2026-10-20T14:58:27.668Z",
+      "updatedAt": "2026-11-11T10:02:26.116Z"
     }
   },
   {
@@ -14833,21 +14835,6 @@
       "tags": [],
       "date": "2025-06-02T19:16:12.548Z",
       "updatedAt": "2026-01-26T21:43:31.955Z"
-    }
-  },
-  {
-    "id": "rundiffusion-fal/juggernaut-flux/pro",
-    "name": "Juggernaut Flux Pro",
-    "url": "https://fal.run/rundiffusion-fal/juggernaut-flux/pro",
-    "meta": {
-      "category": "text-to-image",
-      "description": "Juggernaut Pro Flux by RunDiffusion is the flagship Juggernaut model rivaling some of the most advanced image models available, often surpassing them in realism. It combines Juggernaut Base with RunDiffusion Photo and features enhancements like reduced background blurriness.",
-      "status": "active",
-      "tags": [
-        "image generation"
-      ],
-      "date": "2025-03-05T00:00:00.000Z",
-      "updatedAt": "2026-01-26T21:44:21.858Z"
     }
   },
   {
@@ -15277,6 +15264,22 @@
     }
   },
   {
+    "id": "topaz/deblur/video",
+    "name": "Topaz Deblur Video",
+    "url": "https://fal.run/topaz/deblur/video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Professional motion deblur powered by Topaz Labs. Themis 2 restores clarity to fast-moving, motion-blurred footage at source resolution. Best for sports and action footage.",
+      "status": "active",
+      "tags": [
+        "deblur",
+        "video"
+      ],
+      "date": "2026-08-11T21:08:09.456Z",
+      "updatedAt": "2026-12-15T23:18:20.040Z"
+    }
+  },
+  {
     "id": "topaz/denoise/image",
     "name": "Topaz Denoise Image",
     "url": "https://fal.run/topaz/denoise/image",
@@ -15290,6 +15293,22 @@
       ],
       "date": "2026-08-11T21:38:56.390Z",
       "updatedAt": "2026-09-05T01:07:15.958Z"
+    }
+  },
+  {
+    "id": "topaz/denoise/video",
+    "name": "Topaz Denoise Video",
+    "url": "https://fal.run/topaz/denoise/video",
+    "meta": {
+      "category": "video-to-video",
+      "description": "Professional video denoising powered by Topaz Labs. Nyx models remove noise at source resolution, with Nyx Fast as a lighter, cheaper pass. Best for low-light and high-ISO footage.",
+      "status": "active",
+      "tags": [
+        "denoise",
+        "video"
+      ],
+      "date": "2026-08-11T20:07:27.747Z",
+      "updatedAt": "2026-12-15T23:14:45.795Z"
     }
   },
   {
@@ -15875,19 +15894,6 @@
       "tags": [],
       "date": "2025-12-01T13:33:43.631Z",
       "updatedAt": "2026-12-02T11:20:39.732Z"
-    }
-  },
-  {
-    "id": "veed/video-background-removal/green-screen",
-    "name": "Video Background Removal",
-    "url": "https://fal.run/veed/video-background-removal/green-screen",
-    "meta": {
-      "category": "video-to-video",
-      "description": "Remove background from videos filmed using chromakey, with automatic green spill suppression for clean, professional edges.",
-      "status": "active",
-      "tags": [],
-      "date": "2025-11-28T16:14:11.401Z",
-      "updatedAt": "2026-12-02T11:20:40.716Z"
     }
   },
   {
