@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:45:10.141Z",
+  "generatedAt": "2027-01-02T11:08:34.931Z",
   "shanghaiDate": "2027-01-02",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "key": "github-trending",
       "label": "GitHub Trending",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "note": ""
     },
     {
@@ -85,54 +85,16 @@
       ],
       "meta": {
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-        "stars": 86755,
+        "stars": 86761,
         "starsToday": 200,
         "language": "Python"
       },
-      "detectedAt": "2027-01-02T10:45:05.669Z"
+      "detectedAt": "2027-01-02T11:08:31.318Z"
     },
     {
-      "slug": "github-trending-huggingface-speech-to-speech",
-      "name": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "source": "github-trending",
-      "sourceLabel": "GitHub Trending",
-      "score": 88,
-      "tier": "spotlight",
-      "breakdown": [
-        {
-          "points": 40,
-          "label": "主题与事件重要性"
-        },
-        {
-          "points": 29,
-          "label": "当天热度"
-        },
-        {
-          "points": 9,
-          "label": "来源可信度"
-        },
-        {
-          "points": 10,
-          "label": "时效性"
-        },
-        {
-          "points": 0,
-          "label": "跨来源印证"
-        }
-      ],
-      "meta": {
-        "description": "Build voice agents with open-source models",
-        "stars": 14959,
-        "starsToday": 195,
-        "language": "Python"
-      },
-      "detectedAt": "2027-01-02T10:45:05.670Z"
-    },
-    {
-      "slug": "github-trending-davidhdev-react-bits",
-      "name": "DavidHDev/react-bits",
-      "url": "https://github.com/DavidHDev/react-bits",
+      "slug": "github-trending-anefzaoui-misterdownloadmanager",
+      "name": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
       "source": "github-trending",
       "sourceLabel": "GitHub Trending",
       "score": 75,
@@ -160,12 +122,12 @@
         }
       ],
       "meta": {
-        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-        "stars": 57072,
-        "starsToday": 397,
-        "language": "JavaScript"
+        "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+        "stars": 29199,
+        "starsToday": 383,
+        "language": "Rust"
       },
-      "detectedAt": "2027-01-02T10:45:05.672Z"
+      "detectedAt": "2027-01-02T11:08:31.316Z"
     },
     {
       "slug": "github-trending-hatchet-dev-hatchet",
@@ -199,11 +161,11 @@
       ],
       "meta": {
         "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-        "stars": 9273,
+        "stars": 9280,
         "starsToday": 309,
         "language": "Go"
       },
-      "detectedAt": "2027-01-02T10:45:05.671Z"
+      "detectedAt": "2027-01-02T11:08:31.315Z"
     },
     {
       "slug": "github-trending-nvidia-skillevaluator",
@@ -237,11 +199,49 @@
       ],
       "meta": {
         "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-        "stars": 6155,
+        "stars": 6165,
         "starsToday": 177,
         "language": "Python"
       },
-      "detectedAt": "2027-01-02T10:45:05.672Z"
+      "detectedAt": "2027-01-02T11:08:31.289Z"
+    },
+    {
+      "slug": "github-trending-t8y2-motty",
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "source": "github-trending",
+      "sourceLabel": "GitHub Trending",
+      "score": 58,
+      "tier": "watch",
+      "breakdown": [
+        {
+          "points": 20,
+          "label": "主题与事件重要性"
+        },
+        {
+          "points": 19,
+          "label": "当天热度"
+        },
+        {
+          "points": 9,
+          "label": "来源可信度"
+        },
+        {
+          "points": 10,
+          "label": "时效性"
+        },
+        {
+          "points": 0,
+          "label": "跨来源印证"
+        }
+      ],
+      "meta": {
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "stars": 7196,
+        "starsToday": 124,
+        "language": "Go"
+      },
+      "detectedAt": "2027-01-02T11:08:31.317Z"
     }
   ]
 }
